@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-Three-Paper-PDF",
+  "releaseTag": "v1.1.0",
+  "sourceCommit": "51704d46ce15f6a86c47dbd5cfde08b130cfce88",
+  "packageName": "io.github.supermonster003.autojs6.plugin.three.paper.pdf",
+  "versionName": "1.1.0",
+  "versionCode": 134,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-three-paper-pdf-v1.1.0-9fa06282.apk",
+      "sha256": "1927ccc1e638a65d74148af6ec95ad736bf030dc26942dfb222eb9108e60bb7c",
+      "sizeBytes": 8657876
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ]
+}
