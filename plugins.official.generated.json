@@ -10641,19 +10641,19 @@
         "values-zh-rTW": "\u58d3\u7e2e\u6a94\u6848\u700f\u89bd, \u89e3\u58d3\u7e2e, \u5efa\u7acb\u8207\u7ba1\u7406"
       },
       "localizedInstructionHardCoded": {},
-      "instructionMarkdownUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/refs/tags/v3.1.4/app/src/main/res/raw/plugin_instruction.md",
+      "instructionMarkdownUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/refs/tags/v3.1.5/app/src/main/res/raw/plugin_instruction.md",
       "localizedInstructionMarkdownUrls": {
-        "raw-ar": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/refs/tags/v3.1.4/app/src/main/res/raw-ar/plugin_instruction.md",
-        "raw-en": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/refs/tags/v3.1.4/app/src/main/res/raw-en/plugin_instruction.md",
-        "raw-es": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/refs/tags/v3.1.4/app/src/main/res/raw-es/plugin_instruction.md",
-        "raw-fr": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/refs/tags/v3.1.4/app/src/main/res/raw-fr/plugin_instruction.md",
-        "raw-ja": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/refs/tags/v3.1.4/app/src/main/res/raw-ja/plugin_instruction.md",
-        "raw-ko": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/refs/tags/v3.1.4/app/src/main/res/raw-ko/plugin_instruction.md",
-        "raw-ru": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/refs/tags/v3.1.4/app/src/main/res/raw-ru/plugin_instruction.md",
-        "raw-zh-rHK": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/refs/tags/v3.1.4/app/src/main/res/raw-zh-rHK/plugin_instruction.md",
-        "raw-zh-rTW": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/refs/tags/v3.1.4/app/src/main/res/raw-zh-rTW/plugin_instruction.md",
-        "raw-zh": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/refs/tags/v3.1.4/app/src/main/res/raw-zh/plugin_instruction.md",
-        "raw": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/refs/tags/v3.1.4/app/src/main/res/raw/plugin_instruction.md"
+        "raw-ar": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/refs/tags/v3.1.5/app/src/main/res/raw-ar/plugin_instruction.md",
+        "raw-en": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/refs/tags/v3.1.5/app/src/main/res/raw-en/plugin_instruction.md",
+        "raw-es": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/refs/tags/v3.1.5/app/src/main/res/raw-es/plugin_instruction.md",
+        "raw-fr": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/refs/tags/v3.1.5/app/src/main/res/raw-fr/plugin_instruction.md",
+        "raw-ja": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/refs/tags/v3.1.5/app/src/main/res/raw-ja/plugin_instruction.md",
+        "raw-ko": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/refs/tags/v3.1.5/app/src/main/res/raw-ko/plugin_instruction.md",
+        "raw-ru": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/refs/tags/v3.1.5/app/src/main/res/raw-ru/plugin_instruction.md",
+        "raw-zh-rHK": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/refs/tags/v3.1.5/app/src/main/res/raw-zh-rHK/plugin_instruction.md",
+        "raw-zh-rTW": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/refs/tags/v3.1.5/app/src/main/res/raw-zh-rTW/plugin_instruction.md",
+        "raw-zh": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/refs/tags/v3.1.5/app/src/main/res/raw-zh/plugin_instruction.md",
+        "raw": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/refs/tags/v3.1.5/app/src/main/res/raw/plugin_instruction.md"
       },
       "author": "SuperMonster003",
       "collaborators": [],
@@ -10662,23 +10662,23 @@
       "featured": true,
       "releases": [
         {
-          "versionName": "3.1.4",
-          "versionCode": 135,
-          "versionDate": "2026-11-20",
-          "changelogUrl": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/releases/tag/v3.1.4",
-          "changelogText": "3-Stack Archive 3.1.4\n\nOfficial APKs signed with the AutoJs6 release certificate.\n\nSource: `a41644b29e396e7dcf45ff144286fdd9b1623021`\n\nPublished release.\n\n- Improved: The Version history page is now the Release history page and expands and collapses by version: a collapsed version shows its date and the number of entries per category, an expanded one names each category once; all versions can be expanded or collapsed at once, the newest one opens expanded and the subtitle shows the plugin name\n- Improved: Rewrote the instructions shown in Plugin center in five parts: getting started, main features, using it in scripts, requirements and FAQ\n- Dependency: Added Jetpack Compose BOM 2026.09.00 (release history page)\n- Dependency: Upgraded shared build plugins version 1.9.0 -> 1.9.7\n\nAPK checksums are in `SHA256SUMS`.",
+          "versionName": "3.1.5",
+          "versionCode": 138,
+          "versionDate": "2026-11-22",
+          "changelogUrl": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/releases/tag/v3.1.5",
+          "changelogText": "3-Stack Archive 3.1.5\n\nOfficial APKs signed with the AutoJs6 release certificate.\n\nSource: `f91a3986dbd08d392a7d8486c6eec91a5a9c3e93`\n\nPublished release.\n\n- Improved: In the AutoJs6 file manager, when this plugin fails to open, extract or edit an archive, the message now explains the cause in the AutoJs6 interface language, such as a damaged archive, an unsupported compression method, not enough storage space, or a file or folder with the same name (requires AutoJs6 6.8.1 or later; for causes the plugin cannot tell, AutoJs6 still shows its own message)\n\nAPK checksums are in `SHA256SUMS`.",
           "assets": [
             {
-              "name": "autojs6-plugin-three-stack-archive-v3.1.4-arm64-v8a-59D9DA0B.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/releases/download/v3.1.4/autojs6-plugin-three-stack-archive-v3.1.4-arm64-v8a-59D9DA0B.apk",
-              "size": 4349196,
-              "digest": "sha256:7e80e24c8b861fd658dd0f81ad1786859051e12c4cc39e628f291606fd5ca56d",
-              "sha256": "7e80e24c8b861fd658dd0f81ad1786859051e12c4cc39e628f291606fd5ca56d",
+              "name": "autojs6-plugin-three-stack-archive-v3.1.5-arm64-v8a-878C6E41.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/releases/download/v3.1.5/autojs6-plugin-three-stack-archive-v3.1.5-arm64-v8a-878C6E41.apk",
+              "size": 4370456,
+              "digest": "sha256:38f76c24c89a80d6a39fb4f3f05a179d7f85f2551083690ea0aa8ed67fffe509",
+              "sha256": "38f76c24c89a80d6a39fb4f3f05a179d7f85f2551083690ea0aa8ed67fffe509",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "3.1.4",
-              "versionCode": 135,
+              "versionName": "3.1.5",
+              "versionCode": 138,
               "packageName": "io.github.supermonster003.autojs6.plugin.three.stack.archive",
               "runtimeComponent": "io.github.supermonster003.autojs6.plugin.three.stack.archive/io.github.supermonster003.autojs6.plugin.three.stack.archive.ExplorerActionService",
               "supportedAbis": [
@@ -10687,19 +10687,19 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "a41644b29e396e7dcf45ff144286fdd9b1623021"
+              "sourceCommit": "f91a3986dbd08d392a7d8486c6eec91a5a9c3e93"
             },
             {
-              "name": "autojs6-plugin-three-stack-archive-v3.1.4-armeabi-v7a-FF97C78B.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/releases/download/v3.1.4/autojs6-plugin-three-stack-archive-v3.1.4-armeabi-v7a-FF97C78B.apk",
-              "size": 4236172,
-              "digest": "sha256:bf0060e1597ca7e44f3d1dd14762fc4486d8d1086cb8333771d42d2bc3d470ab",
-              "sha256": "bf0060e1597ca7e44f3d1dd14762fc4486d8d1086cb8333771d42d2bc3d470ab",
+              "name": "autojs6-plugin-three-stack-archive-v3.1.5-armeabi-v7a-8E8E1A0E.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/releases/download/v3.1.5/autojs6-plugin-three-stack-archive-v3.1.5-armeabi-v7a-8E8E1A0E.apk",
+              "size": 4257432,
+              "digest": "sha256:13af3fd8e547d572fc1587dbf8ca892288939bbcd99c599eb09787e25aa3292c",
+              "sha256": "13af3fd8e547d572fc1587dbf8ca892288939bbcd99c599eb09787e25aa3292c",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "3.1.4",
-              "versionCode": 135,
+              "versionName": "3.1.5",
+              "versionCode": 138,
               "packageName": "io.github.supermonster003.autojs6.plugin.three.stack.archive",
               "runtimeComponent": "io.github.supermonster003.autojs6.plugin.three.stack.archive/io.github.supermonster003.autojs6.plugin.three.stack.archive.ExplorerActionService",
               "supportedAbis": [
@@ -10708,19 +10708,19 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "a41644b29e396e7dcf45ff144286fdd9b1623021"
+              "sourceCommit": "f91a3986dbd08d392a7d8486c6eec91a5a9c3e93"
             },
             {
-              "name": "autojs6-plugin-three-stack-archive-v3.1.4-universal-84401030.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/releases/download/v3.1.4/autojs6-plugin-three-stack-archive-v3.1.4-universal-84401030.apk",
-              "size": 5895327,
-              "digest": "sha256:d7544392cac72f0b378e1af55de9a799ac76032c3b72c2b12203e40b6e32400b",
-              "sha256": "d7544392cac72f0b378e1af55de9a799ac76032c3b72c2b12203e40b6e32400b",
+              "name": "autojs6-plugin-three-stack-archive-v3.1.5-universal-18B1D0DF.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/releases/download/v3.1.5/autojs6-plugin-three-stack-archive-v3.1.5-universal-18B1D0DF.apk",
+              "size": 5916587,
+              "digest": "sha256:4e2cb559d46aab336d81f48bf2bf2c10134ac3022a854004ffe7b2bfc581efa4",
+              "sha256": "4e2cb559d46aab336d81f48bf2bf2c10134ac3022a854004ffe7b2bfc581efa4",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "3.1.4",
-              "versionCode": 135,
+              "versionName": "3.1.5",
+              "versionCode": 138,
               "packageName": "io.github.supermonster003.autojs6.plugin.three.stack.archive",
               "runtimeComponent": "io.github.supermonster003.autojs6.plugin.three.stack.archive/io.github.supermonster003.autojs6.plugin.three.stack.archive.ExplorerActionService",
               "supportedAbis": [
@@ -10729,19 +10729,19 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "a41644b29e396e7dcf45ff144286fdd9b1623021"
+              "sourceCommit": "f91a3986dbd08d392a7d8486c6eec91a5a9c3e93"
             },
             {
-              "name": "autojs6-plugin-three-stack-archive-v3.1.4-x86-D5ED1898.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/releases/download/v3.1.4/autojs6-plugin-three-stack-archive-v3.1.4-x86-D5ED1898.apk",
-              "size": 4425144,
-              "digest": "sha256:619accbdaa2568ff16e207215efd0b2614694cc122470050c7e2d605f93f1ab4",
-              "sha256": "619accbdaa2568ff16e207215efd0b2614694cc122470050c7e2d605f93f1ab4",
+              "name": "autojs6-plugin-three-stack-archive-v3.1.5-x86-ABD7AF31.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/releases/download/v3.1.5/autojs6-plugin-three-stack-archive-v3.1.5-x86-ABD7AF31.apk",
+              "size": 4446404,
+              "digest": "sha256:18f4d67f2b7b917a902e978364b1bb2148e2ad1aac3111130df6318b41f4d95d",
+              "sha256": "18f4d67f2b7b917a902e978364b1bb2148e2ad1aac3111130df6318b41f4d95d",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "3.1.4",
-              "versionCode": 135,
+              "versionName": "3.1.5",
+              "versionCode": 138,
               "packageName": "io.github.supermonster003.autojs6.plugin.three.stack.archive",
               "runtimeComponent": "io.github.supermonster003.autojs6.plugin.three.stack.archive/io.github.supermonster003.autojs6.plugin.three.stack.archive.ExplorerActionService",
               "supportedAbis": [
@@ -10750,19 +10750,19 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "a41644b29e396e7dcf45ff144286fdd9b1623021"
+              "sourceCommit": "f91a3986dbd08d392a7d8486c6eec91a5a9c3e93"
             },
             {
-              "name": "autojs6-plugin-three-stack-archive-v3.1.4-x86_64-D0FAF0CA.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/releases/download/v3.1.4/autojs6-plugin-three-stack-archive-v3.1.4-x86_64-D0FAF0CA.apk",
-              "size": 4420262,
-              "digest": "sha256:66fb8b51fe4b1ec88a0dda5c75a9c8aec52c995feb1d0517fce39c37df10c00a",
-              "sha256": "66fb8b51fe4b1ec88a0dda5c75a9c8aec52c995feb1d0517fce39c37df10c00a",
+              "name": "autojs6-plugin-three-stack-archive-v3.1.5-x86_64-F3F3338A.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/releases/download/v3.1.5/autojs6-plugin-three-stack-archive-v3.1.5-x86_64-F3F3338A.apk",
+              "size": 4441522,
+              "digest": "sha256:045cd578742091769b2007feab53500e6f0d2f646ca2d71f3080ecc04aa8077b",
+              "sha256": "045cd578742091769b2007feab53500e6f0d2f646ca2d71f3080ecc04aa8077b",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "3.1.4",
-              "versionCode": 135,
+              "versionName": "3.1.5",
+              "versionCode": 138,
               "packageName": "io.github.supermonster003.autojs6.plugin.three.stack.archive",
               "runtimeComponent": "io.github.supermonster003.autojs6.plugin.three.stack.archive/io.github.supermonster003.autojs6.plugin.three.stack.archive.ExplorerActionService",
               "supportedAbis": [
@@ -10771,7 +10771,7 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "a41644b29e396e7dcf45ff144286fdd9b1623021"
+              "sourceCommit": "f91a3986dbd08d392a7d8486c6eec91a5a9c3e93"
             }
           ],
           "prerelease": false,
