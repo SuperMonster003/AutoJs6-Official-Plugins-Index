@@ -471,34 +471,34 @@
       "iconUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Official-Plugins-Index/main/icons/io.github.supermonster003.autojs6.plugin.autojs4.runtime/5df4a139c7b5fd15ab171f742377f8c47e5d1c407a77adc0ac8d2b627a9a8fa1.png",
       "nightIconUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Official-Plugins-Index/main/icons/io.github.supermonster003.autojs6.plugin.autojs4.runtime/49495851cb3b9a94167df3ae303763130e497667e72b8c17de0882a8109a48fd.png",
       "title": "AutoJs4 Runtime",
-      "description": "Runs scripts with the embedded Auto.js 4.1.1 Alpha2 engine to compare results with AutoJs6",
+      "description": "For migrating old Auto.js 4.x scripts: runs them with the embedded Auto.js 4 engine to compare results with AutoJs6; most users do not need it",
       "localizedDescriptions": {
-        "values": "Runs scripts with the embedded Auto.js 4.1.1 Alpha2 engine to compare results with AutoJs6",
-        "values-ar": "\u064a\u0634\u063a\u0651\u0644 \u0627\u0644\u0633\u0643\u0631\u0628\u062a\u0627\u062a \u0628\u0645\u062d\u0631\u0643 Auto.js 4.1.1 Alpha2 \u0627\u0644\u0645\u0636\u0645\u0651\u0646 \u0644\u0645\u0642\u0627\u0631\u0646\u0629 \u0627\u0644\u0646\u062a\u0627\u0626\u062c \u0645\u0639 AutoJs6",
-        "values-en": "Runs scripts with the embedded Auto.js 4.1.1 Alpha2 engine to compare results with AutoJs6",
-        "values-es": "Ejecuta scripts con el motor Auto.js 4.1.1 Alpha2 integrado para comparar los resultados con AutoJs6",
-        "values-fr": "Ex\u00e9cute des scripts avec le moteur Auto.js 4.1.1 Alpha2 embarqu\u00e9 pour comparer les r\u00e9sultats avec AutoJs6",
-        "values-ja": "\u5185\u8535\u306e Auto.js 4.1.1 Alpha2 \u30a8\u30f3\u30b8\u30f3\u3067\u30b9\u30af\u30ea\u30d7\u30c8\u3092\u5b9f\u884c\u3057, AutoJs6 \u306e\u7d50\u679c\u3068\u6bd4\u8f03\u3059\u308b",
-        "values-ko": "\ub0b4\uc7a5\ub41c Auto.js 4.1.1 Alpha2 \uc5d4\uc9c4\uc73c\ub85c \uc2a4\ud06c\ub9bd\ud2b8\ub97c \uc2e4\ud589\ud558\uc5ec AutoJs6 \uacb0\uacfc\uc640 \ube44\uad50",
-        "values-ru": "\u0417\u0430\u043f\u0443\u0441\u043a\u0430\u0435\u0442 \u0441\u043a\u0440\u0438\u043f\u0442\u044b \u0432\u0441\u0442\u0440\u043e\u0435\u043d\u043d\u044b\u043c \u0434\u0432\u0438\u0436\u043a\u043e\u043c Auto.js 4.1.1 Alpha2 \u0434\u043b\u044f \u0441\u0440\u0430\u0432\u043d\u0435\u043d\u0438\u044f \u0440\u0435\u0437\u0443\u043b\u044c\u0442\u0430\u0442\u043e\u0432 \u0441 AutoJs6",
-        "values-zh": "\u4f7f\u7528\u5185\u5d4c\u7684 Auto.js 4.1.1 Alpha2 \u5f15\u64ce\u8fd0\u884c\u811a\u672c, \u7528\u4e8e\u5bf9\u7167 AutoJs6 \u7684\u8fd0\u884c\u7ed3\u679c",
-        "values-zh-rHK": "\u4f7f\u7528\u5167\u5d4c\u7684 Auto.js 4.1.1 Alpha2 \u5f15\u64ce\u57f7\u884c\u8173\u672c, \u7528\u65bc\u5c0d\u7167 AutoJs6 \u7684\u57f7\u884c\u7d50\u679c",
-        "values-zh-rTW": "\u4f7f\u7528\u5167\u5d4c\u7684 Auto.js 4.1.1 Alpha2 \u5f15\u64ce\u57f7\u884c\u6307\u4ee4\u78bc, \u7528\u65bc\u5c0d\u7167 AutoJs6 \u7684\u57f7\u884c\u7d50\u679c"
+        "values": "For migrating old Auto.js 4.x scripts: runs them with the embedded Auto.js 4 engine to compare results with AutoJs6; most users do not need it",
+        "values-ar": "\u0644\u0646\u0642\u0644 \u0633\u0643\u0631\u0628\u062a\u0627\u062a Auto.js 4.x \u0627\u0644\u0642\u062f\u064a\u0645\u0629: \u064a\u0634\u063a\u0651\u0644\u0647\u0627 \u0628\u0645\u062d\u0631\u0643 Auto.js 4 \u0627\u0644\u0645\u0636\u0645\u0651\u0646 \u0644\u0645\u0642\u0627\u0631\u0646\u0629 \u0627\u0644\u0646\u062a\u0627\u0626\u062c \u0645\u0639 AutoJs6; \u0644\u0627 \u064a\u062d\u062a\u0627\u062c\u0647 \u0645\u0639\u0638\u0645 \u0627\u0644\u0645\u0633\u062a\u062e\u062f\u0645\u064a\u0646",
+        "values-en": "For migrating old Auto.js 4.x scripts: runs them with the embedded Auto.js 4 engine to compare results with AutoJs6; most users do not need it",
+        "values-es": "Para migrar scripts antiguos de Auto.js 4.x: los ejecuta con el motor Auto.js 4 integrado para comparar los resultados con AutoJs6; la mayor\u00eda de los usuarios no lo necesita",
+        "values-fr": "Pour migrer d\\'anciens scripts Auto.js 4.x: les ex\u00e9cute avec le moteur Auto.js 4 embarqu\u00e9 pour comparer les r\u00e9sultats avec AutoJs6; inutile pour la plupart des utilisateurs",
+        "values-ja": "Auto.js 4.x \u306e\u65e7\u30b9\u30af\u30ea\u30d7\u30c8\u3092\u79fb\u884c\u3059\u308b\u3068\u304d\u306b\u4f7f\u7528: \u5185\u8535\u306e Auto.js 4 \u30a8\u30f3\u30b8\u30f3\u3067\u30b9\u30af\u30ea\u30d7\u30c8\u3092\u5b9f\u884c\u3057, AutoJs6 \u306e\u7d50\u679c\u3068\u6bd4\u8f03; \u4e00\u822c\u306e\u30e6\u30fc\u30b6\u30fc\u306f\u30a4\u30f3\u30b9\u30c8\u30fc\u30eb\u4e0d\u8981",
+        "values-ko": "Auto.js 4.x\uc758 \uae30\uc874 \uc2a4\ud06c\ub9bd\ud2b8\ub97c \uc62e\uae38 \ub54c \uc0ac\uc6a9: \ub0b4\uc7a5\ub41c Auto.js 4 \uc5d4\uc9c4\uc73c\ub85c \uc2a4\ud06c\ub9bd\ud2b8\ub97c \uc2e4\ud589\ud558\uc5ec AutoJs6 \uacb0\uacfc\uc640 \ube44\uad50; \uc77c\ubc18 \uc0ac\uc6a9\uc790\ub294 \uc124\uce58\ud560 \ud544\uc694 \uc5c6\uc74c",
+        "values-ru": "\u0414\u043b\u044f \u043f\u0435\u0440\u0435\u043d\u043e\u0441\u0430 \u0441\u0442\u0430\u0440\u044b\u0445 \u0441\u043a\u0440\u0438\u043f\u0442\u043e\u0432 Auto.js 4.x: \u0437\u0430\u043f\u0443\u0441\u043a\u0430\u0435\u0442 \u0438\u0445 \u0432\u0441\u0442\u0440\u043e\u0435\u043d\u043d\u044b\u043c \u0434\u0432\u0438\u0436\u043a\u043e\u043c Auto.js 4 \u0434\u043b\u044f \u0441\u0440\u0430\u0432\u043d\u0435\u043d\u0438\u044f \u0440\u0435\u0437\u0443\u043b\u044c\u0442\u0430\u0442\u043e\u0432 \u0441 AutoJs6; \u0431\u043e\u043b\u044c\u0448\u0438\u043d\u0441\u0442\u0432\u0443 \u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u0442\u0435\u043b\u0435\u0439 \u043d\u0435 \u043d\u0443\u0436\u0435\u043d",
+        "values-zh": "\u4ece Auto.js 4.x \u8fc1\u79fb\u65e7\u811a\u672c\u65f6\u4f7f\u7528: \u4ee5\u5185\u5d4c\u7684 Auto.js 4 \u5f15\u64ce\u8fd0\u884c\u811a\u672c, \u5bf9\u7167 AutoJs6 \u7684\u7ed3\u679c; \u4e00\u822c\u7528\u6237\u4e0d\u9700\u8981\u5b89\u88c5",
+        "values-zh-rHK": "\u5f9e Auto.js 4.x \u9077\u79fb\u820a\u8173\u672c\u6642\u4f7f\u7528: \u4ee5\u5167\u5d4c\u7684 Auto.js 4 \u5f15\u64ce\u57f7\u884c\u8173\u672c, \u5c0d\u7167 AutoJs6 \u7684\u7d50\u679c; \u4e00\u822c\u7528\u6236\u4e0d\u9700\u8981\u5b89\u88dd",
+        "values-zh-rTW": "\u5f9e Auto.js 4.x \u79fb\u8f49\u820a\u6307\u4ee4\u78bc\u6642\u4f7f\u7528: \u4ee5\u5167\u5d4c\u7684 Auto.js 4 \u5f15\u64ce\u57f7\u884c\u6307\u4ee4\u78bc, \u5c0d\u7167 AutoJs6 \u7684\u7d50\u679c; \u4e00\u822c\u4f7f\u7528\u8005\u4e0d\u9700\u8981\u5b89\u88dd"
       },
       "localizedInstructionHardCoded": {},
-      "instructionMarkdownUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/refs/tags/v1.1.1/app/src/main/res/raw/plugin_instruction.md",
+      "instructionMarkdownUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/refs/tags/v1.1.2/app/src/main/res/raw/plugin_instruction.md",
       "localizedInstructionMarkdownUrls": {
-        "raw-ar": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/refs/tags/v1.1.1/app/src/main/res/raw-ar/plugin_instruction.md",
-        "raw-en": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/refs/tags/v1.1.1/app/src/main/res/raw-en/plugin_instruction.md",
-        "raw-es": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/refs/tags/v1.1.1/app/src/main/res/raw-es/plugin_instruction.md",
-        "raw-fr": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/refs/tags/v1.1.1/app/src/main/res/raw-fr/plugin_instruction.md",
-        "raw-ja": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/refs/tags/v1.1.1/app/src/main/res/raw-ja/plugin_instruction.md",
-        "raw-ko": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/refs/tags/v1.1.1/app/src/main/res/raw-ko/plugin_instruction.md",
-        "raw-ru": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/refs/tags/v1.1.1/app/src/main/res/raw-ru/plugin_instruction.md",
-        "raw-zh-rHK": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/refs/tags/v1.1.1/app/src/main/res/raw-zh-rHK/plugin_instruction.md",
-        "raw-zh-rTW": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/refs/tags/v1.1.1/app/src/main/res/raw-zh-rTW/plugin_instruction.md",
-        "raw-zh": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/refs/tags/v1.1.1/app/src/main/res/raw-zh/plugin_instruction.md",
-        "raw": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/refs/tags/v1.1.1/app/src/main/res/raw/plugin_instruction.md"
+        "raw-ar": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/refs/tags/v1.1.2/app/src/main/res/raw-ar/plugin_instruction.md",
+        "raw-en": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/refs/tags/v1.1.2/app/src/main/res/raw-en/plugin_instruction.md",
+        "raw-es": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/refs/tags/v1.1.2/app/src/main/res/raw-es/plugin_instruction.md",
+        "raw-fr": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/refs/tags/v1.1.2/app/src/main/res/raw-fr/plugin_instruction.md",
+        "raw-ja": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/refs/tags/v1.1.2/app/src/main/res/raw-ja/plugin_instruction.md",
+        "raw-ko": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/refs/tags/v1.1.2/app/src/main/res/raw-ko/plugin_instruction.md",
+        "raw-ru": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/refs/tags/v1.1.2/app/src/main/res/raw-ru/plugin_instruction.md",
+        "raw-zh-rHK": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/refs/tags/v1.1.2/app/src/main/res/raw-zh-rHK/plugin_instruction.md",
+        "raw-zh-rTW": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/refs/tags/v1.1.2/app/src/main/res/raw-zh-rTW/plugin_instruction.md",
+        "raw-zh": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/refs/tags/v1.1.2/app/src/main/res/raw-zh/plugin_instruction.md",
+        "raw": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/refs/tags/v1.1.2/app/src/main/res/raw/plugin_instruction.md"
       },
       "author": "SuperMonster003",
       "collaborators": [],
@@ -509,23 +509,23 @@
       "featured": true,
       "releases": [
         {
-          "versionName": "1.1.1",
-          "versionCode": 17,
-          "versionDate": "2026-11-20",
-          "changelogUrl": "https://github.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/releases/tag/v1.1.1",
-          "changelogText": "AutoJs4 Runtime 1.1.1\n\nOfficial APKs signed with the AutoJs6 release certificate.\n\nSource: `b5ad22a35cfcb8bf46f9e0ab0a61dfa9e0bf5b5d`\n\nPublished release.\n\n- Improvement: The release history page now expands and collapses by version: a collapsed version shows its date and the number of entries per category, an expanded one names each category once; all versions can be expanded or collapsed at once, the newest one opens expanded and the subtitle shows the plugin name\n- Improvement: Rewrote the instructions shown in Plugin Center in five parts: getting started, main features, using it in scripts, requirements and FAQ\n- Dependency: Added Jetpack Compose BOM 2026.09.00 (release history page)\n- Dependency: Upgraded AndroidX Core to 1.16.0 and AndroidX Lifecycle to 2.9.4 (needed by Jetpack Compose; AppCompat stays at AutoJs4's 1.0.2)\n- Dependency: Upgraded shared build plugins version 1.9.0 -> 1.9.7\n\nAPK checksums are in `SHA256SUMS`.",
+          "versionName": "1.1.2",
+          "versionCode": 20,
+          "versionDate": "2026-11-27",
+          "changelogUrl": "https://github.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/releases/tag/v1.1.2",
+          "changelogText": "AutoJs4 Runtime 1.1.2\n\nOfficial APKs signed with the AutoJs6 release certificate.\n\nSource: `9435cf2b7f07ccd7798521259b51ce1254e40d07`\n\nPublished release.\n\n- Improvement: The plugin's synopsis and instructions now say what it is for: comparing results with AutoJs6 when migrating old Auto.js 4.x scripts; most users, who only write new scripts in AutoJs6, do not need to install it\n\nAPK checksums are in `SHA256SUMS`.",
           "assets": [
             {
-              "name": "autojs6-plugin-autojs4-runtime-v1.1.1-arm64-v8a-325b836b.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/releases/download/v1.1.1/autojs6-plugin-autojs4-runtime-v1.1.1-arm64-v8a-325b836b.apk",
-              "size": 29884636,
-              "digest": "sha256:4e0ae9dec6d59254404957c171796899f45a8fb2df84aae95684c44a04770edf",
-              "sha256": "4e0ae9dec6d59254404957c171796899f45a8fb2df84aae95684c44a04770edf",
+              "name": "autojs6-plugin-autojs4-runtime-v1.1.2-arm64-v8a-de097daf.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/releases/download/v1.1.2/autojs6-plugin-autojs4-runtime-v1.1.2-arm64-v8a-de097daf.apk",
+              "size": 29887796,
+              "digest": "sha256:99e20acdadaad031c164d876b8aa6556ea4be1c535dd02929906e8d0db919a93",
+              "sha256": "99e20acdadaad031c164d876b8aa6556ea4be1c535dd02929906e8d0db919a93",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "1.1.1",
-              "versionCode": 17,
+              "versionName": "1.1.2",
+              "versionCode": 20,
               "packageName": "io.github.supermonster003.autojs6.plugin.autojs4.runtime",
               "supportedAbis": [
                 "arm64-v8a",
@@ -533,19 +533,19 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "b5ad22a35cfcb8bf46f9e0ab0a61dfa9e0bf5b5d"
+              "sourceCommit": "9435cf2b7f07ccd7798521259b51ce1254e40d07"
             },
             {
-              "name": "autojs6-plugin-autojs4-runtime-v1.1.1-armeabi-v7a-87e0e15d.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/releases/download/v1.1.1/autojs6-plugin-autojs4-runtime-v1.1.1-armeabi-v7a-87e0e15d.apk",
-              "size": 24822336,
-              "digest": "sha256:04aff5153f6fb988e804a65eddf68405bff86b6b6aec1d20dbcc1ff0dfeac30b",
-              "sha256": "04aff5153f6fb988e804a65eddf68405bff86b6b6aec1d20dbcc1ff0dfeac30b",
+              "name": "autojs6-plugin-autojs4-runtime-v1.1.2-armeabi-v7a-267c6f32.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/releases/download/v1.1.2/autojs6-plugin-autojs4-runtime-v1.1.2-armeabi-v7a-267c6f32.apk",
+              "size": 24825496,
+              "digest": "sha256:5e435c94373d63ed654c0891911f8940fdf53a824c021be29fc412f3ea24e0b1",
+              "sha256": "5e435c94373d63ed654c0891911f8940fdf53a824c021be29fc412f3ea24e0b1",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "1.1.1",
-              "versionCode": 17,
+              "versionName": "1.1.2",
+              "versionCode": 20,
               "packageName": "io.github.supermonster003.autojs6.plugin.autojs4.runtime",
               "supportedAbis": [
                 "arm64-v8a",
@@ -553,19 +553,19 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "b5ad22a35cfcb8bf46f9e0ab0a61dfa9e0bf5b5d"
+              "sourceCommit": "9435cf2b7f07ccd7798521259b51ce1254e40d07"
             },
             {
-              "name": "autojs6-plugin-autojs4-runtime-v1.1.1-universal-6b3109c6.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/releases/download/v1.1.1/autojs6-plugin-autojs4-runtime-v1.1.1-universal-6b3109c6.apk",
-              "size": 58710117,
-              "digest": "sha256:241789bb31880b002229ffe1de268051fe1fab6cd91d879736c9764bc596b901",
-              "sha256": "241789bb31880b002229ffe1de268051fe1fab6cd91d879736c9764bc596b901",
+              "name": "autojs6-plugin-autojs4-runtime-v1.1.2-universal-cb572dec.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/releases/download/v1.1.2/autojs6-plugin-autojs4-runtime-v1.1.2-universal-cb572dec.apk",
+              "size": 58713277,
+              "digest": "sha256:33d327a2bf4b6e9ce4d7dd51659a622c2103897d48e8210e0fcf07a34d8c20dd",
+              "sha256": "33d327a2bf4b6e9ce4d7dd51659a622c2103897d48e8210e0fcf07a34d8c20dd",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "1.1.1",
-              "versionCode": 17,
+              "versionName": "1.1.2",
+              "versionCode": 20,
               "packageName": "io.github.supermonster003.autojs6.plugin.autojs4.runtime",
               "supportedAbis": [
                 "arm64-v8a",
@@ -573,19 +573,19 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "b5ad22a35cfcb8bf46f9e0ab0a61dfa9e0bf5b5d"
+              "sourceCommit": "9435cf2b7f07ccd7798521259b51ce1254e40d07"
             },
             {
-              "name": "autojs6-plugin-autojs4-runtime-v1.1.1-x86-18aa4b9a.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/releases/download/v1.1.1/autojs6-plugin-autojs4-runtime-v1.1.1-x86-18aa4b9a.apk",
-              "size": 13619472,
-              "digest": "sha256:89ee67307d5e82887244ab7e73f70aaffd6ae386b5b5d886a305d6d5d1059a1a",
-              "sha256": "89ee67307d5e82887244ab7e73f70aaffd6ae386b5b5d886a305d6d5d1059a1a",
+              "name": "autojs6-plugin-autojs4-runtime-v1.1.2-x86-0513487e.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/releases/download/v1.1.2/autojs6-plugin-autojs4-runtime-v1.1.2-x86-0513487e.apk",
+              "size": 13622632,
+              "digest": "sha256:c285dfc01c085d3994b7c01807658c04a18aef5775a15b857d155b473adaca73",
+              "sha256": "c285dfc01c085d3994b7c01807658c04a18aef5775a15b857d155b473adaca73",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "1.1.1",
-              "versionCode": 17,
+              "versionName": "1.1.2",
+              "versionCode": 20,
               "packageName": "io.github.supermonster003.autojs6.plugin.autojs4.runtime",
               "supportedAbis": [
                 "arm64-v8a",
@@ -593,19 +593,19 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "b5ad22a35cfcb8bf46f9e0ab0a61dfa9e0bf5b5d"
+              "sourceCommit": "9435cf2b7f07ccd7798521259b51ce1254e40d07"
             },
             {
-              "name": "autojs6-plugin-autojs4-runtime-v1.1.1-x86_64-70cec5ee.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/releases/download/v1.1.1/autojs6-plugin-autojs4-runtime-v1.1.1-x86_64-70cec5ee.apk",
-              "size": 31085776,
-              "digest": "sha256:d7c05529010f91480408119c060aee7319d82053369ea6aee171ddce77ca1e65",
-              "sha256": "d7c05529010f91480408119c060aee7319d82053369ea6aee171ddce77ca1e65",
+              "name": "autojs6-plugin-autojs4-runtime-v1.1.2-x86_64-945647c6.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime/releases/download/v1.1.2/autojs6-plugin-autojs4-runtime-v1.1.2-x86_64-945647c6.apk",
+              "size": 31088936,
+              "digest": "sha256:93a6ecb55903f9a4227648ff3b18e95f754ce37768ec40abdb817cb03bf0d80a",
+              "sha256": "93a6ecb55903f9a4227648ff3b18e95f754ce37768ec40abdb817cb03bf0d80a",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "1.1.1",
-              "versionCode": 17,
+              "versionName": "1.1.2",
+              "versionCode": 20,
               "packageName": "io.github.supermonster003.autojs6.plugin.autojs4.runtime",
               "supportedAbis": [
                 "arm64-v8a",
@@ -613,7 +613,7 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "b5ad22a35cfcb8bf46f9e0ab0a61dfa9e0bf5b5d"
+              "sourceCommit": "9435cf2b7f07ccd7798521259b51ce1254e40d07"
             }
           ],
           "prerelease": false,
