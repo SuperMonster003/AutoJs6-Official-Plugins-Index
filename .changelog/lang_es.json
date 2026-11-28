@@ -5,6 +5,12 @@
   "changelog_label_improvement": "Mejora",
   "changelog_label_dependency": "Dependencia",
   "$data": {
+    "2026-11-28": {
+      "released_date": "2026/11/28",
+      "fix": [
+        "Las descripciones e instrucciones de los plugins en el índice conservaban los escapes con barra invertida de `strings.xml` (para plugins no instalados, el Centro de plugins mostraba textos como `d\\'anciens`): el generador ahora lee el texto con las reglas con que AAPT2 compila los recursos de cadenas, igual que en el APK publicado"
+      ]
+    },
     "2026-11-18": {
       "released_date": "2026/11/18",
       "feature": [

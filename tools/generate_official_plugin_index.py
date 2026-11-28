@@ -9,6 +9,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from pathlib import Path
+from string import hexdigits, whitespace as ASCII_WHITESPACE
 from urllib.error import HTTPError, URLError
 from urllib.parse import quote
 from urllib.request import Request, urlopen
@@ -1433,10 +1434,124 @@ def parse_strings_xml(text: str) -> dict[str, str]:
         name = element.attrib.get("name")
         if not name:
             continue
-        value = html.unescape("".join(element.itertext()).strip())
+        try:
+            value = compiled_android_string(element)
+        except AndroidStringError:
+            # AAPT2 refuses to compile such a string, so no released APK carries it; treat it as missing
+            # like a strings file that does not parse.
+            continue
         if value:
             result[name] = value
     return result
+
+
+class AndroidStringError(ValueError):
+    pass
+
+
+class AndroidStringBuilder:
+    """Mirrors ResourceUtils::StringBuilder of AAPT2 (frameworks/base/tools/aapt2/ResourceUtils.cpp) as it
+    compiles <string> resources: without preserve_spaces. XML entities are already decoded by the parser at this
+    point, so a quote written as &quot; toggles quoting exactly like a literal one."""
+
+    def __init__(self):
+        self._chars: list[str] = []
+        self._quote = False
+        self._last_was_space = False
+
+    def reset_text_state(self) -> None:
+        # AAPT2 ends quoting and whitespace folding when a span (<b>, <i>, ...) starts or ends.
+        self._quote = False
+        self._last_was_space = False
+
+    def append_text(self, text: str) -> None:
+        index = 0
+        length = len(text)
+        while index < length:
+            char = text[index]
+            index += 1
+            if not self._quote and char in ASCII_WHITESPACE:
+                # Outside quotes every run of ASCII whitespace becomes one space.
+                if not self._last_was_space:
+                    self._chars.append(" ")
+                    self._last_was_space = True
+                continue
+            self._last_was_space = False
+            if char == "\\":
+                if index >= length:
+                    # A trailing backslash is dropped.
+                    continue
+                char = text[index]
+                index += 1
+                if char == "t":
+                    self._chars.append("\t")
+                elif char == "n":
+                    self._chars.append("\n")
+                elif char == "u":
+                    code = 0
+                    digits = 0
+                    # Up to four hexadecimal digits; a string that ends earlier uses the digits read so far.
+                    while digits < 4 and index < length:
+                        digit = text[index]
+                        index += 1
+                        if digit not in hexdigits:
+                            raise AndroidStringError("invalid unicode escape sequence")
+                        code = (code << 4) | int(digit, 16)
+                        digits += 1
+                    # A surrogate code point has no UTF-8 form (libutils utf32_to_utf8), so AAPT2 writes nothing.
+                    if not 0xD800 <= code <= 0xDFFF:
+                        self._chars.append(chr(code))
+                else:
+                    # \# \@ \? \" \' \\ and any other escaped character stand for the character itself.
+                    self._chars.append(char)
+            elif char == '"':
+                self._quote = not self._quote
+            elif char == "'" and not self._quote:
+                raise AndroidStringError("unescaped apostrophe")
+            else:
+                self._chars.append(char)
+
+    def to_string(self) -> str:
+        return "".join(self._chars)
+
+
+def compiled_android_string(element: ElementTree.Element) -> str:
+    """Returns the text of a <string> resource as the released APK carries it, following
+    ResourceParser::FlattenXmlSubtree of AAPT2 (frameworks/base/tools/aapt2/ResourceParser.cpp)."""
+    # Text segments in document order; None marks the start or end of a span.
+    events: list[str | None] = []
+    saw_span = False
+
+    def visit(node: ElementTree.Element) -> None:
+        nonlocal saw_span
+        if node.text:
+            events.append(node.text)
+        for child in node:
+            # Elements without a namespace (<b>, <i>, <u>, ...) become spans; xliff:g and other namespaced
+            # elements only contribute their text.
+            is_span = isinstance(child.tag, str) and not child.tag.startswith("{")
+            if is_span:
+                saw_span = True
+                events.append(None)
+            visit(child)
+            if is_span:
+                events.append(None)
+            if child.tail:
+                events.append(child.tail)
+
+    visit(element)
+    if events and not saw_span:
+        # Without spans the first segment loses its leading and the last segment its trailing whitespace
+        # before escapes are processed.
+        events[0] = events[0].lstrip(ASCII_WHITESPACE)
+        events[-1] = events[-1].rstrip(ASCII_WHITESPACE)
+    builder = AndroidStringBuilder()
+    for event in events:
+        if event is None:
+            builder.reset_text_state()
+        else:
+            builder.append_text(event)
+    return builder.to_string()
 
 
 def parse_properties(text: str) -> dict[str, str]:

@@ -5,6 +5,12 @@
   "changelog_label_improvement": "Improvement",
   "changelog_label_dependency": "Dependency",
   "$data": {
+    "2026-11-28": {
+      "released_date": "2026/11/28",
+      "fix": [
+        "Plugin descriptions and instructions in the index kept the backslash escapes of `strings.xml` (for plugins that are not installed, the Plugin Center showed text such as `d\\'anciens`): the generator now reads text the way AAPT2 compiles string resources, matching the released APK"
+      ]
+    },
     "2026-11-18": {
       "released_date": "2026/11/18",
       "feature": [

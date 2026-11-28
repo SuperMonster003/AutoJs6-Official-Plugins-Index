@@ -17,6 +17,12 @@
 - [Русский [ru]](https://github.com/SuperMonster003/AutoJs6-Official-Plugins-Index/blob/main/.changelog/CHANGELOG-ru.md)
 - [العربية [ar]](https://github.com/SuperMonster003/AutoJs6-Official-Plugins-Index/blob/main/.changelog/CHANGELOG-ar.md)
 
+## 2026-11-28
+
+_2026/11/28_
+
+- `修復` 索引中的外掛簡介與使用說明保留 `strings.xml` 反斜線轉義的問題 (外掛未安裝時, 外掛中心會顯示 `d\'anciens` 這樣的文字): 生成器現按 AAPT2 編譯字串資源的規則讀取文字, 與已發行 APK 中的一致
+
 ## 2026-11-18
 
 _2026/11/18_

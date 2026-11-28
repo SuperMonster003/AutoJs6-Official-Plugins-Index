@@ -17,6 +17,12 @@
 - [Русский [ru]](https://github.com/SuperMonster003/AutoJs6-Official-Plugins-Index/blob/main/.changelog/CHANGELOG-ru.md)
 - [العربية [ar]](https://github.com/SuperMonster003/AutoJs6-Official-Plugins-Index/blob/main/.changelog/CHANGELOG-ar.md)
 
+## 2026-11-28
+
+_2026/11/28_
+
+- `수정` 인덱스의 플러그인 설명과 사용법에 `strings.xml`의 백슬래시 이스케이프가 남아 있던 문제 (설치되지 않은 플러그인은 플러그인 센터에 `d\'anciens` 같은 문자열이 표시됨). 생성기는 이제 AAPT2가 문자열 리소스를 컴파일하는 규칙으로 텍스트를 읽어 게시된 APK의 문자열과 일치합니다
+
 ## 2026-11-18
 
 _2026/11/18_

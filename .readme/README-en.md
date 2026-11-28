@@ -43,7 +43,7 @@ Version parsing preserves `VERSION_CODE_OFFSET` and APK Builder's paired-host co
 
 Minimum host versions may also use a numeric variable read through the audited trim/nonempty `Properties` accessor from `gradle/*.properties`, as used by 3-Folio EPUB. The generator follows that explicit loader in the same release tag. Missing, duplicate, invalid or escaping references fail generation; an unsupported dynamic minimum is never silently treated as absent.
 
-Published source trees must be complete. If a file listed in that tree cannot be downloaded, generation fails before writing the index instead of treating the file as absent and defaulting its version or dropping artifact admission data. String metadata is merged from `strings.xml` and `strings_*.xml` in each values directory, including nontranslatable application names. Duplicate names within one directory are rejected instead of being resolved by download order. Developer attribution follows the manifest's `org.autojs.plugin.info.AUTHOR` resource, including Gradle `resValue` declarations and flavor overrides. The release publisher is only a fallback when the declared author cannot be resolved. Temporary server errors and connection/read timeouts receive at most three retries with bounded backoff. Missing or forbidden files are not retried, and exhausted retries still fail generation before any incomplete index is written.
+Published source trees must be complete. If a file listed in that tree cannot be downloaded, generation fails before writing the index instead of treating the file as absent and defaulting its version or dropping artifact admission data. String metadata is merged from `strings.xml` and `strings_*.xml` in each values directory, including nontranslatable application names. Text follows the rules AAPT2 applies when compiling string resources (backslash escapes, quotes and whitespace folding), so it matches the released APK; strings AAPT2 would reject are treated as missing. Duplicate names within one directory are rejected instead of being resolved by download order. Developer attribution follows the manifest's `org.autojs.plugin.info.AUTHOR` resource, including Gradle `resValue` declarations and flavor overrides. The release publisher is only a fallback when the declared author cannot be resolved. Temporary server errors and connection/read timeouts receive at most three retries with bounded backoff. Missing or forbidden files are not retried, and exhausted retries still fail generation before any incomplete index is written.
 
 Schema version 2 expands APK-producing `productFlavors` into separate plugin entries. Each entry contains only the APK assets for its `distributionVariant`; `featured` controls whether Plugin Center should show that distribution by default. Metadata is read from the release tag so it stays aligned with the published APKs. An APK that cannot be assigned to exactly one declared flavor, or a configured featured distribution without an APK, makes generation fail.
 
@@ -137,6 +137,12 @@ Every language produces `.readme/README-<code>.md` and `.changelog/CHANGELOG-<co
 ## Changelog
 
 Repository changes are recorded by date. Plugin release versions remain in the generated plugin index and admission manifests.
+
+### 2026-11-28
+
+_2026/11/28_
+
+- `Fix` Plugin descriptions and instructions in the index kept the backslash escapes of `strings.xml` (for plugins that are not installed, the Plugin Center showed text such as `d\'anciens`): the generator now reads text the way AAPT2 compiles string resources, matching the released APK
 
 ### 2026-11-18
 

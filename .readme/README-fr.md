@@ -43,7 +43,7 @@ L'analyse des versions conserve `VERSION_CODE_OFFSET` et la version Android comp
 
 La version minimale de l'hôte peut aussi utiliser une variable numérique lue dans `gradle/*.properties` via l'accesseur `Properties` vérifié qui supprime les espaces périphériques et refuse les valeurs vides, comme dans 3-Folio EPUB. Le générateur suit ce chargement explicite dans la même étiquette de version. Une référence absente, dupliquée, invalide ou sortant du périmètre fait échouer la génération; un minimum dynamique non pris en charge n'est jamais considéré comme absent.
 
-Les arborescences sources publiées doivent être complètes. Si un fichier répertorié ne peut pas être téléchargé, la génération échoue avant l'écriture au lieu de le considérer comme absent, de prendre une version par défaut ou de supprimer les données d'admission. Les métadonnées textuelles fusionnent `strings.xml` et `strings_*.xml` de chaque répertoire values, y compris les noms d'application non traduisibles. Les doublons dans un même répertoire sont refusés, sans arbitrage par ordre de téléchargement. L'auteur suit la ressource de manifeste `org.autojs.plugin.info.AUTHOR`, y compris les déclarations Gradle `resValue` et les remplacements par variante. Le compte publiant la version sert seulement de repli si l'auteur déclaré ne peut pas être résolu. Les erreurs serveur temporaires et délais de connexion ou de lecture déclenchent au plus trois nouvelles tentatives avec attente progressive bornée. Les fichiers absents ou interdits ne sont pas réessayés; l'épuisement des tentatives fait toujours échouer la génération avant toute écriture incomplète.
+Les arborescences sources publiées doivent être complètes. Si un fichier répertorié ne peut pas être téléchargé, la génération échoue avant l'écriture au lieu de le considérer comme absent, de prendre une version par défaut ou de supprimer les données d'admission. Les métadonnées textuelles fusionnent `strings.xml` et `strings_*.xml` de chaque répertoire values, y compris les noms d'application non traduisibles. Le texte suit les règles qu'AAPT2 applique en compilant les ressources de chaînes (échappements par barre oblique inverse, guillemets et regroupement des espaces), il correspond donc à l'APK publié; les chaînes qu'AAPT2 refuserait sont considérées comme absentes. Les doublons dans un même répertoire sont refusés, sans arbitrage par ordre de téléchargement. L'auteur suit la ressource de manifeste `org.autojs.plugin.info.AUTHOR`, y compris les déclarations Gradle `resValue` et les remplacements par variante. Le compte publiant la version sert seulement de repli si l'auteur déclaré ne peut pas être résolu. Les erreurs serveur temporaires et délais de connexion ou de lecture déclenchent au plus trois nouvelles tentatives avec attente progressive bornée. Les fichiers absents ou interdits ne sont pas réessayés; l'épuisement des tentatives fait toujours échouer la génération avant toute écriture incomplète.
 
 Le schéma 2 développe les `productFlavors` produisant des APK en entrées distinctes. Chaque entrée contient uniquement les APK de son `distributionVariant`; `featured` décide si le centre de plugins affiche cette distribution par défaut. Les métadonnées sont lues depuis l'étiquette de version pour correspondre aux APK publiés. Un APK impossible à attribuer à une seule variante déclarée, ou une distribution recommandée sans APK, fait échouer la génération.
 
@@ -137,6 +137,12 @@ Chaque langue produit `.readme/README-<code>.md` et `.changelog/CHANGELOG-<code>
 ## Journal des modifications
 
 Les changements du dépôt sont classés par date. Les versions des plugins restent dans l'index généré et les manifestes d'admission.
+
+### 2026-11-28
+
+_2026/11/28_
+
+- `Correctif` Les descriptions et instructions des plugins dans l'index conservaient les échappements par barre oblique inverse de `strings.xml` (pour les plugins non installés, le centre de plugins affichait un texte comme `d\'anciens`): le générateur lit désormais le texte selon les règles de compilation des ressources de chaînes d'AAPT2, comme dans l'APK publié
 
 ### 2026-11-18
 

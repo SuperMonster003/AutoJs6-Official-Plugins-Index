@@ -5,6 +5,12 @@
   "changelog_label_improvement": "优化",
   "changelog_label_dependency": "依赖",
   "$data": {
+    "2026-11-28": {
+      "released_date": "2026/11/28",
+      "fix": [
+        "索引里的插件简介与使用说明保留 `strings.xml` 反斜杠转义的问题 (插件未安装时, 插件中心会显示 `d\\'anciens` 这样的文字): 生成器现在按 AAPT2 编译字符串资源的规则读取文字, 与已发布 APK 中的一致"
+      ]
+    },
     "2026-11-18": {
       "released_date": "2026/11/18",
       "feature": [

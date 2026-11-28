@@ -17,6 +17,12 @@ Repository changes are recorded by date. Plugin release versions remain in the g
 - [Русский [ru]](https://github.com/SuperMonster003/AutoJs6-Official-Plugins-Index/blob/main/.changelog/CHANGELOG-ru.md)
 - [العربية [ar]](https://github.com/SuperMonster003/AutoJs6-Official-Plugins-Index/blob/main/.changelog/CHANGELOG-ar.md)
 
+## 2026-11-28
+
+_2026/11/28_
+
+- `Fix` Plugin descriptions and instructions in the index kept the backslash escapes of `strings.xml` (for plugins that are not installed, the Plugin Center showed text such as `d\'anciens`): the generator now reads text the way AAPT2 compiles string resources, matching the released APK
+
 ## 2026-11-18
 
 _2026/11/18_

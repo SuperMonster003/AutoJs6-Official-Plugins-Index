@@ -5,6 +5,12 @@
   "changelog_label_improvement": "優化",
   "changelog_label_dependency": "相依性",
   "$data": {
+    "2026-11-28": {
+      "released_date": "2026/11/28",
+      "fix": [
+        "索引中的外掛簡介與使用說明保留 `strings.xml` 反斜線跳脫字元的問題 (外掛未安裝時, 外掛中心會顯示 `d\\'anciens` 這樣的文字): 產生器現在依 AAPT2 編譯字串資源的規則讀取文字, 與已發行 APK 中的一致"
+      ]
+    },
     "2026-11-18": {
       "released_date": "2026/11/18",
       "feature": [

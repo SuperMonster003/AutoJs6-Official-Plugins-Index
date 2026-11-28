@@ -17,6 +17,12 @@ Los cambios del repositorio se registran por fecha. Las versiones de plugins per
 - [Русский [ru]](https://github.com/SuperMonster003/AutoJs6-Official-Plugins-Index/blob/main/.changelog/CHANGELOG-ru.md)
 - [العربية [ar]](https://github.com/SuperMonster003/AutoJs6-Official-Plugins-Index/blob/main/.changelog/CHANGELOG-ar.md)
 
+## 2026-11-28
+
+_2026/11/28_
+
+- `Corrección` Las descripciones e instrucciones de los plugins en el índice conservaban los escapes con barra invertida de `strings.xml` (para plugins no instalados, el Centro de plugins mostraba textos como `d\'anciens`): el generador ahora lee el texto con las reglas con que AAPT2 compila los recursos de cadenas, igual que en el APK publicado
+
 ## 2026-11-18
 
 _2026/11/18_

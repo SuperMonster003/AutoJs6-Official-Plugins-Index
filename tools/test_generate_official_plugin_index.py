@@ -1414,5 +1414,115 @@ class PublishedHostDeferralTest(unittest.TestCase):
         return [entry["releases"][0]["versionName"] for entry in entries]
 
 
+class AndroidStringEscapeTest(unittest.TestCase):
+    """parse_strings_xml returns the text a released APK carries, as AAPT2 compiles <string> resources."""
+
+    BS = "\\"
+
+    @staticmethod
+    def strings(body):
+        return generator.parse_strings_xml(
+            '<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">' + body + "</resources>"
+        )
+
+    def compiled(self, value):
+        return self.strings(f'<string name="s">{value}</string>').get("s")
+
+    def test_each_escape_stands_for_its_character(self):
+        bs = self.BS
+        cases = {
+            f"d{bs}'anciens": "d'anciens",
+            f"{bs}\"bun{bs}\"": '"bun"',
+            f"{bs}@string/name": "@string/name",
+            f"{bs}?attr/name": "?attr/name",
+            f"{bs}#1": "#1",
+            f"C:{bs}{bs}temp": "C:" + bs + "temp",
+            f"line{bs}nnext": "line" + chr(10) + "next",
+            f"a{bs}tb": "a" + chr(9) + "b",
+            f"{bs}u00e9t{bs}u00C9": chr(0xE9) + "t" + chr(0xC9),
+            f"{bs}x{bs}%": "x%",
+        }
+        for source, expected in cases.items():
+            with self.subTest(source=source):
+                self.assertEqual(expected, self.compiled(source))
+
+    def test_unicode_escape_edge_cases_follow_aapt2(self):
+        bs = self.BS
+        # The string ends before four digits: the digits read so far make the code point.
+        self.assertEqual("A", self.compiled(f"{bs}u41"))
+        # A surrogate has no UTF-8 form, so AAPT2 writes nothing for it.
+        self.assertEqual("ab", self.compiled(f"a{bs}ud83db"))
+        # A trailing backslash is dropped.
+        self.assertEqual("end", self.compiled(f"end{bs}"))
+
+    def test_strings_aapt2_rejects_are_left_out(self):
+        bs = self.BS
+        values = self.strings(
+            f'<string name="apostrophe">l\'ancien</string>'
+            f'<string name="unicode">{bs}u00g1</string>'
+            '<string name="ok">fine</string>'
+        )
+        self.assertEqual({"ok": "fine"}, values)
+
+    def test_whitespace_folds_outside_quotes_and_is_kept_inside(self):
+        nl = chr(10)
+        self.assertEqual("a b c", self.compiled(f"  a   b{nl}        c  "))
+        self.assertEqual("  a   b  ", self.compiled('"  a   b  "'))
+        self.assertEqual("keep  this and fold", self.compiled('"keep  this" and   fold'))
+        self.assertEqual("it's", self.compiled("\"it's\""))
+        # &quot; reaches AAPT2 as a quote after XML decoding and toggles quoting the same way.
+        self.assertEqual("x  y", self.compiled("&quot;x  y&quot;"))
+        # A string that compiles to nothing is left out, as before.
+        self.assertIsNone(self.compiled(f"   {nl}   "))
+
+    def test_xml_entities_are_decoded_once(self):
+        self.assertEqual("a & b < c", self.compiled("a &amp; b &lt; c"))
+        self.assertEqual("&lt;tag&gt;", self.compiled("&amp;lt;tag&amp;gt;"))
+        self.assertEqual("R&notes", self.compiled("R&amp;notes"))
+
+    def test_xliff_and_spans_contribute_their_text(self):
+        self.assertEqual(
+            "Hello %1$s !",
+            self.compiled(' Hello <xliff:g id="name" example="Bob">%1$s</xliff:g> ! '),
+        )
+        # With a span AAPT2 keeps the outer whitespace and restarts folding at each span boundary.
+        self.assertEqual(" bold  text ", self.compiled("<b> bold </b> text "))
+
+    def test_real_samples(self):
+        bs = self.BS
+        french = (
+            f"Pour migrer d{bs}'anciens scripts Auto.js 4.x: les exécute avec le moteur Auto.js 4 embarqué "
+            "pour comparer les résultats avec AutoJs6; inutile pour la plupart des utilisateurs"
+        )
+        self.assertEqual(
+            "Pour migrer d'anciens scripts Auto.js 4.x: les exécute avec le moteur Auto.js 4 embarqué "
+            "pour comparer les résultats avec AutoJs6; inutile pour la plupart des utilisateurs",
+            self.compiled(french),
+        )
+        bun = (
+            f"Put {bs}\"bun{bs}\"; alone on the first line of a JS or TS file, then run it from AutoJs6 as usual. "
+            "Each run executes that single file only: npm dependencies are never auto-installed, "
+            "and AutoJs6 built-in functions are not available inside Bun scripts."
+        )
+        self.assertEqual(
+            "Put \"bun\"; alone on the first line of a JS or TS file, then run it from AutoJs6 as usual. "
+            "Each run executes that single file only: npm dependencies are never auto-installed, "
+            "and AutoJs6 built-in functions are not available inside Bun scripts.",
+            self.compiled(bun),
+        )
+        bun_zh = f"在 JS 或 TS 文件第一行单独写上 {bs}\"bun{bs}\";, 然后照常从 AutoJs6 运行该文件."
+        self.assertEqual("在 JS 或 TS 文件第一行单独写上 \"bun\";, 然后照常从 AutoJs6 运行该文件.", self.compiled(bun_zh))
+
+    def test_strings_without_escapes_are_unchanged(self):
+        for value in (
+            "Lua 5.4 runtime for AutoJs6 scripts.",
+            "为 AutoJs6 提供 OpenCV 图像处理能力 (images 模块)",
+            "Возможности: 100% (beta), a/b, C++ & co.",
+            "تشغيل سكربتات AutoJs6",
+        ):
+            with self.subTest(value=value):
+                self.assertEqual(value, self.compiled(value.replace("&", "&amp;")))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -43,7 +43,7 @@ El análisis de versiones conserva `VERSION_CODE_OFFSET` y la versión Android c
 
 Las versiones mínimas del host también pueden usar una variable numérica leída de `gradle/*.properties` mediante el acceso `Properties` auditado que elimina espacios externos y comprueba que no esté vacío, como hace 3-Folio EPUB. El generador sigue ese cargador explícito en la misma etiqueta de versión. Las referencias ausentes, duplicadas, inválidas o fuera del ámbito hacen fallar la generación; un mínimo dinámico no admitido nunca se considera ausente en silencio.
 
-Los árboles de código publicados deben estar completos. Si no se puede descargar un archivo listado, la generación falla antes de escribir, en lugar de tratarlo como ausente y usar una versión predeterminada o descartar datos de admisión. Los textos se combinan desde `strings.xml` y `strings_*.xml` de cada directorio values, incluidos nombres de aplicación no traducibles. Los nombres duplicados en un directorio se rechazan, sin resolverlos por orden de descarga. La autoría sigue el recurso de manifiesto `org.autojs.plugin.info.AUTHOR`, incluidas declaraciones Gradle `resValue` y reemplazos por variante. El publicador solo se usa si no puede resolverse el autor declarado. Los errores temporales del servidor y los tiempos de espera de conexión o lectura reciben como máximo tres reintentos con espera progresiva limitada. Los archivos ausentes o prohibidos no se reintentan; agotar los reintentos sigue haciendo fallar la generación antes de escribir un índice incompleto.
+Los árboles de código publicados deben estar completos. Si no se puede descargar un archivo listado, la generación falla antes de escribir, en lugar de tratarlo como ausente y usar una versión predeterminada o descartar datos de admisión. Los textos se combinan desde `strings.xml` y `strings_*.xml` de cada directorio values, incluidos nombres de aplicación no traducibles. El texto sigue las reglas que aplica AAPT2 al compilar recursos de cadenas (escapes con barra invertida, comillas y plegado de espacios), por lo que coincide con el APK publicado; las cadenas que AAPT2 rechazaría se tratan como ausentes. Los nombres duplicados en un directorio se rechazan, sin resolverlos por orden de descarga. La autoría sigue el recurso de manifiesto `org.autojs.plugin.info.AUTHOR`, incluidas declaraciones Gradle `resValue` y reemplazos por variante. El publicador solo se usa si no puede resolverse el autor declarado. Los errores temporales del servidor y los tiempos de espera de conexión o lectura reciben como máximo tres reintentos con espera progresiva limitada. Los archivos ausentes o prohibidos no se reintentan; agotar los reintentos sigue haciendo fallar la generación antes de escribir un índice incompleto.
 
 El esquema 2 expande los `productFlavors` que producen APK en entradas separadas. Cada entrada contiene solo los APK de su `distributionVariant`; `featured` controla si el Centro de plugins muestra esa distribución por defecto. Los metadatos se leen de la etiqueta de versión para coincidir con los APK publicados. Si un APK no puede asignarse exactamente a una variante declarada o una distribución destacada no tiene APK, la generación falla.
 
@@ -137,6 +137,12 @@ Cada idioma genera `.readme/README-<code>.md` y `.changelog/CHANGELOG-<code>.md`
 ## Registro de cambios
 
 Los cambios del repositorio se registran por fecha. Las versiones de plugins permanecen en el índice generado y los manifiestos de admisión.
+
+### 2026-11-28
+
+_2026/11/28_
+
+- `Corrección` Las descripciones e instrucciones de los plugins en el índice conservaban los escapes con barra invertida de `strings.xml` (para plugins no instalados, el Centro de plugins mostraba textos como `d\'anciens`): el generador ahora lee el texto con las reglas con que AAPT2 compila los recursos de cadenas, igual que en el APK publicado
 
 ### 2026-11-18
 

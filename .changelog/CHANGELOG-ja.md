@@ -17,6 +17,12 @@
 - [Русский [ru]](https://github.com/SuperMonster003/AutoJs6-Official-Plugins-Index/blob/main/.changelog/CHANGELOG-ru.md)
 - [العربية [ar]](https://github.com/SuperMonster003/AutoJs6-Official-Plugins-Index/blob/main/.changelog/CHANGELOG-ar.md)
 
+## 2026-11-28
+
+_2026/11/28_
+
+- `修正` インデックス内のプラグインの説明と使い方に `strings.xml` のバックスラッシュによるエスケープが残る問題 (未インストールのプラグインでは, プラグインセンターに `d\'anciens` のような文字列が表示されていました). 生成器は AAPT2 が文字列リソースをコンパイルするときの規則で読み取るようになり, 公開済み APK の文字列と一致します
+
 ## 2026-11-18
 
 _2026/11/18_

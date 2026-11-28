@@ -17,6 +17,12 @@ Les changements du dépôt sont classés par date. Les versions des plugins rest
 - [Русский [ru]](https://github.com/SuperMonster003/AutoJs6-Official-Plugins-Index/blob/main/.changelog/CHANGELOG-ru.md)
 - [العربية [ar]](https://github.com/SuperMonster003/AutoJs6-Official-Plugins-Index/blob/main/.changelog/CHANGELOG-ar.md)
 
+## 2026-11-28
+
+_2026/11/28_
+
+- `Correctif` Les descriptions et instructions des plugins dans l'index conservaient les échappements par barre oblique inverse de `strings.xml` (pour les plugins non installés, le centre de plugins affichait un texte comme `d\'anciens`): le générateur lit désormais le texte selon les règles de compilation des ressources de chaînes d'AAPT2, comme dans l'APK publié
+
 ## 2026-11-18
 
 _2026/11/18_

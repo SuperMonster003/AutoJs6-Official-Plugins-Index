@@ -17,6 +17,12 @@
 - [Русский [ru]](https://github.com/SuperMonster003/AutoJs6-Official-Plugins-Index/blob/main/.changelog/CHANGELOG-ru.md)
 - [العربية [ar]](https://github.com/SuperMonster003/AutoJs6-Official-Plugins-Index/blob/main/.changelog/CHANGELOG-ar.md)
 
+## 2026-11-28
+
+_2026/11/28_
+
+- `修复` 索引里的插件简介与使用说明保留 `strings.xml` 反斜杠转义的问题 (插件未安装时, 插件中心会显示 `d\'anciens` 这样的文字): 生成器现在按 AAPT2 编译字符串资源的规则读取文字, 与已发布 APK 中的一致
+
 ## 2026-11-18
 
 _2026/11/18_

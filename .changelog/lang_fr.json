@@ -5,6 +5,12 @@
   "changelog_label_improvement": "Amélioration",
   "changelog_label_dependency": "Dépendance",
   "$data": {
+    "2026-11-28": {
+      "released_date": "2026/11/28",
+      "fix": [
+        "Les descriptions et instructions des plugins dans l'index conservaient les échappements par barre oblique inverse de `strings.xml` (pour les plugins non installés, le centre de plugins affichait un texte comme `d\\'anciens`): le générateur lit désormais le texte selon les règles de compilation des ressources de chaînes d'AAPT2, comme dans l'APK publié"
+      ]
+    },
     "2026-11-18": {
       "released_date": "2026/11/18",
       "feature": [
