@@ -11086,19 +11086,19 @@
         "values-zh-rTW": "\u4f9d\u81ea\u7136\u8a9e\u8a00\u76ee\u6a19\u9078\u64c7\u5df2\u767b\u8a18\u6307\u4ee4\u78bc\u4e26\u9010\u6b65\u64cd\u4f5c\u4ecb\u9762\u5b8c\u6210\u4efb\u52d9"
       },
       "localizedInstructionHardCoded": {},
-      "instructionMarkdownUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stove-Agent/refs/tags/v1.4.1/app/src/main/res/raw/plugin_instruction.md",
+      "instructionMarkdownUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stove-Agent/refs/tags/v1.5.0/app/src/main/res/raw/plugin_instruction.md",
       "localizedInstructionMarkdownUrls": {
-        "raw-ar": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stove-Agent/refs/tags/v1.4.1/app/src/main/res/raw-ar/plugin_instruction.md",
-        "raw-en": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stove-Agent/refs/tags/v1.4.1/app/src/main/res/raw-en/plugin_instruction.md",
-        "raw-es": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stove-Agent/refs/tags/v1.4.1/app/src/main/res/raw-es/plugin_instruction.md",
-        "raw-fr": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stove-Agent/refs/tags/v1.4.1/app/src/main/res/raw-fr/plugin_instruction.md",
-        "raw-ja": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stove-Agent/refs/tags/v1.4.1/app/src/main/res/raw-ja/plugin_instruction.md",
-        "raw-ko": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stove-Agent/refs/tags/v1.4.1/app/src/main/res/raw-ko/plugin_instruction.md",
-        "raw-ru": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stove-Agent/refs/tags/v1.4.1/app/src/main/res/raw-ru/plugin_instruction.md",
-        "raw-zh-rHK": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stove-Agent/refs/tags/v1.4.1/app/src/main/res/raw-zh-rHK/plugin_instruction.md",
-        "raw-zh-rTW": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stove-Agent/refs/tags/v1.4.1/app/src/main/res/raw-zh-rTW/plugin_instruction.md",
-        "raw-zh": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stove-Agent/refs/tags/v1.4.1/app/src/main/res/raw-zh/plugin_instruction.md",
-        "raw": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stove-Agent/refs/tags/v1.4.1/app/src/main/res/raw/plugin_instruction.md"
+        "raw-ar": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stove-Agent/refs/tags/v1.5.0/app/src/main/res/raw-ar/plugin_instruction.md",
+        "raw-en": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stove-Agent/refs/tags/v1.5.0/app/src/main/res/raw-en/plugin_instruction.md",
+        "raw-es": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stove-Agent/refs/tags/v1.5.0/app/src/main/res/raw-es/plugin_instruction.md",
+        "raw-fr": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stove-Agent/refs/tags/v1.5.0/app/src/main/res/raw-fr/plugin_instruction.md",
+        "raw-ja": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stove-Agent/refs/tags/v1.5.0/app/src/main/res/raw-ja/plugin_instruction.md",
+        "raw-ko": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stove-Agent/refs/tags/v1.5.0/app/src/main/res/raw-ko/plugin_instruction.md",
+        "raw-ru": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stove-Agent/refs/tags/v1.5.0/app/src/main/res/raw-ru/plugin_instruction.md",
+        "raw-zh-rHK": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stove-Agent/refs/tags/v1.5.0/app/src/main/res/raw-zh-rHK/plugin_instruction.md",
+        "raw-zh-rTW": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stove-Agent/refs/tags/v1.5.0/app/src/main/res/raw-zh-rTW/plugin_instruction.md",
+        "raw-zh": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stove-Agent/refs/tags/v1.5.0/app/src/main/res/raw-zh/plugin_instruction.md",
+        "raw": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stove-Agent/refs/tags/v1.5.0/app/src/main/res/raw/plugin_instruction.md"
       },
       "author": "SuperMonster003",
       "collaborators": [],
@@ -11109,23 +11109,23 @@
       "featured": true,
       "releases": [
         {
-          "versionName": "1.4.1",
-          "versionCode": 458,
-          "versionDate": "2026-11-19",
-          "changelogUrl": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stove-Agent/releases/tag/v1.4.1",
-          "changelogText": "3-Stove Agent 1.4.1\n\nOfficial APKs signed with the AutoJs6 release certificate.\n\nSource: `5e0e9571b880b1edca583c6b2bb5d0a5d624c0c6`\n\nPublished release.\n\n- Fix: When the script directories set in 3-Stove Agent did not meet the AutoJs6 requirements (such as a missing directory, one outside shared storage, or a parent of the AutoJs6 working directory), the first connection only showed a 15-second timeout without a reason, and the directories were only reported as not accepted when changed while already connected; AutoJs6 6.8.1 now answers that the directories were rejected as soon as the connection request arrives, and the workbench shows the directory requirements at once (with AutoJs6 6.8.0 they still appear only after the timeout). The settings description and the notice now state the actual AutoJs6 rules (they only said \"not a parent of the working directory\", while the working directory itself was not accepted either at the time; since AutoJs6 6.8.1 the working directory itself may be entered) (AutoJs6 issue #589)\n- Fix: When a call to a local model (such as Gemma 4 in 3-Stone AI) exceeded the model time limit, the task result only carried the MODEL_TIMEOUT code without a reason; it now names the likely causes (the model still loading, the system restricting the AI plugin in the background, an input too large) and what to do, and states separately when the plugin serving the model did not respond to AutoJs6 within 20 seconds (the latter needs AutoJs6 6.8.1) (AutoJs6 issue #589)\n- Fix: With an OpenAI-compatible service that accepts response_format but does not enforce it (such as Zhipu GLM), the model replied inside a Markdown fence and tasks failed consistently with DECISION_UNPARSABLE (both repairs kept the fence); now the first valid JSON object in the reply is used (the step record shows parseMode EXTRACTED) and a progress line on the workbench says that this model source ignores the response schema; fenced ask / done text replies in native tool-calling mode are accepted the same way (issue #1)\n- Improvement: After you tap \"Connect to AutoJs6\", if the request did not reach AutoJs6 because it is not running (for example, ColorOS does not let other apps start AutoJs6 in the background), AutoJs6 now opens by itself to finish connecting, so there is no need to tap \"Open AutoJs6\"; the automatic connection when the workbench opens never switches to AutoJs6. Needs AutoJs6 6.8.1 or later (not released yet)\n- Improvement: While waiting for a local model, the progress line of the workbench shows why it is waiting and the seconds waited, and shows how long the wait took once the model answers (scripts receive these as ordinary progress events); new device check script .python/device_local_model_check.py measures the per-phase times of a local model on a connected device, from a cold start and with a warm engine\n- Improvement: The Version history page is now the Release history page and expands and collapses by version: a collapsed version shows its date and the number of entries per category, an expanded one names each category once; all versions can be expanded or collapsed at once, the newest one opens expanded and the subtitle shows the plugin name\n- Improvement: Rewrote the instructions shown in the Plugin Center in five parts: getting started, main features, using it in scripts, requirements and FAQ\n- Improvement: The menu at the top right of the settings page adds \"Open general settings\", which opens the general settings page of this plugin in AutoJs6 (requires AutoJs6 6.8.1 or later; earlier versions do not show the menu item)\n- Dependency: Upgrade the three-stove-agent-api local module (from AutoJs6 host build 52ba898be7, hash-locked); the connection result now reads its constants directly, including the new reason code ROOTS_REJECTED (script directories not accepted)\n- Dependency: Add Jetpack Compose BOM version 2026.09.00 and androidx.activity:activity-compose version 1.12.2 (release history page)\n\nAPK checksums are in `SHA256SUMS`.",
+          "versionName": "1.5.0",
+          "versionCode": 468,
+          "versionDate": "2026-11-29",
+          "changelogUrl": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stove-Agent/releases/tag/v1.5.0",
+          "changelogText": "3-Stove Agent 1.5.0\n\nOfficial APKs signed with the AutoJs6 release certificate.\n\nSource: `0c2708e49adb009f34c2be6eb21aee563b3583b0`\n\nPublished release.\n\n- Improvement: While resident listening is on, other apps and scripts that dictate through 3-Macaw Speech (for example the voice conversation of 3-Stone AI, a script's speech.listen or 3-Macaw Speech's own voice input) no longer find the microphone busy: resident listening pauses, its notification and the settings page say \"Paused: another dictation is using the microphone\", and it waits for the wake word again once the dictation ends. Requires 3-Macaw Speech 1.6.0 or later; earlier versions keep the previous behavior\n- Dependency: Upgrade the speech-api local module to contract version 3 (from AutoJs6 host build 1b95cc0201, hash-locked); resident listening opens the background wake session of 3-Macaw Speech with it\n\nAPK checksums are in `SHA256SUMS`.",
           "assets": [
             {
-              "name": "autojs6-plugin-three-stove-agent-v1.4.1-b1bf8d48.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stove-Agent/releases/download/v1.4.1/autojs6-plugin-three-stove-agent-v1.4.1-b1bf8d48.apk",
-              "size": 3721369,
-              "digest": "sha256:df73c5d6c6454d2339f9a21c15fc99aa0867ec0d3bb0995ba46de162cb305fd4",
-              "sha256": "df73c5d6c6454d2339f9a21c15fc99aa0867ec0d3bb0995ba46de162cb305fd4",
+              "name": "autojs6-plugin-three-stove-agent-v1.5.0-40c50281.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stove-Agent/releases/download/v1.5.0/autojs6-plugin-three-stove-agent-v1.5.0-40c50281.apk",
+              "size": 3726497,
+              "digest": "sha256:f16ff3b69c0c557b112295bc638847127a0cf347d5ef41bd02d21c030ef9b21f",
+              "sha256": "f16ff3b69c0c557b112295bc638847127a0cf347d5ef41bd02d21c030ef9b21f",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "1.4.1",
-              "versionCode": 458,
+              "versionName": "1.5.0",
+              "versionCode": 468,
               "packageName": "io.github.supermonster003.autojs6.plugin.three.stove.agent",
               "supportedAbis": [
                 "arm64-v8a",
@@ -11133,7 +11133,7 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "5e0e9571b880b1edca583c6b2bb5d0a5d624c0c6"
+              "sourceCommit": "0c2708e49adb009f34c2be6eb21aee563b3583b0"
             }
           ],
           "prerelease": false,
