@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-Three-Stone-AI",
+  "releaseTag": "v1.9.0",
+  "sourceCommit": "04549dfbe446e1d0edb846a6ae47b225b8bff0ce",
+  "packageName": "io.github.supermonster003.autojs6.plugin.threestoneai",
+  "versionName": "1.9.0",
+  "versionCode": 393,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-three-stone-ai-v1.9.0-universal-194D1986.apk",
+      "sha256": "2752c6dc3816179958d061654329cd807ccbdb5b86a23deeafc0812f1ec23250",
+      "sizeBytes": 51305539
+    },
+    {
+      "name": "autojs6-plugin-three-stone-ai-v1.9.0-armeabi-v7a-F2D2CED2.apk",
+      "sha256": "0d4d842c6966b4e3dc328dd77d6ffdac0aecc8b6e337c39c33dd17e75de27e04",
+      "sizeBytes": 4823935
+    },
+    {
+      "name": "autojs6-plugin-three-stone-ai-v1.9.0-x86_64-256A1442.apk",
+      "sha256": "c574922d3580e2cb1701e1842254dbdf038751b4a9adb696e846e09d8414f69c",
+      "sizeBytes": 30055153
+    },
+    {
+      "name": "autojs6-plugin-three-stone-ai-v1.9.0-x86-BFD6F99C.apk",
+      "sha256": "a790bcea023f60c9bf3e3f361873a97d7fa93c038928f003d67c87b7ad06ba47",
+      "sizeBytes": 4825959
+    },
+    {
+      "name": "autojs6-plugin-three-stone-ai-v1.9.0-arm64-v8a-7C6B3AE6.apk",
+      "sha256": "dda855d859f17c3f533947039a0e3529b0ffd7fdcacfb910aec8a5431b2061de",
+      "sizeBytes": 26032399
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ]
+}
