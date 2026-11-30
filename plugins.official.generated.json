@@ -11825,19 +11825,19 @@
         "values-zh-rTW": "\u8b80\u53d6, \u7b97\u7e6a, \u5408\u4f75, \u5206\u5272, \u7522\u751f, \u58d3\u7e2e\u8207\u52a0\u5bc6 PDF \u6a94\u6848, \u53ef\u586b\u5beb\u8868\u55ae\u8207\u52a0\u4e0a\u6d6e\u6c34\u5370, \u5167\u5efa\u6aa2\u8996\u5668\u8207\u6a94\u6848\u7ba1\u7406\u54e1\u5165\u53e3"
       },
       "localizedInstructionHardCoded": {},
-      "instructionMarkdownUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/refs/tags/v1.1.0/app/src/main/res/raw/plugin_instruction.md",
+      "instructionMarkdownUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/refs/tags/v1.1.1/app/src/main/res/raw/plugin_instruction.md",
       "localizedInstructionMarkdownUrls": {
-        "raw-ar": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/refs/tags/v1.1.0/app/src/main/res/raw-ar/plugin_instruction.md",
-        "raw-en": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/refs/tags/v1.1.0/app/src/main/res/raw-en/plugin_instruction.md",
-        "raw-es": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/refs/tags/v1.1.0/app/src/main/res/raw-es/plugin_instruction.md",
-        "raw-fr": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/refs/tags/v1.1.0/app/src/main/res/raw-fr/plugin_instruction.md",
-        "raw-ja": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/refs/tags/v1.1.0/app/src/main/res/raw-ja/plugin_instruction.md",
-        "raw-ko": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/refs/tags/v1.1.0/app/src/main/res/raw-ko/plugin_instruction.md",
-        "raw-ru": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/refs/tags/v1.1.0/app/src/main/res/raw-ru/plugin_instruction.md",
-        "raw-zh-rHK": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/refs/tags/v1.1.0/app/src/main/res/raw-zh-rHK/plugin_instruction.md",
-        "raw-zh-rTW": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/refs/tags/v1.1.0/app/src/main/res/raw-zh-rTW/plugin_instruction.md",
-        "raw-zh": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/refs/tags/v1.1.0/app/src/main/res/raw-zh/plugin_instruction.md",
-        "raw": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/refs/tags/v1.1.0/app/src/main/res/raw/plugin_instruction.md"
+        "raw-ar": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/refs/tags/v1.1.1/app/src/main/res/raw-ar/plugin_instruction.md",
+        "raw-en": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/refs/tags/v1.1.1/app/src/main/res/raw-en/plugin_instruction.md",
+        "raw-es": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/refs/tags/v1.1.1/app/src/main/res/raw-es/plugin_instruction.md",
+        "raw-fr": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/refs/tags/v1.1.1/app/src/main/res/raw-fr/plugin_instruction.md",
+        "raw-ja": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/refs/tags/v1.1.1/app/src/main/res/raw-ja/plugin_instruction.md",
+        "raw-ko": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/refs/tags/v1.1.1/app/src/main/res/raw-ko/plugin_instruction.md",
+        "raw-ru": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/refs/tags/v1.1.1/app/src/main/res/raw-ru/plugin_instruction.md",
+        "raw-zh-rHK": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/refs/tags/v1.1.1/app/src/main/res/raw-zh-rHK/plugin_instruction.md",
+        "raw-zh-rTW": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/refs/tags/v1.1.1/app/src/main/res/raw-zh-rTW/plugin_instruction.md",
+        "raw-zh": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/refs/tags/v1.1.1/app/src/main/res/raw-zh/plugin_instruction.md",
+        "raw": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/refs/tags/v1.1.1/app/src/main/res/raw/plugin_instruction.md"
       },
       "author": "SuperMonster003",
       "collaborators": [],
@@ -11848,23 +11848,23 @@
       "featured": true,
       "releases": [
         {
-          "versionName": "1.1.0",
-          "versionCode": 134,
-          "versionDate": "2026-11-22",
-          "changelogUrl": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/releases/tag/v1.1.0",
-          "changelogText": "Official APK signed with the AutoJs6 release certificate.\n\nSource: `51704d46ce15f6a86c47dbd5cfde08b130cfce88`\n\nNew features:\n\n- Forms: `pdf.forms` and `pdf.fillForm` read form fields (text fields, check boxes, radio buttons, combo boxes, list boxes) and fill them in by field name, optionally flattened into ordinary page content; `pdf.info` adds the number of form fields.\n- Watermarks and page numbers: `pdf.watermark` and `pdf.stamp` add text or image watermarks, page numbers, headers and footers, with position, rotation, opacity, tiling and the pages they apply to.\n- Searchable PDF: `pdf.makeSearchable` writes an invisible text layer into scanned pages with an OCR plugin, so their text can be searched and copied; `pdf.addTextLayer` writes results a script recognized itself.\n- Compression: `pdf.compress` re-encodes embedded images and compresses streams, can remove metadata, and offers the low / medium / high presets or custom resolution and quality; the result gives the size before and after.\n- Properties and outline: `pdf.setInfo` changes the title, author, subject, keywords, creator and other document properties, and `pdf.setOutline` rewrites or removes the outline in the shape `pdf.outline` returns.\n- Every new method has an Async form and a method of the same name on `PdfDocument`, and works in Node.js, Bun and apps packaged by AutoJs6 too; results of methods that write files also carry `warningCodes`, so scripts can handle the hints by code.\n- Toolbox: 5 new tools, \"Add watermark to PDF\", \"Add page numbers\", \"Compress PDF\", \"Fill in form\" and \"Document properties\", 13 in all; the one-page preview of the watermark and page numbers tools turns to any page, and numeric options accept custom values besides the presets.\n- The result page of toolbox and file manager actions can write the run as a Rhino, Node.js or Bun script, with \"Copy script\", \"Save as .js\" and \"Open in AutoJs6\"; passwords are left as null for you to fill in.\n- AutoJs6 file manager: the PDF menu adds \"Compress PDF\" and \"Add watermark to PDF\", which save the result next to the original file, and \"Make searchable PDF\" with an OCR plugin.\n- Viewer: full screen reading; the tap that hides the bars also hides the page number and the system bars, and the new \"Viewer\" section of the settings turns either off.\n\nFixes:\n\n- Some hyphens (such as those in \"3-Paper\" and \"A-B\") in PDFs generated by `pdf.fromText` turned into null characters in text extraction and search with some system fonts (such as on ColorOS 15).\n- The top bar of the viewer covered the top of the first page, and the thumbnail bar the end of the last page; pages now keep clear of the bars at both ends and no longer move when the bars hide or show.\n- With the appearance following AutoJs6 and a different system language or night mode, the screens sometimes flashed the system appearance (such as a black flash) on opening or after changing the appearance.\n- After changing the language, night mode or theme color, the choice dialog sometimes stayed over the refreshed screen for about two seconds.\n- A toolbox tool came back as an empty options page when the system ended the plugin while you were in another app; the result page and the chosen files now come back (an encrypted file asks for its password again), for file manager actions too.\n\nImprovements:\n\n- Back on the result or failure page of a tool returns to the options with the chosen files and everything typed kept; a new result gets a number instead of replacing the previous one.\n- The file browser lists \"Recent\" at the top (now including the PDFs any tool has run on) and starts in the folder files were last picked from, shared by all tools and \"Open a PDF\" (images keep their own folder).\n- The release history page expands and collapses by version and is titled \"Release history\"; the processing hints on the result page follow the interface language; the Plugin Center instructions are rewritten in five parts.\n\nRequirements: Android 7.0 or later; the toolbox and the viewer work on their own. The `pdf` module of AutoJs6 scripts and the file manager entries need AutoJs6 6.8.1 (internal build 6641) or later, not released yet; the new script methods and \"Make searchable PDF\" need AutoJs6 6.8.1 as well. Node.js scripts need Node.js Runtime 2.2.0 or later and Bun scripts need Bun Runtime 0.23.0 or later (Android 13 and later); neither version is released yet. With an AutoJs6 that knows the new methods and plugin 1.0.x installed, the new methods end with `UNSUPPORTED` and a hint to update the plugin.\n\nSee the [changelog](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/blob/v1.1.0/app/src/main/assets/doc/CHANGELOG-en.md) and the [README](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/blob/v1.1.0/.readme/README-en.md).\n\nLicense: MPL-2.0. Third-party components (PDFBox-Android 2.0.27.0, Bouncy Castle, Jetpack Compose, AndroidX, Kotlin and others) are listed in [THIRD_PARTY_NOTICES.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/blob/v1.1.0/THIRD_PARTY_NOTICES.md).\n\n`SHA256SUMS` lists the SHA-256 hash of the APK.",
+          "versionName": "1.1.1",
+          "versionCode": 138,
+          "versionDate": "2026-11-30",
+          "changelogUrl": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/releases/tag/v1.1.1",
+          "changelogText": "Official APK signed with the AutoJs6 release certificate.\n\nSource: `9d6e385e0fc4713b63ac6c0aa0d0c6a04dd4a6d5`\n\nFix:\n\n- When the plugin appearance differs from the system (for example a light system with the plugin following a dark AutoJs6), the splash screen of a cold start was drawn in the system's night mode and then jumped to the plugin's. The plugin now tells the system its appearance, so on Android 12 and later, from the second start after installation, the splash screen uses it right away (on Android 11 and earlier the splash screen still follows the system).\n\nRequirements (unchanged from 1.1.0): Android 7.0 or later; the toolbox and the viewer work on their own. The `pdf` module of AutoJs6 scripts and the file manager entries need AutoJs6 6.8.1 (internal build 6641) or later, not released yet. Node.js scripts need Node.js Runtime 2.2.0 or later and Bun scripts need Bun Runtime 0.23.0 or later (Android 13 and later); neither version is released yet.\n\nSee the [changelog](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/blob/v1.1.1/app/src/main/assets/doc/CHANGELOG-en.md) and the [README](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/blob/v1.1.1/.readme/README-en.md).\n\nLicense: MPL-2.0. Third-party components (PDFBox-Android 2.0.27.0, Bouncy Castle, Jetpack Compose, AndroidX, Kotlin and others) are listed in [THIRD_PARTY_NOTICES.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/blob/v1.1.1/THIRD_PARTY_NOTICES.md).\n\n`SHA256SUMS` lists the SHA-256 hash of the APK.",
           "assets": [
             {
-              "name": "autojs6-plugin-three-paper-pdf-v1.1.0-9fa06282.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/releases/download/v1.1.0/autojs6-plugin-three-paper-pdf-v1.1.0-9fa06282.apk",
-              "size": 8657876,
-              "digest": "sha256:1927ccc1e638a65d74148af6ec95ad736bf030dc26942dfb222eb9108e60bb7c",
-              "sha256": "1927ccc1e638a65d74148af6ec95ad736bf030dc26942dfb222eb9108e60bb7c",
+              "name": "autojs6-plugin-three-paper-pdf-v1.1.1-f867c4fd.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Paper-PDF/releases/download/v1.1.1/autojs6-plugin-three-paper-pdf-v1.1.1-f867c4fd.apk",
+              "size": 8660360,
+              "digest": "sha256:653ba35913f50084d43865b3c86c0ebbb4ecc2e3f8b3a1b571890244dfe48a2e",
+              "sha256": "653ba35913f50084d43865b3c86c0ebbb4ecc2e3f8b3a1b571890244dfe48a2e",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "1.1.0",
-              "versionCode": 134,
+              "versionName": "1.1.1",
+              "versionCode": 138,
               "packageName": "io.github.supermonster003.autojs6.plugin.three.paper.pdf",
               "supportedAbis": [
                 "arm64-v8a",
@@ -11872,7 +11872,7 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "51704d46ce15f6a86c47dbd5cfde08b130cfce88"
+              "sourceCommit": "9d6e385e0fc4713b63ac6c0aa0d0c6a04dd4a6d5"
             }
           ],
           "prerelease": false,
