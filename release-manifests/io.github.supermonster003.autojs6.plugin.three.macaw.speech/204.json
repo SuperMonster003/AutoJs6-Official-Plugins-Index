@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-Three-Macaw-Speech",
+  "releaseTag": "v1.6.3",
+  "sourceCommit": "70466ecd3b0f435ace04cb0390c7282a3730cf16",
+  "packageName": "io.github.supermonster003.autojs6.plugin.three.macaw.speech",
+  "versionName": "1.6.3",
+  "versionCode": 204,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-three-macaw-speech-v1.6.3-arm64-v8a-4e341195.apk",
+      "sha256": "3ad5c9e7d537c30afcd949b88a573f854a0fd820bb3e9bddb3596e66707ba44f",
+      "sizeBytes": 15454441
+    },
+    {
+      "name": "autojs6-plugin-three-macaw-speech-v1.6.3-armeabi-v7a-63005328.apk",
+      "sha256": "9744e3e83cf0d8f64f54e243a395a70a4e4db23d7c79baf3e99404d481e17973",
+      "sizeBytes": 14630479
+    },
+    {
+      "name": "autojs6-plugin-three-macaw-speech-v1.6.3-x86_64-059c1cef.apk",
+      "sha256": "57ecbb26bf8bc94246e9d70b313a2b8fb7c7541dd185ddc15810be9e966be57b",
+      "sizeBytes": 16652280
+    },
+    {
+      "name": "autojs6-plugin-three-macaw-speech-v1.6.3-x86-82495adb.apk",
+      "sha256": "53bc20a449e48671ced0e463f87c62cc75c6acece7f1d24c6934e5719527dffb",
+      "sizeBytes": 16881079
+    },
+    {
+      "name": "autojs6-plugin-three-macaw-speech-v1.6.3-universal-2b1960cf.apk",
+      "sha256": "c9f0c52ded69d58c38aab41af4fc9fb86bb20bbbbdd3985b2972e53489ca1303",
+      "sizeBytes": 47047810
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ]
+}
