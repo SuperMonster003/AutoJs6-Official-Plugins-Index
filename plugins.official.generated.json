@@ -12190,19 +12190,19 @@
         "values-zh-rTW": "\u8b80\u53d6, \u5beb\u5165, \u8f49\u63db\u8207\u7de8\u8f2f XLSX / XLS / CSV / ODS \u8a66\u7b97\u8868\u6a94\u6848, \u652f\u63f4\u5716\u8868, \u7bc4\u672c\u586b\u5165\u8207\u8a66\u7b97\u8868\u8f49\u5716\u7247, \u5167\u5efa\u6aa2\u8996\u5668\u8207\u6a94\u6848\u7ba1\u7406\u54e1\u5165\u53e3"
       },
       "localizedInstructionHardCoded": {},
-      "instructionMarkdownUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/refs/tags/v1.1.0/app/src/main/res/raw/plugin_instruction.md",
+      "instructionMarkdownUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/refs/tags/v1.1.1/app/src/main/res/raw/plugin_instruction.md",
       "localizedInstructionMarkdownUrls": {
-        "raw-ar": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/refs/tags/v1.1.0/app/src/main/res/raw-ar/plugin_instruction.md",
-        "raw-en": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/refs/tags/v1.1.0/app/src/main/res/raw-en/plugin_instruction.md",
-        "raw-es": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/refs/tags/v1.1.0/app/src/main/res/raw-es/plugin_instruction.md",
-        "raw-fr": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/refs/tags/v1.1.0/app/src/main/res/raw-fr/plugin_instruction.md",
-        "raw-ja": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/refs/tags/v1.1.0/app/src/main/res/raw-ja/plugin_instruction.md",
-        "raw-ko": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/refs/tags/v1.1.0/app/src/main/res/raw-ko/plugin_instruction.md",
-        "raw-ru": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/refs/tags/v1.1.0/app/src/main/res/raw-ru/plugin_instruction.md",
-        "raw-zh-rHK": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/refs/tags/v1.1.0/app/src/main/res/raw-zh-rHK/plugin_instruction.md",
-        "raw-zh-rTW": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/refs/tags/v1.1.0/app/src/main/res/raw-zh-rTW/plugin_instruction.md",
-        "raw-zh": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/refs/tags/v1.1.0/app/src/main/res/raw-zh/plugin_instruction.md",
-        "raw": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/refs/tags/v1.1.0/app/src/main/res/raw/plugin_instruction.md"
+        "raw-ar": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/refs/tags/v1.1.1/app/src/main/res/raw-ar/plugin_instruction.md",
+        "raw-en": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/refs/tags/v1.1.1/app/src/main/res/raw-en/plugin_instruction.md",
+        "raw-es": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/refs/tags/v1.1.1/app/src/main/res/raw-es/plugin_instruction.md",
+        "raw-fr": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/refs/tags/v1.1.1/app/src/main/res/raw-fr/plugin_instruction.md",
+        "raw-ja": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/refs/tags/v1.1.1/app/src/main/res/raw-ja/plugin_instruction.md",
+        "raw-ko": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/refs/tags/v1.1.1/app/src/main/res/raw-ko/plugin_instruction.md",
+        "raw-ru": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/refs/tags/v1.1.1/app/src/main/res/raw-ru/plugin_instruction.md",
+        "raw-zh-rHK": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/refs/tags/v1.1.1/app/src/main/res/raw-zh-rHK/plugin_instruction.md",
+        "raw-zh-rTW": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/refs/tags/v1.1.1/app/src/main/res/raw-zh-rTW/plugin_instruction.md",
+        "raw-zh": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/refs/tags/v1.1.1/app/src/main/res/raw-zh/plugin_instruction.md",
+        "raw": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/refs/tags/v1.1.1/app/src/main/res/raw/plugin_instruction.md"
       },
       "author": "SuperMonster003",
       "collaborators": [],
@@ -12213,23 +12213,23 @@
       "featured": true,
       "releases": [
         {
-          "versionName": "1.1.0",
-          "versionCode": 166,
-          "versionDate": "2026-11-21",
-          "changelogUrl": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/releases/tag/v1.1.0",
-          "changelogText": "3-Tally Sheet 1.1.0\n\nOfficial APK signed with the AutoJs6 release certificate.\n\nSource: `e25332f05f188778f6c5068f6e53e2e2f00b5737`\n\n- ods files (LibreOffice and other office suites): scripts, the viewer and the editor open and save them, including encrypted files and their charts; large ods files are read as streams and shown page by page; xlsx, xls, csv and other formats convert to and from ods. ods cannot hold everything xlsx can (custom number formats, hyperlinks, data validation and more are lost); the editor lists what would be lost before it first overwrites an ods file.\n- Charts: scripts add, read, update and delete charts in xlsx, xlsm and ods files (column and bar, line, pie, doughnut, area, scatter, radar and bubble, stacked or 100% stacked), including from the streaming writer; the viewer draws pictures and charts, and the editor can insert, edit and delete charts with undo and redo.\n- Template filling (`xlsx.fill`): placeholders in `{{` and `}}` in an xlsx, xlsm, xls or ods template, with row blocks that expand their formulas, nested loops, column groups, conditional content, one sheet per item and picture placeholders.\n- Rendering to images (`xlsx.renderImage`, `sheet.renderImage`): sheets, ranges, row arrays or an unsaved open workbook drawn as png, jpg or webp as the viewer shows them, split into pages when too large, or returned as an `Image`.\n- Node.js (Node.js Runtime 2.2.0 or later) and Bun (Bun Runtime 0.23.0 or later) scripts get the same new methods.\n- Viewer: opens ready to edit, with \"Read-only mode\" in the menu; a csv within the memory bounds loads whole with a progress indicator that Back cancels, and anything beyond the bounds opens read-only and says why; a side menu with Save as, Export as image, Open a spreadsheet, recent files, Home, Settings and Exit.\n- Toolbox: new \"Fill a template\" and \"Convert to image\" wizards; the AutoJs6 file manager adds \"Convert to ods\" and \"Convert to image\"; every wizard, \"Export as image\" and \"Insert chart\" offer the equivalent script code.\n- Fixes: formulas of conditional formatting and data validation in xls files, cells lost after column inserts in xls, Excel 2007+ functions in xls and newer functions in xlsx, rules referring to other sheets (including Excel's extension part), sheet renames and deletions in rules, names and charts, text written by `createWriter`, ods files without a style section, and the plugin screens no longer reload right after opening when the AutoJs6 appearance differs from the system settings.\n- Notes after saving and in the toolbox are shown in the interface language; the release history page expands and collapses by version.\n- New dependency: SODS 1.10.1 (the ods engine).\n\nRequirements: Android 7.0 or later. The script features of 1.1.0 need AutoJs6 6.8.1 (internal build 6642) or later (not released yet); with version 1.0.0 of this plugin, a newer AutoJs6 reports the new methods as UNSUPPORTED and asks to update the plugin. The viewer, the editor and the toolbox do not depend on AutoJs6. See the [xlsx chapter](https://docs.autojs6.com/#/xlsx) of the AutoJs6 documentation for the script API.\n\nSee the [changelog](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/blob/v1.1.0/app/src/main/assets/doc/CHANGELOG-en.md) and the [README](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/blob/v1.1.0/.readme/README-en.md).\n\nLicense: MPL-2.0. Third-party components (Apache POI 5.5.1, SODS 1.10.1, Jetpack Compose, AndroidX, Kotlin and others) are listed in [THIRD_PARTY_NOTICES.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/blob/v1.1.0/THIRD_PARTY_NOTICES.md).\n\n`SHA256SUMS` lists the SHA-256 hash of the APK.",
+          "versionName": "1.1.1",
+          "versionCode": 171,
+          "versionDate": "2026-12-01",
+          "changelogUrl": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/releases/tag/v1.1.1",
+          "changelogText": "3-Tally Sheet 1.1.1\n\nOfficial APK signed with the AutoJs6 release certificate.\n\nSource: `5c7bfd97e1d0c3f3195365decdfe4615b80628d5`\n\nFix:\n\n- When the plugin appearance differs from the system (for example a light system with the plugin following a dark AutoJs6), the splash screen of a cold start was drawn in the system's night mode and then jumped to the plugin's. The plugin now tells the system its appearance, so on Android 12 and later, from the second start after installation, the splash screen uses it right away (on Android 11 and earlier the splash screen still follows the system).\n\nRequirements (unchanged from 1.1.0): Android 7.0 or later. The script features of 1.1.0 need AutoJs6 6.8.1 (internal build 6642) or later (not released yet). The viewer, the editor and the toolbox do not depend on AutoJs6. See the [xlsx chapter](https://docs.autojs6.com/#/xlsx) of the AutoJs6 documentation for the script API.\n\nSee the [changelog](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/blob/v1.1.1/app/src/main/assets/doc/CHANGELOG-en.md) and the [README](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/blob/v1.1.1/.readme/README-en.md).\n\nLicense: MPL-2.0. Third-party components (Apache POI 5.5.1, SODS 1.10.1, Jetpack Compose, AndroidX, Kotlin and others) are listed in [THIRD_PARTY_NOTICES.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/blob/v1.1.1/THIRD_PARTY_NOTICES.md).\n\n`SHA256SUMS` lists the SHA-256 hash of the APK.",
           "assets": [
             {
-              "name": "autojs6-plugin-three-tally-sheet-v1.1.0-5a3973f0.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/releases/download/v1.1.0/autojs6-plugin-three-tally-sheet-v1.1.0-5a3973f0.apk",
-              "size": 7269662,
-              "digest": "sha256:d15d5f17b571d5ccde917be6f3627bbf0b6d3f76b2ee7f3acd71188a365d5c5c",
-              "sha256": "d15d5f17b571d5ccde917be6f3627bbf0b6d3f76b2ee7f3acd71188a365d5c5c",
+              "name": "autojs6-plugin-three-tally-sheet-v1.1.1-7f39959b.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Tally-Sheet/releases/download/v1.1.1/autojs6-plugin-three-tally-sheet-v1.1.1-7f39959b.apk",
+              "size": 7272070,
+              "digest": "sha256:36ab1463426fd0583fba1f9f08c05264f5d06fd160a734b639c3b9a5c9ea8011",
+              "sha256": "36ab1463426fd0583fba1f9f08c05264f5d06fd160a734b639c3b9a5c9ea8011",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "1.1.0",
-              "versionCode": 166,
+              "versionName": "1.1.1",
+              "versionCode": 171,
               "packageName": "io.github.supermonster003.autojs6.plugin.three.tally.sheet",
               "supportedAbis": [
                 "arm64-v8a",
@@ -12237,7 +12237,7 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "e25332f05f188778f6c5068f6e53e2e2f00b5737"
+              "sourceCommit": "5c7bfd97e1d0c3f3195365decdfe4615b80628d5"
             }
           ],
           "prerelease": false,
