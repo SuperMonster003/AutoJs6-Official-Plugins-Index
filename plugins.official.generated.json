@@ -11730,19 +11730,19 @@
         "values-zh-rTW": "\u9b27\u9418, \u8a08\u6642\u5668\u8207\u78bc\u9336, \u652f\u63f4\u65e5\u66c6\u91cd\u8907\u898f\u5247, \u7bc0\u5047\u65e5\u8207\u95dc\u9589\u6311\u6230, \u6717\u8b80\u97ff\u9234\u8207\u97ff\u9234\u6642\u9023\u52d5\u6307\u4ee4\u78bc"
       },
       "localizedInstructionHardCoded": {},
-      "instructionMarkdownUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Chime-Alarm/refs/tags/v1.3.1/app/src/main/res/raw/plugin_instruction.md",
+      "instructionMarkdownUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Chime-Alarm/refs/tags/v1.3.2/app/src/main/res/raw/plugin_instruction.md",
       "localizedInstructionMarkdownUrls": {
-        "raw-ar": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Chime-Alarm/refs/tags/v1.3.1/app/src/main/res/raw-ar/plugin_instruction.md",
-        "raw-en": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Chime-Alarm/refs/tags/v1.3.1/app/src/main/res/raw-en/plugin_instruction.md",
-        "raw-es": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Chime-Alarm/refs/tags/v1.3.1/app/src/main/res/raw-es/plugin_instruction.md",
-        "raw-fr": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Chime-Alarm/refs/tags/v1.3.1/app/src/main/res/raw-fr/plugin_instruction.md",
-        "raw-ja": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Chime-Alarm/refs/tags/v1.3.1/app/src/main/res/raw-ja/plugin_instruction.md",
-        "raw-ko": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Chime-Alarm/refs/tags/v1.3.1/app/src/main/res/raw-ko/plugin_instruction.md",
-        "raw-ru": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Chime-Alarm/refs/tags/v1.3.1/app/src/main/res/raw-ru/plugin_instruction.md",
-        "raw-zh-rHK": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Chime-Alarm/refs/tags/v1.3.1/app/src/main/res/raw-zh-rHK/plugin_instruction.md",
-        "raw-zh-rTW": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Chime-Alarm/refs/tags/v1.3.1/app/src/main/res/raw-zh-rTW/plugin_instruction.md",
-        "raw-zh": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Chime-Alarm/refs/tags/v1.3.1/app/src/main/res/raw-zh/plugin_instruction.md",
-        "raw": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Chime-Alarm/refs/tags/v1.3.1/app/src/main/res/raw/plugin_instruction.md"
+        "raw-ar": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Chime-Alarm/refs/tags/v1.3.2/app/src/main/res/raw-ar/plugin_instruction.md",
+        "raw-en": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Chime-Alarm/refs/tags/v1.3.2/app/src/main/res/raw-en/plugin_instruction.md",
+        "raw-es": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Chime-Alarm/refs/tags/v1.3.2/app/src/main/res/raw-es/plugin_instruction.md",
+        "raw-fr": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Chime-Alarm/refs/tags/v1.3.2/app/src/main/res/raw-fr/plugin_instruction.md",
+        "raw-ja": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Chime-Alarm/refs/tags/v1.3.2/app/src/main/res/raw-ja/plugin_instruction.md",
+        "raw-ko": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Chime-Alarm/refs/tags/v1.3.2/app/src/main/res/raw-ko/plugin_instruction.md",
+        "raw-ru": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Chime-Alarm/refs/tags/v1.3.2/app/src/main/res/raw-ru/plugin_instruction.md",
+        "raw-zh-rHK": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Chime-Alarm/refs/tags/v1.3.2/app/src/main/res/raw-zh-rHK/plugin_instruction.md",
+        "raw-zh-rTW": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Chime-Alarm/refs/tags/v1.3.2/app/src/main/res/raw-zh-rTW/plugin_instruction.md",
+        "raw-zh": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Chime-Alarm/refs/tags/v1.3.2/app/src/main/res/raw-zh/plugin_instruction.md",
+        "raw": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Chime-Alarm/refs/tags/v1.3.2/app/src/main/res/raw/plugin_instruction.md"
       },
       "author": "SuperMonster003",
       "collaborators": [],
@@ -11753,23 +11753,23 @@
       "featured": true,
       "releases": [
         {
-          "versionName": "1.3.1",
-          "versionCode": 92,
-          "versionDate": "2026-11-19",
-          "changelogUrl": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Chime-Alarm/releases/tag/v1.3.1",
-          "changelogText": "3-Chime Alarm 1.3.1\n\nOfficial APK signed with the AutoJs6 release certificate.\n\nSource: `c931295456e034c1f963bc9803b4814cc131e9c5`\n\nFix\n\n- The plugin information in the AutoJs6 Plugin center showed the \"Supported ABIs\" of this plugin as \"Unknown\"; it now shows arm64-v8a, armeabi-v7a, x86_64 and x86.\n\nImprovement\n\n- The release history page now expands and collapses by version: a collapsed version shows its date and the number of entries per category, an expanded one names each category once; all versions can be expanded or collapsed at once, and the newest one opens expanded; the page is titled \"Release history\" (formerly \"Version history\") with the plugin name as the subtitle, and its entries in the \"About\" section of the settings and in the update dialog are renamed to match.\n- The instructions shown in the AutoJs6 Plugin center are rewritten in all 10 languages.\n\nRequirements: Android 7.0 or later. Enabling the plugin in the Plugin Center, the plugin tools and the `alarms` module need AutoJs6 6.8.1 (internal build 6641) or later; with AutoJs6 6.8.0 the plugin works only as a standalone alarm clock app.\n\nHoliday data: generated from the open source project python-holidays (MIT License); its full license text and list of contributors are published together with the data.\n\n`SHA256SUMS` lists the SHA-256 hash of the APK.",
+          "versionName": "1.3.2",
+          "versionCode": 97,
+          "versionDate": "2026-12-01",
+          "changelogUrl": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Chime-Alarm/releases/tag/v1.3.2",
+          "changelogText": "3-Chime Alarm 1.3.2\n\nOfficial APK signed with the AutoJs6 release certificate.\n\nSource: `73e6cc2db2ea4657256d5df52fd8fb04e368de2a`\n\nFix:\n\n- When the plugin appearance differs from the system (for example a light system with the plugin following a dark AutoJs6), the splash screen of a cold start was drawn in the system's night mode and then jumped to the plugin's. The plugin now tells the system its appearance, so on Android 12 and later, from the second start after installation, the splash screen uses it right away (on Android 11 and earlier the splash screen still follows the system).\n\nImprovement:\n\n- Links on the release history page now show as link text that opens in the browser when tapped, instead of their raw markup.\n\nRequirements (unchanged from 1.3.1): Android 7.0 or later. Enabling the plugin in the Plugin Center, the plugin tools and the `alarms` module need AutoJs6 6.8.1 (internal build 6641) or later, not released yet; with AutoJs6 6.8.0 the plugin works only as a standalone alarm clock app.\n\nHoliday data: generated from the open source project python-holidays (MIT License); its full license text and list of contributors are published together with the data.\n\n`SHA256SUMS` lists the SHA-256 hash of the APK.",
           "assets": [
             {
-              "name": "autojs6-plugin-three-chime-alarm-v1.3.1-6a047873.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Chime-Alarm/releases/download/v1.3.1/autojs6-plugin-three-chime-alarm-v1.3.1-6a047873.apk",
-              "size": 3089498,
-              "digest": "sha256:d8840ea863856bd4a045307be5119a9072048496d73a83c948f57a93e2be3f18",
-              "sha256": "d8840ea863856bd4a045307be5119a9072048496d73a83c948f57a93e2be3f18",
+              "name": "autojs6-plugin-three-chime-alarm-v1.3.2-22ef8fa9.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Chime-Alarm/releases/download/v1.3.2/autojs6-plugin-three-chime-alarm-v1.3.2-22ef8fa9.apk",
+              "size": 3109130,
+              "digest": "sha256:7d8527b102ff1e3fe9508e3b51af22c069efd4f6d4d6b68ed92ef01769279dfa",
+              "sha256": "7d8527b102ff1e3fe9508e3b51af22c069efd4f6d4d6b68ed92ef01769279dfa",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "1.3.1",
-              "versionCode": 92,
+              "versionName": "1.3.2",
+              "versionCode": 97,
               "packageName": "io.github.supermonster003.autojs6.plugin.three.chime.alarm",
               "supportedAbis": [
                 "arm64-v8a",
@@ -11777,7 +11777,7 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "c931295456e034c1f963bc9803b4814cc131e9c5"
+              "sourceCommit": "73e6cc2db2ea4657256d5df52fd8fb04e368de2a"
             }
           ],
           "prerelease": false,
