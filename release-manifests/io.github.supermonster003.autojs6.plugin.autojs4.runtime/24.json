@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-AutoJs4-Runtime",
+  "releaseTag": "v1.1.3",
+  "sourceCommit": "c6213f3ec0ee962d977720cd087243fecb50d428",
+  "packageName": "io.github.supermonster003.autojs6.plugin.autojs4.runtime",
+  "versionName": "1.1.3",
+  "versionCode": 24,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-autojs4-runtime-v1.1.3-arm64-v8a-9938ed35.apk",
+      "sha256": "6f0ce825a8cb923b8ae82d58e5189c1151c12ed68b1379f02c35f89ed87ebb5d",
+      "sizeBytes": 29889580
+    },
+    {
+      "name": "autojs6-plugin-autojs4-runtime-v1.1.3-armeabi-v7a-cb9f4785.apk",
+      "sha256": "312324d6933775e88d170d7dbae61e0507d8e38707f311382e5199fade177a8d",
+      "sizeBytes": 24827280
+    },
+    {
+      "name": "autojs6-plugin-autojs4-runtime-v1.1.3-universal-2c444d39.apk",
+      "sha256": "ded6268873a283a3fa068b8df639c8670f5ade544d7a24922d671b891fc163a5",
+      "sizeBytes": 58715061
+    },
+    {
+      "name": "autojs6-plugin-autojs4-runtime-v1.1.3-x86-fb60b627.apk",
+      "sha256": "20360ead977d07c947b0928194165e83f84a1456230c332cc835dcf69be76819",
+      "sizeBytes": 13624416
+    },
+    {
+      "name": "autojs6-plugin-autojs4-runtime-v1.1.3-x86_64-88a450ea.apk",
+      "sha256": "c86c0509b0f2356a20d855604321c643810d46914a45a7667469d10ffa247db9",
+      "sizeBytes": 31090720
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ]
+}
