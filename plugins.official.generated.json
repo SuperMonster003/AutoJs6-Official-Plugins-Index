@@ -10914,19 +10914,19 @@
         "values-zh-rTW": "\u4f7f\u7528\u79c1\u6709\u672c\u6a5f\u6a21\u578b\u8207\u4f7f\u7528\u8005\u8a2d\u5b9a\u7dda\u4e0a\u670d\u52d9\u7684 AI \u6587\u5b57\u751f\u6210"
       },
       "localizedInstructionHardCoded": {},
-      "instructionMarkdownUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/refs/tags/v1.9.0/app/src/main/res/raw/plugin_instruction.md",
+      "instructionMarkdownUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/refs/tags/v1.10.0/app/src/main/res/raw/plugin_instruction.md",
       "localizedInstructionMarkdownUrls": {
-        "raw-ar": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/refs/tags/v1.9.0/app/src/main/res/raw-ar/plugin_instruction.md",
-        "raw-en": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/refs/tags/v1.9.0/app/src/main/res/raw-en/plugin_instruction.md",
-        "raw-es": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/refs/tags/v1.9.0/app/src/main/res/raw-es/plugin_instruction.md",
-        "raw-fr": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/refs/tags/v1.9.0/app/src/main/res/raw-fr/plugin_instruction.md",
-        "raw-ja": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/refs/tags/v1.9.0/app/src/main/res/raw-ja/plugin_instruction.md",
-        "raw-ko": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/refs/tags/v1.9.0/app/src/main/res/raw-ko/plugin_instruction.md",
-        "raw-ru": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/refs/tags/v1.9.0/app/src/main/res/raw-ru/plugin_instruction.md",
-        "raw-zh-rHK": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/refs/tags/v1.9.0/app/src/main/res/raw-zh-rHK/plugin_instruction.md",
-        "raw-zh-rTW": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/refs/tags/v1.9.0/app/src/main/res/raw-zh-rTW/plugin_instruction.md",
-        "raw-zh": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/refs/tags/v1.9.0/app/src/main/res/raw-zh/plugin_instruction.md",
-        "raw": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/refs/tags/v1.9.0/app/src/main/res/raw/plugin_instruction.md"
+        "raw-ar": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/refs/tags/v1.10.0/app/src/main/res/raw-ar/plugin_instruction.md",
+        "raw-en": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/refs/tags/v1.10.0/app/src/main/res/raw-en/plugin_instruction.md",
+        "raw-es": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/refs/tags/v1.10.0/app/src/main/res/raw-es/plugin_instruction.md",
+        "raw-fr": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/refs/tags/v1.10.0/app/src/main/res/raw-fr/plugin_instruction.md",
+        "raw-ja": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/refs/tags/v1.10.0/app/src/main/res/raw-ja/plugin_instruction.md",
+        "raw-ko": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/refs/tags/v1.10.0/app/src/main/res/raw-ko/plugin_instruction.md",
+        "raw-ru": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/refs/tags/v1.10.0/app/src/main/res/raw-ru/plugin_instruction.md",
+        "raw-zh-rHK": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/refs/tags/v1.10.0/app/src/main/res/raw-zh-rHK/plugin_instruction.md",
+        "raw-zh-rTW": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/refs/tags/v1.10.0/app/src/main/res/raw-zh-rTW/plugin_instruction.md",
+        "raw-zh": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/refs/tags/v1.10.0/app/src/main/res/raw-zh/plugin_instruction.md",
+        "raw": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/refs/tags/v1.10.0/app/src/main/res/raw/plugin_instruction.md"
       },
       "author": "SuperMonster003",
       "collaborators": [],
@@ -10934,111 +10934,41 @@
       "featured": true,
       "releases": [
         {
-          "versionName": "1.9.0",
-          "versionCode": 393,
-          "versionDate": "2026-11-30",
-          "changelogUrl": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/releases/tag/v1.9.0",
-          "changelogText": "3-Stone AI 1.9.0\n\nOfficial APKs signed with the AutoJs6 release certificate.\n\nSource: `04549dfbe446e1d0edb846a6ae47b225b8bff0ce`\n\nPublished release.\n\n- Feature: With 3-Macaw Speech installed, tapping the microphone dictates live into the input box instead of opening a recognizer screen: text that is not final yet is gray, each sentence becomes final after a pause and listening goes on, so you can say several sentences in a row; it ends when you tap the microphone again (it is a stop button meanwhile), after 15 seconds without speech or after 5 minutes. Leaving the chat, sending or switching conversations ends dictation, and the text already shown stays in the input box\n- Feature: With 3-Macaw Speech installed, the voice conversation started by a long press on the microphone no longer opens a recognizer screen either: what you say appears in gray at the end of the input box, each sentence is sent when you finish it, and listening resumes after the answer has been read; it ends after 8 seconds without speech, with the exit button on the status bar or when you leave the chat, and tapping the microphone while it listens sends what you have said at once\n- Fix: In consecutive conversations with a local model (most often in a voice conversation), the next round sometimes stopped with \"Resource cache already has an active lease\": it asked for the model before the previous round had given it back. The next round now waits for it (usually less than a second); when the model really stays busy with another task for more than a minute, \"The on-device model is still busy with another task\" is shown instead of the internal error\n- Fix: In long conversations with a local model, earlier messages were never condensed into a summary (every attempt failed), and the model forgot the start of the conversation more easily; a local model now summarizes after the conversation has paused for 30 seconds, and gives way to a new round that starts meanwhile\n- Fix: With a local model and \"Maximum output tokens\" left at its default \"Unlimited\", every round carried only the last two rounds, so the model soon forgot what was said earlier (for example a name given in the first round); an AutoJs6 script calling `ai.session` with a local model and no `maxTokens` failed on its first round. With \"Unlimited\", a quarter of the local model's context (1024 tokens) is now kept for the answer and the rest for the conversation\n- Fix: After chatting with a local model, an AutoJs6 script that called a local model (or the other way round) made the chat and the script service each load their own copy of the model, doubling the memory used (about 1.5 GB more for Gemma 4 E2B); on phones short of memory the system could end the script's call (\"BINDER_DIED\"). Before loading the model, one side now asks the other to give back its idle copy, so both hold one only while both are generating a reply\n- Fix: When the plugin appearance differs from the system (for example a light system with the plugin following a dark AutoJs6), a cold start first showed the system's night mode and language and then jumped to the plugin's. The plugin now remembers the last AutoJs6 language, night mode and theme color, so the first screen of a cold start already uses them; on Android 12 and later it also tells the system its appearance, so from the second start after installation the splash screen uses it right away too (on Android 11 and earlier the splash screen still follows the system)\n- Fix: The voice conversation and live dictation in the input box said \"listening\" before the microphone had actually started, so the first words could be lost; they now show \"preparing the microphone\" first and \"listening\" once it records\n- Fix: Opening the keyboard while the chat was at its end covered the newest messages, and the chat stopped following the reply being generated (in a voice conversation with the keyboard open this happened every round, and the messages only came into view once the keyboard was closed). When the keyboard opens or the input box grows, a chat at its end now moves up with it and keeps following the reply; a chat scrolled back to its history stays where it is, and so does every chat while \"Follow streaming output automatically\" is off\n- Improvement: When the microphone is in use by another app (for example the resident listener of 3-Stove Agent versions before 1.5.0) or 3-Macaw Speech has no recognition model downloaded yet, that one dictation or conversation round opens its recognition sheet instead (the sheet pauses the other app's listening and guides you through downloading a model); without the microphone permission, 3-Macaw Speech's permission screen opens. Settings > Voice shows whether live dictation in the input box works and why not. Without 3-Macaw Speech, or with \"Prefer 3-Macaw Speech\" off, everything works as before\n- Dependency: Added the AutoJs6 speech plugin interface speech-api, contract v3 (live dictation and voice conversation in the input box)\n\nAPK checksums are in `SHA256SUMS`.",
+          "versionName": "1.10.0",
+          "versionCode": 409,
+          "versionDate": "2026-12-03",
+          "changelogUrl": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/releases/tag/v1.10.0",
+          "changelogText": "3-Stone AI 1.10.0\n\nOfficial APKs signed with the AutoJs6 release certificate.\n\nSource: `0dd8a832a68d2b94aafdd43db9529b66b0ea5c57`\n\nPublished release.\n\n- Hint: Wake by voice requires 3-Macaw Speech 1.6.0 or later, and only one of 3-Stone AI, 3-Stove Agent and 3-Macaw Speech can listen at a time. While it is on, the microphone indicator stays on, both apps show an ongoing notification and the battery drains faster. It also answers the wake word while the phone is locked, so people around you can ask questions too; turn resident listening off before leaving the phone if you do not want that\n- Hint: Wake by voice adds 5 permissions: foreground service (two), notifications (requested when you turn the switch on, from Android 13), display over other apps (optional) and a reminder after the phone starts; the microphone permission is still not requested. Systems such as ColorOS and HyperOS may end apps in the background: allow 3-Stone AI and 3-Macaw Speech to start automatically and set their battery usage to unrestricted\n- Feature: Added wake by voice: turn on \"Resident listening\" in Settings > Voice, then say a wake word (by default \"\u5c0f\u77f3\u5c0f\u77f3\" and \"Hey Stone\", up to 5) followed by your question, without opening the app first. When the phone is unlocked the chat opens, what you say appears in gray in the input box, it is sent when you finish and a voice conversation follows, and a draft or attachments already in the input box are kept; with the screen locked or off, or without permission to display over other apps, the question is sent and the answer read aloud in the background, and you can see it in the chat later. Waking it again within 5 minutes after a round continues the same conversation\n- Feature: Saying the wake word while it waits for or reads an answer interrupts it and listens for the next sentence right away (the phone itself is playing sound, so while it reads you sometimes need to say it once or twice more; you can also tap \"Stop\" on the notification or the status bar); an answer that contains the wake word does not interrupt itself\n- Feature: You can set the listening time (10, 30 or 60 minutes, or always on; if a conversation is still going when the time is up, it ends that round first), listening only while charging, the wake words and the sensitivity (high, medium, low)\n- Feature: The ongoing notification shows \"Waiting for the wake word\", \"Listening\", \"Thinking\", \"Reading the answer\" or \"Paused\", and can \"Stop\" the round or \"Open\" the chat; when a question was not sent or an answer failed, it says why. It never contains what you said or the answer, and on a lock screen that hides sensitive content it shows only the state\n- Feature: Resident listening gets along with the other uses of the microphone in 3-Macaw Speech: while you dictate in the chat or use its recognizer sheet, digital assistant or recognition service, it pauses and resumes afterwards by itself. After a restart or an update, and when the system ends 3-Stone AI in the background while it listens (for example to free memory while a local model of about 4 GB such as Gemma 4 E4B answers with the screen off), a \"Resident listening paused\" notification appears; tap it or open the app once to resume, it never starts recording on its own\n- Fix: On systems that freeze background apps, such as HyperOS, a sentence sent from the 3-Macaw Speech digital assistant was sometimes neither shown nor sent: the chat kept waiting for the frozen AutoJs6 to answer with its appearance settings. Now it waits at most 1 second, then goes on with the appearance it remembered last\n- Fix: When the plugin follows AutoJs6 and AutoJs6's night mode is set to follow the system, the first cold start after the system switched between light and dark still drew the splash screen in the previous night mode and then jumped to the right appearance. The splash screen now changes with the system (Android 12 and later)\n- Improvement: With resident listening on, 3-Stone AI keeps running in the background, so a local model used in the chat (Gemma 4 E2B takes about 1.5 GB, for example) and the speech engine are now released from memory after 5 idle minutes and loaded again when needed; the first sentence of the next answer comes about 0.6 - 0.9 s later. Online models are not affected\n- Improvement: The reading language now follows the reply itself: its first sentence decides, so with an English interface a Chinese reply is read with a Chinese voice, and Japanese, Korean, Russian and Arabic replies likewise; English and other text in Latin letters is read with an English voice when the app's language is not written in Latin letters (such as Chinese or Japanese; the phone needs an English or Chinese-English voice), and still in the app's language when it is (such as French). This applies to automatic reading in the chat, answers after a wake word and \"Read aloud\" on a reply\n- Improvement: Updated the links to autojs6.com to their GitHub addresses (the domain expires in March 2027)\n\nAPK checksums are in `SHA256SUMS`.",
           "assets": [
             {
-              "name": "autojs6-plugin-three-stone-ai-v1.9.0-arm64-v8a-7C6B3AE6.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/releases/download/v1.9.0/autojs6-plugin-three-stone-ai-v1.9.0-arm64-v8a-7C6B3AE6.apk",
-              "size": 26032399,
-              "digest": "sha256:dda855d859f17c3f533947039a0e3529b0ffd7fdcacfb910aec8a5431b2061de",
-              "sha256": "dda855d859f17c3f533947039a0e3529b0ffd7fdcacfb910aec8a5431b2061de",
-              "signerSha256": [
-                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
-              ],
-              "versionName": "1.9.0",
-              "versionCode": 393,
-              "packageName": "io.github.supermonster003.autojs6.plugin.threestoneai",
-              "supportedAbis": [
-                "arm64-v8a",
-                "armeabi-v7a",
-                "x86_64",
-                "x86"
-              ],
-              "sourceCommit": "04549dfbe446e1d0edb846a6ae47b225b8bff0ce"
+              "name": "autojs6-plugin-three-stone-ai-v1.10.0-arm64-v8a-27CE6807.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/releases/download/v1.10.0/autojs6-plugin-three-stone-ai-v1.10.0-arm64-v8a-27CE6807.apk",
+              "size": 26188607,
+              "digest": "sha256:31020e0312464e937bcfc5bb902775e03c4ff985a6c8fd3bb33fe7745fb10dea"
             },
             {
-              "name": "autojs6-plugin-three-stone-ai-v1.9.0-armeabi-v7a-F2D2CED2.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/releases/download/v1.9.0/autojs6-plugin-three-stone-ai-v1.9.0-armeabi-v7a-F2D2CED2.apk",
-              "size": 4823935,
-              "digest": "sha256:0d4d842c6966b4e3dc328dd77d6ffdac0aecc8b6e337c39c33dd17e75de27e04",
-              "sha256": "0d4d842c6966b4e3dc328dd77d6ffdac0aecc8b6e337c39c33dd17e75de27e04",
-              "signerSha256": [
-                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
-              ],
-              "versionName": "1.9.0",
-              "versionCode": 393,
-              "packageName": "io.github.supermonster003.autojs6.plugin.threestoneai",
-              "supportedAbis": [
-                "arm64-v8a",
-                "armeabi-v7a",
-                "x86_64",
-                "x86"
-              ],
-              "sourceCommit": "04549dfbe446e1d0edb846a6ae47b225b8bff0ce"
+              "name": "autojs6-plugin-three-stone-ai-v1.10.0-armeabi-v7a-DDA91F45.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/releases/download/v1.10.0/autojs6-plugin-three-stone-ai-v1.10.0-armeabi-v7a-DDA91F45.apk",
+              "size": 4980143,
+              "digest": "sha256:98a83ed350910da13659722856d6dce678326f91c243891cef9b6a96d0da72fb"
             },
             {
-              "name": "autojs6-plugin-three-stone-ai-v1.9.0-universal-194D1986.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/releases/download/v1.9.0/autojs6-plugin-three-stone-ai-v1.9.0-universal-194D1986.apk",
-              "size": 51305539,
-              "digest": "sha256:2752c6dc3816179958d061654329cd807ccbdb5b86a23deeafc0812f1ec23250",
-              "sha256": "2752c6dc3816179958d061654329cd807ccbdb5b86a23deeafc0812f1ec23250",
-              "signerSha256": [
-                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
-              ],
-              "versionName": "1.9.0",
-              "versionCode": 393,
-              "packageName": "io.github.supermonster003.autojs6.plugin.threestoneai",
-              "supportedAbis": [
-                "arm64-v8a",
-                "armeabi-v7a",
-                "x86_64",
-                "x86"
-              ],
-              "sourceCommit": "04549dfbe446e1d0edb846a6ae47b225b8bff0ce"
+              "name": "autojs6-plugin-three-stone-ai-v1.10.0-universal-BE8E039A.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/releases/download/v1.10.0/autojs6-plugin-three-stone-ai-v1.10.0-universal-BE8E039A.apk",
+              "size": 51461747,
+              "digest": "sha256:b3a7d17f52c156c2d0ccd9fb0602a54caaa209f7d6dea269102af5a62f590457"
             },
             {
-              "name": "autojs6-plugin-three-stone-ai-v1.9.0-x86-BFD6F99C.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/releases/download/v1.9.0/autojs6-plugin-three-stone-ai-v1.9.0-x86-BFD6F99C.apk",
-              "size": 4825959,
-              "digest": "sha256:a790bcea023f60c9bf3e3f361873a97d7fa93c038928f003d67c87b7ad06ba47",
-              "sha256": "a790bcea023f60c9bf3e3f361873a97d7fa93c038928f003d67c87b7ad06ba47",
-              "signerSha256": [
-                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
-              ],
-              "versionName": "1.9.0",
-              "versionCode": 393,
-              "packageName": "io.github.supermonster003.autojs6.plugin.threestoneai",
-              "supportedAbis": [
-                "arm64-v8a",
-                "armeabi-v7a",
-                "x86_64",
-                "x86"
-              ],
-              "sourceCommit": "04549dfbe446e1d0edb846a6ae47b225b8bff0ce"
+              "name": "autojs6-plugin-three-stone-ai-v1.10.0-x86-F34A5AA6.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/releases/download/v1.10.0/autojs6-plugin-three-stone-ai-v1.10.0-x86-F34A5AA6.apk",
+              "size": 4982167,
+              "digest": "sha256:9cf94697cf8f37449bb80aad4d7a79e387430adf0000357a9dbb51fea99e7325"
             },
             {
-              "name": "autojs6-plugin-three-stone-ai-v1.9.0-x86_64-256A1442.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/releases/download/v1.9.0/autojs6-plugin-three-stone-ai-v1.9.0-x86_64-256A1442.apk",
-              "size": 30055153,
-              "digest": "sha256:c574922d3580e2cb1701e1842254dbdf038751b4a9adb696e846e09d8414f69c",
-              "sha256": "c574922d3580e2cb1701e1842254dbdf038751b4a9adb696e846e09d8414f69c",
-              "signerSha256": [
-                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
-              ],
-              "versionName": "1.9.0",
-              "versionCode": 393,
-              "packageName": "io.github.supermonster003.autojs6.plugin.threestoneai",
-              "supportedAbis": [
-                "arm64-v8a",
-                "armeabi-v7a",
-                "x86_64",
-                "x86"
-              ],
-              "sourceCommit": "04549dfbe446e1d0edb846a6ae47b225b8bff0ce"
+              "name": "autojs6-plugin-three-stone-ai-v1.10.0-x86_64-3D951016.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/releases/download/v1.10.0/autojs6-plugin-three-stone-ai-v1.10.0-x86_64-3D951016.apk",
+              "size": 30211361,
+              "digest": "sha256:ec38407069b7c61d6381f05b103978e34fe78dada14ed81308dfb310d306c69a"
             }
           ],
           "prerelease": false,
