@@ -1649,7 +1649,16 @@
               "name": "autojs6-plugin-java-runtime-v0.8.5-94030658.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Java-Runtime/releases/download/v0.8.5/autojs6-plugin-java-runtime-v0.8.5-94030658.apk",
               "size": 27376640,
-              "digest": "sha256:7aae6a59b4a1e49254969bb0dbe07b28629245cd16f544352fc7a56014a38329"
+              "digest": "sha256:7aae6a59b4a1e49254969bb0dbe07b28629245cd16f544352fc7a56014a38329",
+              "sha256": "7aae6a59b4a1e49254969bb0dbe07b28629245cd16f544352fc7a56014a38329",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "0.8.5",
+              "versionCode": 88,
+              "packageName": "io.github.supermonster003.autojs6.plugin.java.runtime",
+              "runtimeComponent": "io.github.supermonster003.autojs6.plugin.java.runtime/org.autojs.plugin.jvmsource.java.service.JavaSourceCompilerService",
+              "sourceCommit": "07cbda84eb084c4a2fc37bd1f145949781726956"
             }
           ],
           "prerelease": false,
@@ -1742,7 +1751,16 @@
               "name": "autojs6-plugin-kotlin-runtime-v0.7.4-FE63F9B9.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime/releases/download/v0.7.4/autojs6-plugin-kotlin-runtime-v0.7.4-FE63F9B9.apk",
               "size": 31964508,
-              "digest": "sha256:5a635efd340201c0c5b1d58b729dd789e524406853223d90952caa26d9298927"
+              "digest": "sha256:5a635efd340201c0c5b1d58b729dd789e524406853223d90952caa26d9298927",
+              "sha256": "5a635efd340201c0c5b1d58b729dd789e524406853223d90952caa26d9298927",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "0.7.4",
+              "versionCode": 55,
+              "packageName": "io.github.supermonster003.autojs6.plugin.kotlin.runtime",
+              "runtimeComponent": "io.github.supermonster003.autojs6.plugin.kotlin.runtime/org.autojs.plugin.jvmsource.kotlin.service.JavaSourceCompilerService",
+              "sourceCommit": "f921454c724cf5f3235085b818ec943b1dfeb8b8"
             }
           ],
           "prerelease": false,
@@ -1828,31 +1846,101 @@
               "name": "autojs6-plugin-lua-runtime-v0.1.4-arm64-v8a-C12B8284.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Lua-Runtime/releases/download/v0.1.4/autojs6-plugin-lua-runtime-v0.1.4-arm64-v8a-C12B8284.apk",
               "size": 1090685,
-              "digest": "sha256:06acb221f89180d709f16c34a6a3786f90c6f01b282f885607ed73a79b7fbf9d"
+              "digest": "sha256:06acb221f89180d709f16c34a6a3786f90c6f01b282f885607ed73a79b7fbf9d",
+              "sha256": "06acb221f89180d709f16c34a6a3786f90c6f01b282f885607ed73a79b7fbf9d",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "0.1.4",
+              "versionCode": 111,
+              "packageName": "io.github.supermonster003.autojs6.plugin.lua.runtime",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "ba29b1aaa466fe68c2400abf8cc4bd819ee727cc"
             },
             {
               "name": "autojs6-plugin-lua-runtime-v0.1.4-armeabi-v7a-FC77FE79.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Lua-Runtime/releases/download/v0.1.4/autojs6-plugin-lua-runtime-v0.1.4-armeabi-v7a-FC77FE79.apk",
               "size": 877423,
-              "digest": "sha256:011b4f4846e6a6de858c0d631cb5f09ebfd5122e50a8e7d78e254278f36e5e4c"
+              "digest": "sha256:011b4f4846e6a6de858c0d631cb5f09ebfd5122e50a8e7d78e254278f36e5e4c",
+              "sha256": "011b4f4846e6a6de858c0d631cb5f09ebfd5122e50a8e7d78e254278f36e5e4c",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "0.1.4",
+              "versionCode": 111,
+              "packageName": "io.github.supermonster003.autojs6.plugin.lua.runtime",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "ba29b1aaa466fe68c2400abf8cc4bd819ee727cc"
             },
             {
               "name": "autojs6-plugin-lua-runtime-v0.1.4-universal-DD6CE77E.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Lua-Runtime/releases/download/v0.1.4/autojs6-plugin-lua-runtime-v0.1.4-universal-DD6CE77E.apk",
               "size": 2636106,
-              "digest": "sha256:433aa91fc70622a7b80f9b16da6b8ecce591ba3b2d2359eff288938275082e01"
+              "digest": "sha256:433aa91fc70622a7b80f9b16da6b8ecce591ba3b2d2359eff288938275082e01",
+              "sha256": "433aa91fc70622a7b80f9b16da6b8ecce591ba3b2d2359eff288938275082e01",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "0.1.4",
+              "versionCode": 111,
+              "packageName": "io.github.supermonster003.autojs6.plugin.lua.runtime",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "ba29b1aaa466fe68c2400abf8cc4bd819ee727cc"
             },
             {
               "name": "autojs6-plugin-lua-runtime-v0.1.4-x86-2E432C44.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Lua-Runtime/releases/download/v0.1.4/autojs6-plugin-lua-runtime-v0.1.4-x86-2E432C44.apk",
               "size": 1051639,
-              "digest": "sha256:ca0281324e5e76a3df3b8152a190d7fb719d931e2c12d3492a4b3a1adb27d6d0"
+              "digest": "sha256:ca0281324e5e76a3df3b8152a190d7fb719d931e2c12d3492a4b3a1adb27d6d0",
+              "sha256": "ca0281324e5e76a3df3b8152a190d7fb719d931e2c12d3492a4b3a1adb27d6d0",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "0.1.4",
+              "versionCode": 111,
+              "packageName": "io.github.supermonster003.autojs6.plugin.lua.runtime",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "ba29b1aaa466fe68c2400abf8cc4bd819ee727cc"
             },
             {
               "name": "autojs6-plugin-lua-runtime-v0.1.4-x86_64-87F03F9A.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Lua-Runtime/releases/download/v0.1.4/autojs6-plugin-lua-runtime-v0.1.4-x86_64-87F03F9A.apk",
               "size": 1079378,
-              "digest": "sha256:474025b016ca7226596718884dba0638803fdba4711475ebb252887c24ae25c1"
+              "digest": "sha256:474025b016ca7226596718884dba0638803fdba4711475ebb252887c24ae25c1",
+              "sha256": "474025b016ca7226596718884dba0638803fdba4711475ebb252887c24ae25c1",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "0.1.4",
+              "versionCode": 111,
+              "packageName": "io.github.supermonster003.autojs6.plugin.lua.runtime",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "ba29b1aaa466fe68c2400abf8cc4bd819ee727cc"
             }
           ],
           "prerelease": false,
@@ -9051,7 +9139,15 @@
               "name": "autojs6-plugin-r8-compiler-v0.3.1-universal-D1AEDAB3.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-R8-Compiler/releases/download/v0.3.1/autojs6-plugin-r8-compiler-v0.3.1-universal-D1AEDAB3.apk",
               "size": 37909888,
-              "digest": "sha256:11aaa262e1ede84a45dcdd916fc837079317c322064fd172349a27effde210dd"
+              "digest": "sha256:11aaa262e1ede84a45dcdd916fc837079317c322064fd172349a27effde210dd",
+              "sha256": "11aaa262e1ede84a45dcdd916fc837079317c322064fd172349a27effde210dd",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "0.3.1",
+              "versionCode": 58,
+              "packageName": "io.github.supermonster003.autojs6.plugin.r8compiler",
+              "sourceCommit": "086e5478d790e61641a553f62f9d90ec61c31852"
             }
           ],
           "prerelease": false,
