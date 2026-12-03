@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-ImGui",
+  "releaseTag": "v1.18.3",
+  "sourceCommit": "0db8fb012292f900587ad6fa547b4c0f53f3f12d",
+  "packageName": "io.github.supermonster003.autojs6.plugin.imgui",
+  "versionName": "1.18.3",
+  "versionCode": 72,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-imgui-v1.18.3-arm64-v8a-4C461163.apk",
+      "sha256": "8ec199b54dc3250aca8113e22a8dd67b74a4108c1519a6ef741d1ce0ebfb1943",
+      "sizeBytes": 2974452
+    },
+    {
+      "name": "autojs6-plugin-imgui-v1.18.3-armeabi-v7a-CBC68F3C.apk",
+      "sha256": "2cd75a04b219cd004b8354f19890d0e822c100bb78123466746a06511363307c",
+      "sizeBytes": 2945214
+    },
+    {
+      "name": "autojs6-plugin-imgui-v1.18.3-universal-E8817A60.apk",
+      "sha256": "63e9041776751b3eddb488150ba078e5cbd71bb4c9d198d80df1db5227f55013",
+      "sizeBytes": 5083366
+    },
+    {
+      "name": "autojs6-plugin-imgui-v1.18.3-x86-EBDAC550.apk",
+      "sha256": "d203d71b3355b59076749781623f55d73ca3f9b2bb5c3d3776d1063a6e0516a3",
+      "sizeBytes": 3019850
+    },
+    {
+      "name": "autojs6-plugin-imgui-v1.18.3-x86_64-E8588839.apk",
+      "sha256": "dfd973904a30fbbb073fcd833b89c3eedad38a7c56969c452866131a916e2ba7",
+      "sizeBytes": 3016377
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ]
+}
