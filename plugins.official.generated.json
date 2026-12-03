@@ -895,19 +895,19 @@
         "values-zh-rTW": "\u4f9b AutoJs6 \u8173\u672c require \u4f7f\u7528\u7684 JavaScript \u51fd\u5f0f\u5eab\u8207 Node \u76f8\u5bb9\u588a\u7247"
       },
       "localizedInstructionHardCoded": {},
-      "instructionMarkdownUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Bundled-Libraries/refs/tags/v1.0.1/app/src/main/res/raw/plugin_instruction.md",
+      "instructionMarkdownUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Bundled-Libraries/refs/tags/v1.0.2/app/src/main/res/raw/plugin_instruction.md",
       "localizedInstructionMarkdownUrls": {
-        "raw-ar": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Bundled-Libraries/refs/tags/v1.0.1/app/src/main/res/raw-ar/plugin_instruction.md",
-        "raw-en": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Bundled-Libraries/refs/tags/v1.0.1/app/src/main/res/raw-en/plugin_instruction.md",
-        "raw-es": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Bundled-Libraries/refs/tags/v1.0.1/app/src/main/res/raw-es/plugin_instruction.md",
-        "raw-fr": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Bundled-Libraries/refs/tags/v1.0.1/app/src/main/res/raw-fr/plugin_instruction.md",
-        "raw-ja": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Bundled-Libraries/refs/tags/v1.0.1/app/src/main/res/raw-ja/plugin_instruction.md",
-        "raw-ko": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Bundled-Libraries/refs/tags/v1.0.1/app/src/main/res/raw-ko/plugin_instruction.md",
-        "raw-ru": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Bundled-Libraries/refs/tags/v1.0.1/app/src/main/res/raw-ru/plugin_instruction.md",
-        "raw-zh-rHK": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Bundled-Libraries/refs/tags/v1.0.1/app/src/main/res/raw-zh-rHK/plugin_instruction.md",
-        "raw-zh-rTW": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Bundled-Libraries/refs/tags/v1.0.1/app/src/main/res/raw-zh-rTW/plugin_instruction.md",
-        "raw-zh": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Bundled-Libraries/refs/tags/v1.0.1/app/src/main/res/raw-zh/plugin_instruction.md",
-        "raw": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Bundled-Libraries/refs/tags/v1.0.1/app/src/main/res/raw/plugin_instruction.md"
+        "raw-ar": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Bundled-Libraries/refs/tags/v1.0.2/app/src/main/res/raw-ar/plugin_instruction.md",
+        "raw-en": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Bundled-Libraries/refs/tags/v1.0.2/app/src/main/res/raw-en/plugin_instruction.md",
+        "raw-es": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Bundled-Libraries/refs/tags/v1.0.2/app/src/main/res/raw-es/plugin_instruction.md",
+        "raw-fr": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Bundled-Libraries/refs/tags/v1.0.2/app/src/main/res/raw-fr/plugin_instruction.md",
+        "raw-ja": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Bundled-Libraries/refs/tags/v1.0.2/app/src/main/res/raw-ja/plugin_instruction.md",
+        "raw-ko": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Bundled-Libraries/refs/tags/v1.0.2/app/src/main/res/raw-ko/plugin_instruction.md",
+        "raw-ru": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Bundled-Libraries/refs/tags/v1.0.2/app/src/main/res/raw-ru/plugin_instruction.md",
+        "raw-zh-rHK": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Bundled-Libraries/refs/tags/v1.0.2/app/src/main/res/raw-zh-rHK/plugin_instruction.md",
+        "raw-zh-rTW": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Bundled-Libraries/refs/tags/v1.0.2/app/src/main/res/raw-zh-rTW/plugin_instruction.md",
+        "raw-zh": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Bundled-Libraries/refs/tags/v1.0.2/app/src/main/res/raw-zh/plugin_instruction.md",
+        "raw": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Bundled-Libraries/refs/tags/v1.0.2/app/src/main/res/raw/plugin_instruction.md"
       },
       "author": "SuperMonster003",
       "collaborators": [],
@@ -918,23 +918,23 @@
       "featured": true,
       "releases": [
         {
-          "versionName": "1.0.1",
-          "versionCode": 16,
-          "versionDate": "2026-11-20",
-          "changelogUrl": "https://github.com/SuperMonster003/AutoJs6-Plugin-Bundled-Libraries/releases/tag/v1.0.1",
-          "changelogText": "Bundled Libraries 1.0.1\n\nOfficial APKs signed with the AutoJs6 release certificate.\n\nSource: `838742e3b8d84442007b27b2e247fac5827a23c8`\n\nPublished release.\n\n- Improvement: The release history page now expands and collapses by version: a collapsed version shows its date and the number of entries per category, an expanded one names each category once; all versions can be expanded or collapsed at once, the newest one opens expanded and the subtitle shows the plugin name\n- Improvement: Rewrote the instructions shown in Plugin Center in five parts: getting started, main features, using it in scripts, requirements and FAQ\n- Dependency: Added Jetpack Compose BOM 2026.09.00 (release history page)\n- Dependency: Upgraded shared build plugins version 1.9.0 -> 1.9.7\n\nAPK checksums are in `SHA256SUMS`.",
+          "versionName": "1.0.2",
+          "versionCode": 20,
+          "versionDate": "2026-12-03",
+          "changelogUrl": "https://github.com/SuperMonster003/AutoJs6-Plugin-Bundled-Libraries/releases/tag/v1.0.2",
+          "changelogText": "Bundled Libraries 1.0.2\n\nOfficial APKs signed with the AutoJs6 release certificate.\n\nSource: `85e6b37a17c79e6d8851807f3765e986d23f216a`\n\nPublished release.\n\n- Fix: When the plugin appearance differs from the system (for example a light system with the plugin following a dark AutoJs6), a cold start first showed the system's night mode and language and then jumped to the plugin's. The plugin now remembers the last AutoJs6 language, night mode and theme color, so the first screen of a cold start already uses them; on Android 12 and later it also tells the system its appearance, so from the second start after installation the splash screen uses it right away too (on Android 11 and earlier the splash screen still follows the system)\n\nAPK checksums are in `SHA256SUMS`.",
           "assets": [
             {
-              "name": "autojs6-plugin-bundled-libraries-v1.0.1-universal-b83df50a.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Bundled-Libraries/releases/download/v1.0.1/autojs6-plugin-bundled-libraries-v1.0.1-universal-b83df50a.apk",
-              "size": 2607102,
-              "digest": "sha256:8ce9a82b9fab89020d965deaaf3899b9dbff44574f1817598d9a294c335369e1",
-              "sha256": "8ce9a82b9fab89020d965deaaf3899b9dbff44574f1817598d9a294c335369e1",
+              "name": "autojs6-plugin-bundled-libraries-v1.0.2-universal-7602984b.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Bundled-Libraries/releases/download/v1.0.2/autojs6-plugin-bundled-libraries-v1.0.2-universal-7602984b.apk",
+              "size": 2632646,
+              "digest": "sha256:5955f874bcb33ddf98069b709767c4b17a02ead25733817d5a3e9a43d2a235b2",
+              "sha256": "5955f874bcb33ddf98069b709767c4b17a02ead25733817d5a3e9a43d2a235b2",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "1.0.1",
-              "versionCode": 16,
+              "versionName": "1.0.2",
+              "versionCode": 20,
               "packageName": "io.github.supermonster003.autojs6.plugin.bundled.libraries",
               "supportedAbis": [
                 "arm64-v8a",
@@ -942,7 +942,7 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "838742e3b8d84442007b27b2e247fac5827a23c8"
+              "sourceCommit": "85e6b37a17c79e6d8851807f3765e986d23f216a"
             }
           ],
           "prerelease": false,

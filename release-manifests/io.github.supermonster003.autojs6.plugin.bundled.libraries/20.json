@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-Bundled-Libraries",
+  "releaseTag": "v1.0.2",
+  "sourceCommit": "85e6b37a17c79e6d8851807f3765e986d23f216a",
+  "packageName": "io.github.supermonster003.autojs6.plugin.bundled.libraries",
+  "versionName": "1.0.2",
+  "versionCode": 20,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-bundled-libraries-v1.0.2-universal-7602984b.apk",
+      "sha256": "5955f874bcb33ddf98069b709767c4b17a02ead25733817d5a3e9a43d2a235b2",
+      "sizeBytes": 2632646
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ]
+}
