@@ -1020,7 +1020,15 @@
               "name": "autojs6-plugin-dex-compiler-v1.1.5-universal-AFA94D98.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-DEX-Compiler/releases/download/v1.1.5/autojs6-plugin-dex-compiler-v1.1.5-universal-AFA94D98.apk",
               "size": 6681226,
-              "digest": "sha256:ce13bd637bb36abe0553c2f8e9413f3239f592329b6d90600374a999edb17c32"
+              "digest": "sha256:ce13bd637bb36abe0553c2f8e9413f3239f592329b6d90600374a999edb17c32",
+              "sha256": "ce13bd637bb36abe0553c2f8e9413f3239f592329b6d90600374a999edb17c32",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.1.5",
+              "versionCode": 71,
+              "packageName": "io.github.supermonster003.autojs6.plugin.dexcompiler",
+              "sourceCommit": "e7b00e858ac99eabec63156ed483d0369fcaefbc"
             }
           ],
           "prerelease": false,
