@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-Image-Quantization",
+  "releaseTag": "v1.1.1",
+  "sourceCommit": "4d6775fc561b3e0fc0b446dc98a115a6f675abc8",
+  "packageName": "io.github.supermonster003.autojs6.plugin.imagequant",
+  "versionName": "1.1.1",
+  "versionCode": 49,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-image-quantization-v1.1.1-universal-CD2DE4E0.apk",
+      "sha256": "25218d2f9a8ed34cd8d6eb28fd4fa98e5deac83656937ea2ecfb801a99f35a2c",
+      "sizeBytes": 4165102
+    },
+    {
+      "name": "autojs6-plugin-image-quantization-v1.1.1-armeabi-v7a-2A4759BF.apk",
+      "sha256": "15bcb245e12fbedad3f3c412289e194915c622fd65c7e909086c6b7ef5af6a68",
+      "sizeBytes": 1397700
+    },
+    {
+      "name": "autojs6-plugin-image-quantization-v1.1.1-x86_64-DEFD300E.apk",
+      "sha256": "33919ffecf401602c608c795ed82e224bbc3522ce92f942f20be062ffafd4367",
+      "sizeBytes": 1478411
+    },
+    {
+      "name": "autojs6-plugin-image-quantization-v1.1.1-arm64-v8a-4C02E38A.apk",
+      "sha256": "4d55e37fddee877242027e47bbe41f4fe2f1c7edae018efb6b98e9f7afa31397",
+      "sizeBytes": 1482438
+    },
+    {
+      "name": "autojs6-plugin-image-quantization-v1.1.1-x86-921A17C7.apk",
+      "sha256": "61f04fe8a0a374d239837f1dadc458a255053dbed81ea0b396569bfcc26ac341",
+      "sizeBytes": 1444520
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ]
+}
