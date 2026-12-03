@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-Kotlin-Runtime",
+  "releaseTag": "v0.7.4",
+  "sourceCommit": "f921454c724cf5f3235085b818ec943b1dfeb8b8",
+  "packageName": "io.github.supermonster003.autojs6.plugin.kotlin.runtime",
+  "versionName": "0.7.4",
+  "versionCode": 55,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-kotlin-runtime-v0.7.4-FE63F9B9.apk",
+      "sha256": "5a635efd340201c0c5b1d58b729dd789e524406853223d90952caa26d9298927",
+      "sizeBytes": 31964508
+    }
+  ],
+  "runtimeComponent": "io.github.supermonster003.autojs6.plugin.kotlin.runtime/org.autojs.plugin.jvmsource.kotlin.service.JavaSourceCompilerService"
+}
