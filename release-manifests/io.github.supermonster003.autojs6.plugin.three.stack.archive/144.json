@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-Three-Stack-Archive",
+  "releaseTag": "v3.1.6",
+  "sourceCommit": "e62e9f29d44adc4909e74fa1487dec1f68e87cf4",
+  "packageName": "io.github.supermonster003.autojs6.plugin.three.stack.archive",
+  "versionName": "3.1.6",
+  "versionCode": 144,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-three-stack-archive-v3.1.6-arm64-v8a-C30D1A95.apk",
+      "sha256": "9d33cc5665dce6f635dff3ea3b634c91cc6e75e7d36e1750d96185ad0a958d06",
+      "sizeBytes": 4390536
+    },
+    {
+      "name": "autojs6-plugin-three-stack-archive-v3.1.6-armeabi-v7a-49B6416D.apk",
+      "sha256": "f078c87a520fc2b6b2f81dc332be57563b7a1a0e53ce4bc6d7b8ecb4fab2f7b1",
+      "sizeBytes": 4277512
+    },
+    {
+      "name": "autojs6-plugin-three-stack-archive-v3.1.6-universal-ADB2F7A4.apk",
+      "sha256": "d31130e137a127cf43b058c5dfabc6ba2a94e956286220555432be0b4aa5fe40",
+      "sizeBytes": 5936667
+    },
+    {
+      "name": "autojs6-plugin-three-stack-archive-v3.1.6-x86-449FCF25.apk",
+      "sha256": "79201f2f0c16ee5b4f0ccfd32b1f546cecaa0a5b655ffb9d358c59552abebb81",
+      "sizeBytes": 4466484
+    },
+    {
+      "name": "autojs6-plugin-three-stack-archive-v3.1.6-x86_64-B1BF56B3.apk",
+      "sha256": "9998b2b84b10079f47bfaa9d8898bd4db95dfb3f38d20ea6f7312ba8b2a30e64",
+      "sizeBytes": 4461602
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ],
+  "runtimeComponent": "io.github.supermonster003.autojs6.plugin.three.stack.archive/io.github.supermonster003.autojs6.plugin.three.stack.archive.ExplorerActionService"
+}
