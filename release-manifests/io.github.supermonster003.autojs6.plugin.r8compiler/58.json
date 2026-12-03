@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-R8-Compiler",
+  "releaseTag": "v0.3.1",
+  "sourceCommit": "086e5478d790e61641a553f62f9d90ec61c31852",
+  "packageName": "io.github.supermonster003.autojs6.plugin.r8compiler",
+  "versionName": "0.3.1",
+  "versionCode": 58,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-r8-compiler-v0.3.1-universal-D1AEDAB3.apk",
+      "sha256": "11aaa262e1ede84a45dcdd916fc837079317c322064fd172349a27effde210dd",
+      "sizeBytes": 37909888
+    }
+  ]
+}
