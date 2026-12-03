@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-Java-Runtime",
+  "releaseTag": "v0.8.5",
+  "sourceCommit": "07cbda84eb084c4a2fc37bd1f145949781726956",
+  "packageName": "io.github.supermonster003.autojs6.plugin.java.runtime",
+  "versionName": "0.8.5",
+  "versionCode": 88,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-java-runtime-v0.8.5-94030658.apk",
+      "sha256": "7aae6a59b4a1e49254969bb0dbe07b28629245cd16f544352fc7a56014a38329",
+      "sizeBytes": 27376640
+    }
+  ],
+  "runtimeComponent": "io.github.supermonster003.autojs6.plugin.java.runtime/org.autojs.plugin.jvmsource.java.service.JavaSourceCompilerService"
+}
