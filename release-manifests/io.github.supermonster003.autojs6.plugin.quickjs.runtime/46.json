@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-QuickJS-Runtime",
+  "releaseTag": "v1.0.5",
+  "sourceCommit": "1615981b0f3a8ed2fed7f8da4d326a41bfbd2806",
+  "packageName": "io.github.supermonster003.autojs6.plugin.quickjs.runtime",
+  "versionName": "1.0.5",
+  "versionCode": 46,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-quickjs-runtime-v1.0.5-arm64-v8a-2cbf24e2.apk",
+      "sha256": "fcc501a98f14c41afd64257dbf5c90d626eb32be75b1c0d04b0749c343d392e4",
+      "sizeBytes": 1473418
+    },
+    {
+      "name": "autojs6-plugin-quickjs-runtime-v1.0.5-armeabi-v7a-bbd5f9f6.apk",
+      "sha256": "5bdd053ff024bea5f4bd1f8dd925b74ae6de80c9ecb5451ea1b5f452ba94fa23",
+      "sizeBytes": 1087720
+    },
+    {
+      "name": "autojs6-plugin-quickjs-runtime-v1.0.5-universal-8dd32e67.apk",
+      "sha256": "bf3a833aedd8836ef86a733142329346a6062d72ec5674487444d87f97f5d358",
+      "sizeBytes": 4922251
+    },
+    {
+      "name": "autojs6-plugin-quickjs-runtime-v1.0.5-x86-6a214620.apk",
+      "sha256": "3e347870bbd0f78165f24eaaa7215154e1e621717971b34309d2005c49051b7d",
+      "sizeBytes": 1480484
+    },
+    {
+      "name": "autojs6-plugin-quickjs-runtime-v1.0.5-x86_64-f1c61e00.apk",
+      "sha256": "720d1c4fc2dfe2d91ca6a1ef3583261c201a509fdae1d9ea84c8bf5808739984",
+      "sizeBytes": 1546887
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ]
+}
