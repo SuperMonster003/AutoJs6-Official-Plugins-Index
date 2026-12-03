@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-Three-Folio-EPUB",
+  "releaseTag": "v2.1.4",
+  "sourceCommit": "114ec65e088e777df94df82089538ef674410e84",
+  "packageName": "io.github.supermonster003.autojs6.plugin.three.folio.epub",
+  "versionName": "2.1.4",
+  "versionCode": 197,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-three-folio-epub-v2.1.4-65b18aea.apk",
+      "sha256": "fbdfa21b88112fa9574395594760e753a0948a4178288efdb205b78b350f6bcb",
+      "sizeBytes": 4621452
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ]
+}
