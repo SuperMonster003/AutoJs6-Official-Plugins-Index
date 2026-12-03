@@ -10101,19 +10101,19 @@
         "values-zh-rTW": "\u96e2\u7dda\u8a9e\u97f3\u8fa8\u8b58, \u559a\u9192\u8a5e\u5075\u6e2c, \u8a9e\u97f3\u6d3b\u52d5\u5075\u6e2c\u8207\u795e\u7d93\u7db2\u8def\u8a9e\u97f3\u5408\u6210, \u53ef\u8a3b\u518a\u70ba\u7cfb\u7d71 TTS \u5f15\u64ce"
       },
       "localizedInstructionHardCoded": {},
-      "instructionMarkdownUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/refs/tags/v1.6.3/app/src/main/res/raw/plugin_instruction.md",
+      "instructionMarkdownUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/refs/tags/v1.7.0/app/src/main/res/raw/plugin_instruction.md",
       "localizedInstructionMarkdownUrls": {
-        "raw-ar": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/refs/tags/v1.6.3/app/src/main/res/raw-ar/plugin_instruction.md",
-        "raw-en": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/refs/tags/v1.6.3/app/src/main/res/raw-en/plugin_instruction.md",
-        "raw-es": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/refs/tags/v1.6.3/app/src/main/res/raw-es/plugin_instruction.md",
-        "raw-fr": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/refs/tags/v1.6.3/app/src/main/res/raw-fr/plugin_instruction.md",
-        "raw-ja": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/refs/tags/v1.6.3/app/src/main/res/raw-ja/plugin_instruction.md",
-        "raw-ko": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/refs/tags/v1.6.3/app/src/main/res/raw-ko/plugin_instruction.md",
-        "raw-ru": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/refs/tags/v1.6.3/app/src/main/res/raw-ru/plugin_instruction.md",
-        "raw-zh-rHK": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/refs/tags/v1.6.3/app/src/main/res/raw-zh-rHK/plugin_instruction.md",
-        "raw-zh-rTW": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/refs/tags/v1.6.3/app/src/main/res/raw-zh-rTW/plugin_instruction.md",
-        "raw-zh": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/refs/tags/v1.6.3/app/src/main/res/raw-zh/plugin_instruction.md",
-        "raw": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/refs/tags/v1.6.3/app/src/main/res/raw/plugin_instruction.md"
+        "raw-ar": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/refs/tags/v1.7.0/app/src/main/res/raw-ar/plugin_instruction.md",
+        "raw-en": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/refs/tags/v1.7.0/app/src/main/res/raw-en/plugin_instruction.md",
+        "raw-es": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/refs/tags/v1.7.0/app/src/main/res/raw-es/plugin_instruction.md",
+        "raw-fr": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/refs/tags/v1.7.0/app/src/main/res/raw-fr/plugin_instruction.md",
+        "raw-ja": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/refs/tags/v1.7.0/app/src/main/res/raw-ja/plugin_instruction.md",
+        "raw-ko": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/refs/tags/v1.7.0/app/src/main/res/raw-ko/plugin_instruction.md",
+        "raw-ru": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/refs/tags/v1.7.0/app/src/main/res/raw-ru/plugin_instruction.md",
+        "raw-zh-rHK": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/refs/tags/v1.7.0/app/src/main/res/raw-zh-rHK/plugin_instruction.md",
+        "raw-zh-rTW": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/refs/tags/v1.7.0/app/src/main/res/raw-zh-rTW/plugin_instruction.md",
+        "raw-zh": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/refs/tags/v1.7.0/app/src/main/res/raw-zh/plugin_instruction.md",
+        "raw": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/refs/tags/v1.7.0/app/src/main/res/raw/plugin_instruction.md"
       },
       "author": "SuperMonster003",
       "collaborators": [],
@@ -10124,23 +10124,23 @@
       "featured": true,
       "releases": [
         {
-          "versionName": "1.6.3",
-          "versionCode": 204,
-          "versionDate": "2026-11-30",
-          "changelogUrl": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/releases/tag/v1.6.3",
-          "changelogText": "3-Macaw Speech 1.6.3\n\nOfficial APKs signed with the AutoJs6 release certificate.\n\nSource: `70466ecd3b0f435ace04cb0390c7282a3730cf16`\n\nFix\n\n- Issue where, with the appearance following AutoJs6 and a system language or night mode different from AutoJs6, the screens sometimes showed the system language and night mode for a moment (such as a black flash) when a screen of the plugin opened or was returned to, or after the appearance changed in the settings; after an appearance change is confirmed in the settings, the choice dialog now closes before the screen refreshes instead of staying over the refreshed screen for about two seconds.\n- With an offline recognition model (SenseVoice, for one), dictation often missed the first one or two words of a sentence spoken quietly or a little away from the phone. Every speech segment is now recognized together with about one second of the sound before it, also when transcribing audio files. A dictation that another app starts (3-Stone AI, for one) now tells that app it is ready only once the microphone actually records.\n\n- The functions and events of the script API, the model catalog (version 3) and the required AutoJs6 version are unchanged (only the `ready` event of a dictation comes at the moment described above): internal build 5456 or later, and AutoJs6 6.8.1 or later (not released yet) for the script functions added in 1.6.0.\n- No new permissions.\n- Choose the APK of your device's processor (most phones: `arm64-v8a`), or `universal` for every device.\n- See the [changelog](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/blob/v1.6.3/app/src/main/assets/doc/CHANGELOG-en.md) and the [README](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/blob/v1.6.3/.readme/README-en.md).\n\nLicense: the plugin's source code is under the MPL-2.0. `libsherpa-onnx-jni.so` statically links eSpeak NG and UCD Tools (GPL-3.0-or-later), so the APKs as a whole are conveyed under the GPL-3.0-or-later, without any warranty. The corresponding source of the speech runtime is attached as `autojs6-plugin-three-macaw-speech-corresponding-source-sherpa-onnx-v1.13.8-ac68c80b.tar`: the sherpa-onnx v1.13.8 source with its build scripts and every dependency archive that its build pins by URL and SHA-256 (unchanged since 1.0.0). The download component (`download-kit`, from the AutoJs6 host) is under the MPL-2.0.\n\nAPK and source archive checksums are in `SHA256SUMS`.",
+          "versionName": "1.7.0",
+          "versionCode": 230,
+          "versionDate": "2026-12-03",
+          "changelogUrl": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/releases/tag/v1.7.0",
+          "changelogText": "3-Macaw Speech 1.7.0\n\nOfficial APKs signed with the AutoJs6 release certificate.\n\nSource: `6804d6d98b8537e109beb0a29f881ec6ca11f3f0`\n\nPublished release.\n\n- A new recommended Chinese voice: `tts.matcha.icefall.zh-en` (Matcha-TTS, Chinese and English, one clear female voice). When no default model is chosen in the settings, the Chinese of the system text-to-speech engine, `speech.speak()` and `speech.synthesize()` use it once it is downloaded; AISHELL-3 and MeloTTS are no longer marked as recommended. On a device with several synthesis models and no default model chosen, the default voice may change; a choice already made in the settings is not affected.\n- The resident wake word yields the microphone while another app (the voice input of a keyboard, a recorder) records, and continues about 2 seconds after it stops. On by default (\"Yield the microphone when another app records\" in the settings).\n- Scripts can pause and resume wake words (`pause()` / `resume()` of a wake session, `speech.resident.pause()` / `resume()` / `paused`), let a wake session yield by itself with the `autoYield` option, and get the time of each recognized word with `timestamps: true` (`words` of every segment and `final` event, for subtitles). A busy microphone is now reported as \"another app is recording\" (error code `MICROPHONE_BUSY` in scripts).\n- Fixes: Chinese percentages, temperatures and numbers with thousands separators are read the Chinese way; the splash screen of a cold start follows the plugin's appearance on Android 12 and later.\n- Every synthesis model now has the same loudness (-18 LUFS). The settings show the system speech rate next to the tryout rate and warn when it is not 1.0. Links to autojs6.com now point to GitHub.\n- The model catalog is now version 4 (the signed `speech-models-v4` of AutoJs6-Shared-Assets, which adds the Matcha voice). The plugin still needs AutoJs6 internal build 5456 or later; the script functions added in 1.7.0 (as those of 1.6.0) and the error code `MICROPHONE_BUSY` need AutoJs6 6.8.1 or later (not released yet).\n- No new permissions.\n- Choose the APK of your device's processor (most phones: `arm64-v8a`), or `universal` for every device.\n- See the [changelog](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/blob/v1.7.0/app/src/main/assets/doc/CHANGELOG-en.md) and the [README](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/blob/v1.7.0/.readme/README-en.md).\n\nLicense: the plugin's source code is under the MPL-2.0. `libsherpa-onnx-jni.so` statically links eSpeak NG and UCD Tools (GPL-3.0-or-later), so the APKs as a whole are conveyed under the GPL-3.0-or-later, without any warranty. The corresponding source of the speech runtime is attached as `autojs6-plugin-three-macaw-speech-corresponding-source-sherpa-onnx-v1.13.8-ac68c80b.tar`: the sherpa-onnx v1.13.8 source with its build scripts and every dependency archive that its build pins by URL and SHA-256 (unchanged since 1.0.0). The download component (`download-kit`, from the AutoJs6 host) is under the MPL-2.0.\n\nAPK and source archive checksums are in `SHA256SUMS`.",
           "assets": [
             {
-              "name": "autojs6-plugin-three-macaw-speech-v1.6.3-arm64-v8a-4e341195.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/releases/download/v1.6.3/autojs6-plugin-three-macaw-speech-v1.6.3-arm64-v8a-4e341195.apk",
-              "size": 15454441,
-              "digest": "sha256:3ad5c9e7d537c30afcd949b88a573f854a0fd820bb3e9bddb3596e66707ba44f",
-              "sha256": "3ad5c9e7d537c30afcd949b88a573f854a0fd820bb3e9bddb3596e66707ba44f",
+              "name": "autojs6-plugin-three-macaw-speech-v1.7.0-arm64-v8a-b59fabb4.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/releases/download/v1.7.0/autojs6-plugin-three-macaw-speech-v1.7.0-arm64-v8a-b59fabb4.apk",
+              "size": 15549733,
+              "digest": "sha256:a9ad3a5c78062e69afce37e257cb7cf19b65e6cfdcd7fd9f49513312fdfaf3c8",
+              "sha256": "a9ad3a5c78062e69afce37e257cb7cf19b65e6cfdcd7fd9f49513312fdfaf3c8",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "1.6.3",
-              "versionCode": 204,
+              "versionName": "1.7.0",
+              "versionCode": 230,
               "packageName": "io.github.supermonster003.autojs6.plugin.three.macaw.speech",
               "supportedAbis": [
                 "arm64-v8a",
@@ -10148,19 +10148,19 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "70466ecd3b0f435ace04cb0390c7282a3730cf16"
+              "sourceCommit": "6804d6d98b8537e109beb0a29f881ec6ca11f3f0"
             },
             {
-              "name": "autojs6-plugin-three-macaw-speech-v1.6.3-armeabi-v7a-63005328.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/releases/download/v1.6.3/autojs6-plugin-three-macaw-speech-v1.6.3-armeabi-v7a-63005328.apk",
-              "size": 14630479,
-              "digest": "sha256:9744e3e83cf0d8f64f54e243a395a70a4e4db23d7c79baf3e99404d481e17973",
-              "sha256": "9744e3e83cf0d8f64f54e243a395a70a4e4db23d7c79baf3e99404d481e17973",
+              "name": "autojs6-plugin-three-macaw-speech-v1.7.0-armeabi-v7a-6291764a.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/releases/download/v1.7.0/autojs6-plugin-three-macaw-speech-v1.7.0-armeabi-v7a-6291764a.apk",
+              "size": 14725771,
+              "digest": "sha256:5a78dff947797a7ca1d25eeb2934e95bd2d14f8869761ad9e0f27be3f3e59338",
+              "sha256": "5a78dff947797a7ca1d25eeb2934e95bd2d14f8869761ad9e0f27be3f3e59338",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "1.6.3",
-              "versionCode": 204,
+              "versionName": "1.7.0",
+              "versionCode": 230,
               "packageName": "io.github.supermonster003.autojs6.plugin.three.macaw.speech",
               "supportedAbis": [
                 "arm64-v8a",
@@ -10168,19 +10168,19 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "70466ecd3b0f435ace04cb0390c7282a3730cf16"
+              "sourceCommit": "6804d6d98b8537e109beb0a29f881ec6ca11f3f0"
             },
             {
-              "name": "autojs6-plugin-three-macaw-speech-v1.6.3-universal-2b1960cf.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/releases/download/v1.6.3/autojs6-plugin-three-macaw-speech-v1.6.3-universal-2b1960cf.apk",
-              "size": 47047810,
-              "digest": "sha256:c9f0c52ded69d58c38aab41af4fc9fb86bb20bbbbdd3985b2972e53489ca1303",
-              "sha256": "c9f0c52ded69d58c38aab41af4fc9fb86bb20bbbbdd3985b2972e53489ca1303",
+              "name": "autojs6-plugin-three-macaw-speech-v1.7.0-universal-6079448e.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/releases/download/v1.7.0/autojs6-plugin-three-macaw-speech-v1.7.0-universal-6079448e.apk",
+              "size": 47143102,
+              "digest": "sha256:2364a31ac9c6e4f24a540f9a292f4df1642fc848c556327e924c6fbc2382b94b",
+              "sha256": "2364a31ac9c6e4f24a540f9a292f4df1642fc848c556327e924c6fbc2382b94b",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "1.6.3",
-              "versionCode": 204,
+              "versionName": "1.7.0",
+              "versionCode": 230,
               "packageName": "io.github.supermonster003.autojs6.plugin.three.macaw.speech",
               "supportedAbis": [
                 "arm64-v8a",
@@ -10188,19 +10188,19 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "70466ecd3b0f435ace04cb0390c7282a3730cf16"
+              "sourceCommit": "6804d6d98b8537e109beb0a29f881ec6ca11f3f0"
             },
             {
-              "name": "autojs6-plugin-three-macaw-speech-v1.6.3-x86-82495adb.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/releases/download/v1.6.3/autojs6-plugin-three-macaw-speech-v1.6.3-x86-82495adb.apk",
-              "size": 16881079,
-              "digest": "sha256:53bc20a449e48671ced0e463f87c62cc75c6acece7f1d24c6934e5719527dffb",
-              "sha256": "53bc20a449e48671ced0e463f87c62cc75c6acece7f1d24c6934e5719527dffb",
+              "name": "autojs6-plugin-three-macaw-speech-v1.7.0-x86-0069eb85.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/releases/download/v1.7.0/autojs6-plugin-three-macaw-speech-v1.7.0-x86-0069eb85.apk",
+              "size": 16976371,
+              "digest": "sha256:e2da66c4f8d0747752f865f51164f86018a4eb95d8d8978bf25decfeae750468",
+              "sha256": "e2da66c4f8d0747752f865f51164f86018a4eb95d8d8978bf25decfeae750468",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "1.6.3",
-              "versionCode": 204,
+              "versionName": "1.7.0",
+              "versionCode": 230,
               "packageName": "io.github.supermonster003.autojs6.plugin.three.macaw.speech",
               "supportedAbis": [
                 "arm64-v8a",
@@ -10208,19 +10208,19 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "70466ecd3b0f435ace04cb0390c7282a3730cf16"
+              "sourceCommit": "6804d6d98b8537e109beb0a29f881ec6ca11f3f0"
             },
             {
-              "name": "autojs6-plugin-three-macaw-speech-v1.6.3-x86_64-059c1cef.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/releases/download/v1.6.3/autojs6-plugin-three-macaw-speech-v1.6.3-x86_64-059c1cef.apk",
-              "size": 16652280,
-              "digest": "sha256:57ecbb26bf8bc94246e9d70b313a2b8fb7c7541dd185ddc15810be9e966be57b",
-              "sha256": "57ecbb26bf8bc94246e9d70b313a2b8fb7c7541dd185ddc15810be9e966be57b",
+              "name": "autojs6-plugin-three-macaw-speech-v1.7.0-x86_64-dc3b0baf.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech/releases/download/v1.7.0/autojs6-plugin-three-macaw-speech-v1.7.0-x86_64-dc3b0baf.apk",
+              "size": 16747572,
+              "digest": "sha256:df47b012f2bc395934859138f4414631603d0180a76ef4ac9255923d96f7ebe7",
+              "sha256": "df47b012f2bc395934859138f4414631603d0180a76ef4ac9255923d96f7ebe7",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "1.6.3",
-              "versionCode": 204,
+              "versionName": "1.7.0",
+              "versionCode": 230,
               "packageName": "io.github.supermonster003.autojs6.plugin.three.macaw.speech",
               "supportedAbis": [
                 "arm64-v8a",
@@ -10228,7 +10228,7 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "70466ecd3b0f435ace04cb0390c7282a3730cf16"
+              "sourceCommit": "6804d6d98b8537e109beb0a29f881ec6ca11f3f0"
             }
           ],
           "prerelease": false,
