@@ -9581,7 +9581,21 @@
               "name": "autojs6-plugin-three-amber-player-v4.0.4-universal-0CC22BF6.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Amber-Player/releases/download/v4.0.4/autojs6-plugin-three-amber-player-v4.0.4-universal-0CC22BF6.apk",
               "size": 4514533,
-              "digest": "sha256:4b9d0fb523cf5e9e2fdf5dbde6dac089b334a2ce42066a6663304ca24d0db274"
+              "digest": "sha256:4b9d0fb523cf5e9e2fdf5dbde6dac089b334a2ce42066a6663304ca24d0db274",
+              "sha256": "4b9d0fb523cf5e9e2fdf5dbde6dac089b334a2ce42066a6663304ca24d0db274",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "4.0.4",
+              "versionCode": 75,
+              "packageName": "io.github.supermonster003.autojs6.plugin.three.amber.player",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "8154429063b3b7c9068934b642659830ff2df38f"
             }
           ],
           "prerelease": false,

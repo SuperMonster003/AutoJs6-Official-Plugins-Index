@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-Three-Amber-Player",
+  "releaseTag": "v4.0.4",
+  "sourceCommit": "8154429063b3b7c9068934b642659830ff2df38f",
+  "packageName": "io.github.supermonster003.autojs6.plugin.three.amber.player",
+  "versionName": "4.0.4",
+  "versionCode": 75,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-three-amber-player-v4.0.4-universal-0CC22BF6.apk",
+      "sha256": "4b9d0fb523cf5e9e2fdf5dbde6dac089b334a2ce42066a6663304ca24d0db274",
+      "sizeBytes": 4514533
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ]
+}
