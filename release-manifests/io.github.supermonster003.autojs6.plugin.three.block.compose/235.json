@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-Three-Block-Compose",
+  "releaseTag": "v2.0.1",
+  "sourceCommit": "62a2c781d15f57384b77619f815bad44c96a4024",
+  "packageName": "io.github.supermonster003.autojs6.plugin.three.block.compose",
+  "versionName": "2.0.1",
+  "versionCode": 235,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-three-block-compose-v2.0.1-7f9d34f7.apk",
+      "sha256": "7d85c62c876c6edc3b0c0bf66e1e29dbc947f1a39ede9c479dc0517b09c1a8cb",
+      "sizeBytes": 6066026
+    }
+  ]
+}
