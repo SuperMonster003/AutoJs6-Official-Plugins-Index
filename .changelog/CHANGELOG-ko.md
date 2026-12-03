@@ -17,6 +17,12 @@
 - [Русский [ru]](https://github.com/SuperMonster003/AutoJs6-Official-Plugins-Index/blob/main/.changelog/CHANGELOG-ru.md)
 - [العربية [ar]](https://github.com/SuperMonster003/AutoJs6-Official-Plugins-Index/blob/main/.changelog/CHANGELOG-ar.md)
 
+## 2026-12-03
+
+_2026/12/03_
+
+- `개선` 인덱스를 생성할 때 태그가 `v`로 시작하는 버전 번호(예: `v1.2.0`)인 릴리스만 선택하므로, Node.js 런타임 플러그인 저장소에서 빌드 입력만 담은 릴리스(예: `libnode-26.13.0`)가 플러그인의 새 버전으로 등록되지 않습니다
+
 ## 2026-11-28
 
 _2026/11/28_

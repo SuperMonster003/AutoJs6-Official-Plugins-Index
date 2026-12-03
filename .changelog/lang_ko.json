@@ -5,6 +5,12 @@
   "changelog_label_improvement": "개선",
   "changelog_label_dependency": "의존성",
   "$data": {
+    "2026-12-03": {
+      "released_date": "2026/12/03",
+      "improvement": [
+        "인덱스를 생성할 때 태그가 `v`로 시작하는 버전 번호(예: `v1.2.0`)인 릴리스만 선택하므로, Node.js 런타임 플러그인 저장소에서 빌드 입력만 담은 릴리스(예: `libnode-26.13.0`)가 플러그인의 새 버전으로 등록되지 않습니다"
+      ]
+    },
     "2026-11-28": {
       "released_date": "2026/11/28",
       "fix": [

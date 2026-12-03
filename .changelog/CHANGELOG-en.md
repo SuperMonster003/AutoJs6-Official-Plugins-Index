@@ -17,6 +17,12 @@ Repository changes are recorded by date. Plugin release versions remain in the g
 - [Русский [ru]](https://github.com/SuperMonster003/AutoJs6-Official-Plugins-Index/blob/main/.changelog/CHANGELOG-ru.md)
 - [العربية [ar]](https://github.com/SuperMonster003/AutoJs6-Official-Plugins-Index/blob/main/.changelog/CHANGELOG-ar.md)
 
+## 2026-12-03
+
+_2026/12/03_
+
+- `Improvement` Index generation only picks releases whose tag is a version starting with `v` (such as `v1.2.0`), so releases in the Node.js runtime plugin repository that only hold build inputs (such as `libnode-26.13.0`) are never listed as a new plugin version
+
 ## 2026-11-28
 
 _2026/11/28_

@@ -176,10 +176,10 @@ class OfficialPluginIndexGeneratorTest(unittest.TestCase):
                 generator.validate_repository_coverage([item], names)
 
     def test_latest_published_release_includes_newer_prerelease_and_ignores_drafts(self):
-        stable = {"id": 1, "published_at": "2026-09-01T00:00:00Z", "prerelease": False}
-        candidate = {"id": 2, "published_at": "2026-09-20T00:00:00Z", "prerelease": True}
-        draft = {"id": 3, "published_at": "2026-09-21T00:00:00Z", "draft": True}
-        unpublished = {"id": 4, "published_at": None}
+        stable = {"id": 1, "tag_name": "v1.0.0", "published_at": "2026-09-01T00:00:00Z", "prerelease": False}
+        candidate = {"id": 2, "tag_name": "v1.1.0-rc.1", "published_at": "2026-09-20T00:00:00Z", "prerelease": True}
+        draft = {"id": 3, "tag_name": "v1.1.0", "published_at": "2026-09-21T00:00:00Z", "draft": True}
+        unpublished = {"id": 4, "tag_name": "v1.2.0", "published_at": None}
         self.assertIs(candidate, generator.latest_published_release([draft, stable, unpublished, candidate]))
         self.assertTrue(candidate["prerelease"])
         self.assertIsNone(generator.latest_published_release([draft, unpublished]))
@@ -195,12 +195,24 @@ class OfficialPluginIndexGeneratorTest(unittest.TestCase):
                 generator.group_release_assets_by_flavor("AutoJs6-Plugin-Lua-Runtime", assets, flavors, base_version_name="0.1.2-rc.2")
 
     def test_latest_published_release_uses_publication_date_and_deterministic_tie_break(self):
-        older = {"id": 99, "published_at": "2026-09-01T00:00:00Z"}
-        newer = {"id": 2, "published_at": "2026-09-20T00:00:00Z"}
-        tied = {"id": 3, "published_at": "2026-09-20T00:00:00Z"}
+        older = {"id": 99, "tag_name": "v1.0.0", "published_at": "2026-09-01T00:00:00Z"}
+        newer = {"id": 2, "tag_name": "v1.1.0", "published_at": "2026-09-20T00:00:00Z"}
+        tied = {"id": 3, "tag_name": "v1.1.1", "published_at": "2026-09-20T00:00:00Z"}
         self.assertIs(tied, generator.latest_published_release([newer, tied, older]))
         with self.assertRaises(RuntimeError):
             generator.latest_published_release({"message": "API error"})
+
+    def test_latest_published_release_ignores_releases_without_a_version_tag(self):
+        plugin = {"id": 1, "tag_name": "v2.1.0", "published_at": "2026-11-04T00:00:00Z"}
+        provider = {"id": 2, "tag_name": "v0.3.0-provider-dev", "published_at": "2026-11-05T00:00:00Z", "prerelease": True}
+        assets = {"id": 3, "tag_name": "libnode-26.13.0", "published_at": "2026-12-04T00:00:00Z"}
+        untagged = {"id": 4, "published_at": "2026-12-05T00:00:00Z"}
+        for tag in ("V9.0.0", "9.0.0", "v9", "vnext", "release-v9.0.0"):
+            with self.subTest(tag=tag):
+                other = {"id": 5, "tag_name": tag, "published_at": "2026-12-06T00:00:00Z"}
+                self.assertIs(provider, generator.latest_published_release([plugin, assets, other, provider, untagged]))
+        self.assertEqual([provider, plugin], generator.published_releases_newest_first([assets, plugin, untagged, provider]))
+        self.assertIsNone(generator.latest_published_release([assets, untagged]))
 
     def test_multiline_resource_with_trailing_comma_resolves_package_constant(self):
         gradle = '''
@@ -1257,6 +1269,28 @@ class PublishedHostDeferralTest(unittest.TestCase):
         items, deferred, _, _, _ = self.build(releases, catalog)
         self.assertEqual(["1.5.0-rc.1"], self.versions(items))
         self.assertEqual(["2.0.0"], self.versions(deferred))
+
+    def test_a_newer_release_without_a_version_tag_is_neither_listed_nor_a_fallback(self):
+        releases = [
+            self.release("v2.0.0", 1, published_at="2026-10-30T00:00:00Z"),
+            self.release("libnode-26.13.0", 9, published_at="2026-12-04T00:00:00Z"),
+            self.release("v2.1.0", 2, published_at="2026-11-04T00:00:00Z"),
+        ]
+        catalog = {"v2.1.0": [("example.plugin", 6641)], "v2.0.0": [("example.plugin", 6000)]}
+        items, deferred, calls, _, _ = self.build(releases, catalog)
+        self.assertEqual((["2.0.0"], ["2.1.0"]), (self.versions(items), self.versions(deferred)))
+        self.assertNotIn("libnode-26.13.0", [tag for tag, _ in calls])
+        items, deferred, calls, _, _ = self.build(releases, {"v2.1.0": [("example.plugin", 6640)]})
+        self.assertEqual((["2.1.0"], []), (self.versions(items), deferred))
+        self.assertEqual([("v2.1.0", "full")], calls)
+
+    def test_a_repository_without_version_tags_is_skipped_and_fails_coverage(self):
+        releases = [self.release("libnode-26.13.0", 9, published_at="2026-12-04T00:00:00Z")]
+        items, deferred, calls, _, err = self.build(releases, {})
+        self.assertEqual(([], [], []), (items, deferred, calls))
+        self.assertIn("Warning: skip AutoJs6-Plugin-Example, latest release unavailable.", err)
+        with self.assertRaisesRegex(RuntimeError, "no featured, published APK release: AutoJs6-Plugin-Example"):
+            generator.validate_repository_coverage(items, ["AutoJs6-Plugin-Example"], deferred_items=deferred)
 
     def test_without_a_host_ceiling_or_requirement_the_latest_release_is_listed(self):
         releases = [self.release("v1.0.0", 1), self.release("v1.1.0", 2)]

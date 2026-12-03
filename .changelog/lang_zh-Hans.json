@@ -5,6 +5,12 @@
   "changelog_label_improvement": "优化",
   "changelog_label_dependency": "依赖",
   "$data": {
+    "2026-12-03": {
+      "released_date": "2026/12/03",
+      "improvement": [
+        "生成索引时只选择发行标签以 `v` 开头的发行版 (例如 `v1.2.0`), Node.js 运行时插件仓库里只存放构建输入的发行版 (例如 `libnode-26.13.0`) 不会被当成插件的新版本收录"
+      ]
+    },
     "2026-11-28": {
       "released_date": "2026/11/28",
       "fix": [

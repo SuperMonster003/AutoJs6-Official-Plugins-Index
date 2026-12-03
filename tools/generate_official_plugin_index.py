@@ -33,6 +33,8 @@ DEFAULT_PUBLISHED_HOST = Path(__file__).resolve().parent.parent / "published-hos
 HOST_REPO = "AutoJs6"
 PUBLISHED_HOST_SCHEMA_VERSION = 1
 PUBLISHED_HOST_VERSION_NAME_PATTERN = re.compile(r"[0-9A-Za-z][0-9A-Za-z.+-]{0,63}")
+# Plugin releases are tagged v<major>.<minor>... (v1.2.0, v1.5.0-rc.1, v0.3.0-provider-dev).
+RELEASE_VERSION_TAG_PATTERN = re.compile(r"v[0-9]+\.[0-9]+")
 ADMISSION_MANIFEST_SCHEMA_VERSION = 1
 MAX_SIGNED_LONG = (1 << 63) - 1
 ROUTING_RESOURCE_KEYS = {
@@ -434,11 +436,17 @@ def latest_published_release(releases: list[dict]) -> dict | None:
 
 
 def published_releases_newest_first(releases: list[dict]) -> list[dict]:
+    """Published releases with a version tag, newest first.
+
+    Drafts, unpublished releases and releases whose tag is not a version tag are left out: a
+    Release such as libnode-26.13.0 only hosts build inputs and is never a plugin version.
+    """
     if not isinstance(releases, list):
         raise RuntimeError("GitHub releases response is not an array.")
     published = [
         release for release in releases
         if not release.get("draft", False) and release.get("published_at")
+        and RELEASE_VERSION_TAG_PATTERN.match(str(release.get("tag_name") or ""))
     ]
     return sorted(
         published,

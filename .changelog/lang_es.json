@@ -5,6 +5,12 @@
   "changelog_label_improvement": "Mejora",
   "changelog_label_dependency": "Dependencia",
   "$data": {
+    "2026-12-03": {
+      "released_date": "2026/12/03",
+      "improvement": [
+        "La generación del índice solo elige versiones cuya etiqueta es un número de versión que empieza por `v` (por ejemplo `v1.2.0`): las versiones del repositorio del plugin de entorno de ejecución Node.js que solo alojan insumos de compilación (por ejemplo `libnode-26.13.0`) nunca se indexan como una nueva versión del plugin"
+      ]
+    },
     "2026-11-28": {
       "released_date": "2026/11/28",
       "fix": [

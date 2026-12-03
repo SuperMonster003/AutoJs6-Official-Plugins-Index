@@ -17,6 +17,12 @@ Les changements du dépôt sont classés par date. Les versions des plugins rest
 - [Русский [ru]](https://github.com/SuperMonster003/AutoJs6-Official-Plugins-Index/blob/main/.changelog/CHANGELOG-ru.md)
 - [العربية [ar]](https://github.com/SuperMonster003/AutoJs6-Official-Plugins-Index/blob/main/.changelog/CHANGELOG-ar.md)
 
+## 2026-12-03
+
+_2026/12/03_
+
+- `Amélioration` La génération de l'index ne retient que les versions dont l'étiquette est un numéro de version commençant par `v` (par exemple `v1.2.0`): les versions du dépôt du plugin d'exécution Node.js qui ne contiennent que des entrées de compilation (par exemple `libnode-26.13.0`) ne sont jamais indexées comme nouvelle version du plugin
+
 ## 2026-11-28
 
 _2026/11/28_

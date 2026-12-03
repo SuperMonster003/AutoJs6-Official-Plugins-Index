@@ -31,7 +31,7 @@ python tools/generate_official_plugin_index.py
 
 The command updates `plugins.official.generated.json`. Keeping this index in a standalone repository allows official plugin metadata updates without touching the AutoJs6 main repository.
 
-The index selects the most recently **published** release of each repository by publication time, including milestone and release-candidate builds. Drafts and unpublished releases are excluded. GitHub's `/releases/latest` endpoint excludes prereleases, which would otherwise hide official plugins that have only published milestone or candidate versions. The additive `releases[].prerelease` field retains the release channel, and `repository.owner` / `repository.name` identify the source repository independently of APK flavors. A prerelease is not promoted to stable by indexing it.
+The index selects the most recently **published** release of each repository by publication time, including milestone and release-candidate builds. Drafts and unpublished releases are excluded. Only releases whose tag is a version starting with `v` (such as `v1.2.0`) are considered; a release that only hosts build inputs (such as `libnode-26.13.0` in the Node.js runtime plugin repository) is never selected. GitHub's `/releases/latest` endpoint excludes prereleases, which would otherwise hide official plugins that have only published milestone or candidate versions. The additive `releases[].prerelease` field retains the release channel, and `repository.owner` / `repository.name` identify the source repository independently of APK flavors. A prerelease is not promoted to stable by indexing it.
 
 `official-repositories.json` records the 58 expected official projects, including 3-Setup Installer, 3-Stove Agent, 3-Folio EPUB and 3-Shell Terminal. Generation fails before writing the index if any required project lacks a featured entry with published APK assets, or package names collide. Additional repositories can still be discovered automatically; add new official projects to this inventory to protect them against accidental omission. APK flavors can produce more entries than the number of projects.
 
@@ -138,6 +138,12 @@ Every language produces `.readme/README-<code>.md` and `.changelog/CHANGELOG-<co
 
 Repository changes are recorded by date. Plugin release versions remain in the generated plugin index and admission manifests.
 
+### 2026-12-03
+
+_2026/12/03_
+
+- `Improvement` Index generation only picks releases whose tag is a version starting with `v` (such as `v1.2.0`), so releases in the Node.js runtime plugin repository that only hold build inputs (such as `libnode-26.13.0`) are never listed as a new plugin version
+
 ### 2026-11-28
 
 _2026/11/28_
@@ -150,13 +156,6 @@ _2026/11/18_
 
 - `Feature` Hosts already released to users (6.8.0 and earlier) no longer see plugins that need a newer host before they can be enabled: such entries move to `deferredItems`, and updating `published-host.json` after a host release brings them back
 - `Improvement` Index generation compares `published-host.json` with the latest stable host release on GitHub and shows an Actions warning when they differ
-
-### 2026-10-12
-
-_2026/10/12_
-
-- `Feature` README and repository changelog in ten languages, with Simplified Chinese at the root and localized documents under `.readme/` and `.changelog/`
-- `Improvement` Generate documentation from JSON and shared templates, read the official project count automatically, and validate sources and artifacts in Ubuntu / Windows CI
 
 [Full changelog](https://github.com/SuperMonster003/AutoJs6-Official-Plugins-Index/blob/main/.changelog/CHANGELOG-en.md)
 

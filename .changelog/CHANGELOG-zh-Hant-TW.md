@@ -17,6 +17,12 @@
 - [Русский [ru]](https://github.com/SuperMonster003/AutoJs6-Official-Plugins-Index/blob/main/.changelog/CHANGELOG-ru.md)
 - [العربية [ar]](https://github.com/SuperMonster003/AutoJs6-Official-Plugins-Index/blob/main/.changelog/CHANGELOG-ar.md)
 
+## 2026-12-03
+
+_2026/12/03_
+
+- `優化` 產生索引時只選擇發行標籤以 `v` 開頭的版本 (例如 `v1.2.0`), Node.js 執行環境外掛儲存庫中只存放建置輸入的發行版本 (例如 `libnode-26.13.0`) 不會被當成外掛的新版本收錄
+
 ## 2026-11-28
 
 _2026/11/28_

@@ -31,7 +31,7 @@ python tools/generate_official_plugin_index.py
 
 La commande met à jour `plugins.official.generated.json`. Un dépôt indépendant permet de mettre à jour les métadonnées des plugins officiels sans modifier le dépôt principal AutoJs6.
 
-L'index sélectionne la version la plus récemment **publiée** de chaque dépôt selon sa date de publication, y compris les jalons et versions candidates. Les brouillons et versions non publiées sont exclus. Le point d'accès GitHub `/releases/latest` exclut les préversions et masquerait donc les plugins officiels ayant uniquement des jalons ou candidats publiés. Le champ ajouté `releases[].prerelease` conserve le canal de publication, et `repository.owner` / `repository.name` identifient le dépôt source indépendamment des variantes APK. L'indexation ne transforme pas une préversion en version stable.
+L'index sélectionne la version la plus récemment **publiée** de chaque dépôt selon sa date de publication, y compris les jalons et versions candidates. Les brouillons et versions non publiées sont exclus. Seules les versions dont l'étiquette est un numéro de version commençant par `v` (par exemple `v1.2.0`) sont prises en compte; une version qui ne contient que des entrées de compilation (par exemple `libnode-26.13.0` dans le dépôt du plugin d'exécution Node.js) n'est jamais sélectionnée. Le point d'accès GitHub `/releases/latest` exclut les préversions et masquerait donc les plugins officiels ayant uniquement des jalons ou candidats publiés. Le champ ajouté `releases[].prerelease` conserve le canal de publication, et `repository.owner` / `repository.name` identifient le dépôt source indépendamment des variantes APK. L'indexation ne transforme pas une préversion en version stable.
 
 `official-repositories.json` répertorie les 58 projets officiels attendus, dont 3-Setup Installer, 3-Stove Agent, 3-Folio EPUB et 3-Shell Terminal. La génération échoue avant toute écriture si un projet requis n'a pas d'entrée recommandée avec des APK publiés ou si des noms de paquet se chevauchent. D'autres dépôts peuvent toujours être découverts automatiquement; ajoutez les nouveaux projets officiels à cet inventaire pour éviter leur omission. Les variantes APK peuvent produire davantage d'entrées que de projets.
 
@@ -138,6 +138,12 @@ Chaque langue produit `.readme/README-<code>.md` et `.changelog/CHANGELOG-<code>
 
 Les changements du dépôt sont classés par date. Les versions des plugins restent dans l'index généré et les manifestes d'admission.
 
+### 2026-12-03
+
+_2026/12/03_
+
+- `Amélioration` La génération de l'index ne retient que les versions dont l'étiquette est un numéro de version commençant par `v` (par exemple `v1.2.0`): les versions du dépôt du plugin d'exécution Node.js qui ne contiennent que des entrées de compilation (par exemple `libnode-26.13.0`) ne sont jamais indexées comme nouvelle version du plugin
+
 ### 2026-11-28
 
 _2026/11/28_
@@ -150,13 +156,6 @@ _2026/11/18_
 
 - `Fonctionnalité` Les hôtes déjà publiés (6.8.0 et versions antérieures) ne voient plus les plugins qui exigent un hôte plus récent pour être activés: ces entrées passent dans `deferredItems` et reviennent après la mise à jour de `published-host.json` lors de la publication d'un nouvel hôte
 - `Amélioration` La génération de l'index compare `published-host.json` à la dernière version stable de l'hôte sur GitHub et affiche un avertissement Actions en cas d'écart
-
-### 2026-10-12
-
-_2026/10/12_
-
-- `Fonctionnalité` README et journal du dépôt en dix langues, avec le chinois simplifié à la racine et les documents localisés dans `.readme/` et `.changelog/`
-- `Amélioration` Génération depuis JSON et modèles communs, lecture automatique du nombre de projets officiels et validation des sources et résultats en CI Ubuntu / Windows
 
 [Journal complet](https://github.com/SuperMonster003/AutoJs6-Official-Plugins-Index/blob/main/.changelog/CHANGELOG-fr.md)
 

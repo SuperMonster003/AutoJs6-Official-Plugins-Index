@@ -5,6 +5,12 @@
   "changelog_label_improvement": "Improvement",
   "changelog_label_dependency": "Dependency",
   "$data": {
+    "2026-12-03": {
+      "released_date": "2026/12/03",
+      "improvement": [
+        "Index generation only picks releases whose tag is a version starting with `v` (such as `v1.2.0`), so releases in the Node.js runtime plugin repository that only hold build inputs (such as `libnode-26.13.0`) are never listed as a new plugin version"
+      ]
+    },
     "2026-11-28": {
       "released_date": "2026/11/28",
       "fix": [

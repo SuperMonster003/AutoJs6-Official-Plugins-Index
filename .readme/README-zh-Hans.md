@@ -31,7 +31,7 @@ python tools/generate_official_plugin_index.py
 
 此命令更新 `plugins.official.generated.json`. 将索引放在独立仓库中, 可以在更新官方插件元数据时无需修改 AutoJs6 主仓库.
 
-索引按发布时间选择每个仓库最近一次**已发布**的发行版, 包括里程碑版与候选版. 草稿和未发布版本不参与选择. GitHub 的 `/releases/latest` 端点排除预发行版, 因此直接使用它会遗漏仅发布里程碑版或候选版的官方插件. 附加的 `releases[].prerelease` 字段保留发行渠道, `repository.owner` / `repository.name` 则独立于 APK 分发变体标识来源仓库. 索引收录不会把预发行版变成稳定版.
+索引按发布时间选择每个仓库最近一次**已发布**的发行版, 包括里程碑版与候选版. 草稿和未发布版本不参与选择. 只有发行标签是以 `v` 开头的版本号 (例如 `v1.2.0`) 的发行版才参与选择, 只存放构建输入的发行版 (例如 Node.js 运行时插件仓库的 `libnode-26.13.0`) 不会被选中. GitHub 的 `/releases/latest` 端点排除预发行版, 因此直接使用它会遗漏仅发布里程碑版或候选版的官方插件. 附加的 `releases[].prerelease` 字段保留发行渠道, `repository.owner` / `repository.name` 则独立于 APK 分发变体标识来源仓库. 索引收录不会把预发行版变成稳定版.
 
 `official-repositories.json` 记录预期的 58 个官方项目, 包括 3-Setup Installer, 3-Stove Agent, 3-Folio EPUB 和 3-Shell Terminal. 如果任何必需项目缺少带有已发布 APK 资源的推荐条目, 或出现包名冲突, 生成器会在写入索引前失败. 其他仓库仍可自动发现; 新增官方项目时应将其加入清单, 防止意外遗漏. APK 分发变体可能使条目数超过项目数.
 
@@ -138,6 +138,12 @@ python -m unittest discover -s .python/tests
 
 仓库变更按日期记录. 插件发行版本继续保存在生成的插件索引与准入清单中.
 
+### 2026-12-03
+
+_2026/12/03_
+
+- `优化` 生成索引时只选择发行标签以 `v` 开头的发行版 (例如 `v1.2.0`), Node.js 运行时插件仓库里只存放构建输入的发行版 (例如 `libnode-26.13.0`) 不会被当成插件的新版本收录
+
 ### 2026-11-28
 
 _2026/11/28_
@@ -150,13 +156,6 @@ _2026/11/18_
 
 - `新增` 已发布的宿主 (6.8.0 及更早) 不再看到需要更新宿主才能启用的插件: 这类条目移入 `deferredItems`, 宿主发布新版后修改 `published-host.json` 即可恢复
 - `优化` 生成索引时核对 `published-host.json` 与宿主在 GitHub 上的最新正式发行, 不一致时在 Actions 中提示
-
-### 2026-10-12
-
-_2026/10/12_
-
-- `新增` README 与仓库更新日志支持 10 种语言, 根 README 使用简体中文, 分语言文档统一存放在 `.readme/` 与 `.changelog/`
-- `优化` 通过 JSON 与共享模板生成文档, 自动读取官方项目数量, 并在 Ubuntu / Windows CI 中校验文案来源与生成产物
 
 [完整更新日志](https://github.com/SuperMonster003/AutoJs6-Official-Plugins-Index/blob/main/.changelog/CHANGELOG-zh-Hans.md)
 

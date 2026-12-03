@@ -31,7 +31,7 @@ python tools/generate_official_plugin_index.py
 
 此命令更新 `plugins.official.generated.json`. 將索引放在獨立倉庫中, 可在更新官方外掛元數據時無需修改 AutoJs6 主倉庫.
 
-索引依發行時間選擇每個倉庫最近一次**已發行**的版本, 包括里程碑版與候選版. 草稿及未發行版本不參與選擇. GitHub 的 `/releases/latest` 端點排除預發行版, 因此直接使用它會遺漏僅發行里程碑版或候選版的官方外掛. 附加的 `releases[].prerelease` 欄位保留發行管道, `repository.owner` / `repository.name` 則獨立於 APK 發行變體識別來源倉庫. 索引收錄不會將預發行版變成穩定版.
+索引依發行時間選擇每個倉庫最近一次**已發行**的版本, 包括里程碑版與候選版. 草稿及未發行版本不參與選擇. 只有發行標籤是以 `v` 開頭的版本號 (例如 `v1.2.0`) 的版本才參與選擇, 只存放建構輸入的發行版本 (例如 Node.js 運行時外掛倉庫的 `libnode-26.13.0`) 不會被選中. GitHub 的 `/releases/latest` 端點排除預發行版, 因此直接使用它會遺漏僅發行里程碑版或候選版的官方外掛. 附加的 `releases[].prerelease` 欄位保留發行管道, `repository.owner` / `repository.name` 則獨立於 APK 發行變體識別來源倉庫. 索引收錄不會將預發行版變成穩定版.
 
 `official-repositories.json` 記錄預期的 58 個官方項目, 包括 3-Setup Installer, 3-Stove Agent, 3-Folio EPUB 與 3-Shell Terminal. 若任何必要項目缺少附有已發行 APK 資源的推薦條目, 或出現套件名稱衝突, 生成器會在寫入索引前失敗. 其他倉庫仍可自動探索; 新增官方項目時應將其加入清單, 防止意外遺漏. APK 發行變體可能使條目數超過項目數.
 
@@ -138,6 +138,12 @@ python -m unittest discover -s .python/tests
 
 倉庫變更依日期記錄. 外掛發行版本繼續保存在生成的外掛索引與准入清單中.
 
+### 2026-12-03
+
+_2026/12/03_
+
+- `優化` 生成索引時只選擇發行標籤以 `v` 開頭的版本 (例如 `v1.2.0`), Node.js 運行時外掛倉庫中只存放建構輸入的發行版本 (例如 `libnode-26.13.0`) 不會被當成外掛的新版本收錄
+
 ### 2026-11-28
 
 _2026/11/28_
@@ -150,13 +156,6 @@ _2026/11/18_
 
 - `新增` 已發行的宿主 (6.8.0 及更早) 不再看到需要更新宿主才能啟用的外掛: 這類條目移入 `deferredItems`, 宿主發行新版後修改 `published-host.json` 即可恢復
 - `優化` 生成索引時核對 `published-host.json` 與宿主在 GitHub 上的最新正式發行, 不一致時在 Actions 中提示
-
-### 2026-10-12
-
-_2026/10/12_
-
-- `新增` README 與倉庫更新日誌支援 10 種語言, 根 README 使用簡體中文, 各語言文件統一存放在 `.readme/` 與 `.changelog/`
-- `優化` 透過 JSON 與共用模板生成文件, 自動讀取官方項目數量, 並在 Ubuntu / Windows CI 中驗證文案來源與生成的檔案
 
 [完整更新日誌](https://github.com/SuperMonster003/AutoJs6-Official-Plugins-Index/blob/main/.changelog/CHANGELOG-zh-Hant-HK.md)
 

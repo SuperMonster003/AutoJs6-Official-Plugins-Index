@@ -17,6 +17,12 @@
 - [Русский [ru]](https://github.com/SuperMonster003/AutoJs6-Official-Plugins-Index/blob/main/.changelog/CHANGELOG-ru.md)
 - [العربية [ar]](https://github.com/SuperMonster003/AutoJs6-Official-Plugins-Index/blob/main/.changelog/CHANGELOG-ar.md)
 
+## 2026-12-03
+
+_2026/12/03_
+
+- `改善` インデックス生成時はタグが `v` で始まるバージョン番号 (例: `v1.2.0`) のリリースだけを選ぶため, Node.js ランタイムプラグインのリポジトリにあるビルド入力だけのリリース (例: `libnode-26.13.0`) がプラグインの新しいバージョンとして登録されることはありません
+
 ## 2026-11-28
 
 _2026/11/28_
