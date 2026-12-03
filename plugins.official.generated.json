@@ -9740,42 +9740,42 @@
         "values-zh-rTW": "\u4f7f\u7528\u9069\u5408\u89f8\u63a7\u64cd\u4f5c\u7684\u6d6e\u52d5\u53d6\u8272\u5668\u64f7\u53d6\u87a2\u5e55\u4efb\u610f\u4f4d\u7f6e\u7684\u984f\u8272"
       },
       "localizedInstructionHardCoded": {},
-      "instructionMarkdownUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Color-Picker/refs/tags/v2.0.2/app/src/main/res/raw/plugin_instruction.md",
+      "instructionMarkdownUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Color-Picker/refs/tags/v2.0.3/app/src/main/res/raw/plugin_instruction.md",
       "localizedInstructionMarkdownUrls": {
-        "raw-ar": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Color-Picker/refs/tags/v2.0.2/app/src/main/res/raw-ar/plugin_instruction.md",
-        "raw-en": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Color-Picker/refs/tags/v2.0.2/app/src/main/res/raw-en/plugin_instruction.md",
-        "raw-es": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Color-Picker/refs/tags/v2.0.2/app/src/main/res/raw-es/plugin_instruction.md",
-        "raw-fr": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Color-Picker/refs/tags/v2.0.2/app/src/main/res/raw-fr/plugin_instruction.md",
-        "raw-ja": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Color-Picker/refs/tags/v2.0.2/app/src/main/res/raw-ja/plugin_instruction.md",
-        "raw-ko": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Color-Picker/refs/tags/v2.0.2/app/src/main/res/raw-ko/plugin_instruction.md",
-        "raw-ru": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Color-Picker/refs/tags/v2.0.2/app/src/main/res/raw-ru/plugin_instruction.md",
-        "raw-zh-rHK": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Color-Picker/refs/tags/v2.0.2/app/src/main/res/raw-zh-rHK/plugin_instruction.md",
-        "raw-zh-rTW": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Color-Picker/refs/tags/v2.0.2/app/src/main/res/raw-zh-rTW/plugin_instruction.md",
-        "raw-zh": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Color-Picker/refs/tags/v2.0.2/app/src/main/res/raw-zh/plugin_instruction.md",
-        "raw": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Color-Picker/refs/tags/v2.0.2/app/src/main/res/raw/plugin_instruction.md"
+        "raw-ar": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Color-Picker/refs/tags/v2.0.3/app/src/main/res/raw-ar/plugin_instruction.md",
+        "raw-en": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Color-Picker/refs/tags/v2.0.3/app/src/main/res/raw-en/plugin_instruction.md",
+        "raw-es": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Color-Picker/refs/tags/v2.0.3/app/src/main/res/raw-es/plugin_instruction.md",
+        "raw-fr": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Color-Picker/refs/tags/v2.0.3/app/src/main/res/raw-fr/plugin_instruction.md",
+        "raw-ja": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Color-Picker/refs/tags/v2.0.3/app/src/main/res/raw-ja/plugin_instruction.md",
+        "raw-ko": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Color-Picker/refs/tags/v2.0.3/app/src/main/res/raw-ko/plugin_instruction.md",
+        "raw-ru": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Color-Picker/refs/tags/v2.0.3/app/src/main/res/raw-ru/plugin_instruction.md",
+        "raw-zh-rHK": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Color-Picker/refs/tags/v2.0.3/app/src/main/res/raw-zh-rHK/plugin_instruction.md",
+        "raw-zh-rTW": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Color-Picker/refs/tags/v2.0.3/app/src/main/res/raw-zh-rTW/plugin_instruction.md",
+        "raw-zh": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Color-Picker/refs/tags/v2.0.3/app/src/main/res/raw-zh/plugin_instruction.md",
+        "raw": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Color-Picker/refs/tags/v2.0.3/app/src/main/res/raw/plugin_instruction.md"
       },
       "author": "SuperMonster003",
       "collaborators": [],
       "featured": true,
       "releases": [
         {
-          "versionName": "2.0.2",
-          "versionCode": 59,
-          "versionDate": "2026-11-20",
-          "changelogUrl": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Color-Picker/releases/tag/v2.0.2",
-          "changelogText": "3-Color Picker 2.0.2\n\nOfficial APKs signed with the AutoJs6 release certificate.\n\nSource: `f25c86619922de551c8cd3c2d301c633f79af927`\n\nPublished release.\n\n- Improvement: The release history moved from a dialog to its own page that expands and collapses by version: a collapsed version shows its date and the number of entries per category, an expanded one names each category once; all versions can be expanded or collapsed at once, the newest one opens expanded, and the plugin name is shown as the subtitle\n- Improvement: Rewrote the instructions shown in Plugin Center in four parts: getting started, main features, requirements and FAQ\n- Dependency: Added Jetpack Compose BOM 2026.09.00 (release history page)\n- Dependency: Upgraded shared build plugins version 1.9.0 -> 1.9.7\n\nAPK checksums are in `SHA256SUMS`.",
+          "versionName": "2.0.3",
+          "versionCode": 65,
+          "versionDate": "2026-12-03",
+          "changelogUrl": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Color-Picker/releases/tag/v2.0.3",
+          "changelogText": "3-Color Picker 2.0.3\n\nOfficial APKs signed with the AutoJs6 release certificate.\n\nSource: `081eb556a56fa048e007593759157ce617cb476e`\n\nPublished release.\n\n- Fix: When the plugin appearance differs from the system (for example a light system with the plugin following a dark AutoJs6), a cold start first showed the system's night mode and language and then jumped to the plugin's. The plugin now remembers the last AutoJs6 language, night mode and theme color, so the first screen of a cold start already uses them; on Android 12 and later it also tells the system its appearance, so from the second start after installation the splash screen uses it right away too (on Android 11 and earlier the splash screen still follows the system)\n\nAPK checksums are in `SHA256SUMS`.",
           "assets": [
             {
-              "name": "autojs6-plugin-three-color-picker-v2.0.2-3302964a.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Color-Picker/releases/download/v2.0.2/autojs6-plugin-three-color-picker-v2.0.2-3302964a.apk",
-              "size": 2591669,
-              "digest": "sha256:8f29bb664e5fb758271683bbe9685d7eb03873fb2cca8b181d9e09f3a688cfd8",
-              "sha256": "8f29bb664e5fb758271683bbe9685d7eb03873fb2cca8b181d9e09f3a688cfd8",
+              "name": "autojs6-plugin-three-color-picker-v2.0.3-e3a65971.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Color-Picker/releases/download/v2.0.3/autojs6-plugin-three-color-picker-v2.0.3-e3a65971.apk",
+              "size": 2594997,
+              "digest": "sha256:51d034148782d4dd0c8dd121aa58180a0ba90c68523320ed8b9a106e9ae07761",
+              "sha256": "51d034148782d4dd0c8dd121aa58180a0ba90c68523320ed8b9a106e9ae07761",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "2.0.2",
-              "versionCode": 59,
+              "versionName": "2.0.3",
+              "versionCode": 65,
               "packageName": "io.github.supermonster003.autojs6.plugin.three.color.picker",
               "supportedAbis": [
                 "arm64-v8a",
@@ -9783,7 +9783,7 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "f25c86619922de551c8cd3c2d301c633f79af927"
+              "sourceCommit": "081eb556a56fa048e007593759157ce617cb476e"
             }
           ],
           "prerelease": false,
