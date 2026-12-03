@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-Three-Shell-Terminal",
+  "releaseTag": "v1.2.2",
+  "sourceCommit": "3344e2f3be9951610ed30ec0d1b8e5b39bca7d8e",
+  "packageName": "io.github.supermonster003.autojs6.plugin.three.shell.terminal",
+  "versionName": "1.2.2",
+  "versionCode": 105,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-three-shell-terminal-v1.2.2-arm64-v8a-29793ff2.apk",
+      "sha256": "3d16fad99b3d0a7cce9a38d904847c7afd06106b35bd928cd088fdf8ece01304",
+      "sizeBytes": 2801719
+    },
+    {
+      "name": "autojs6-plugin-three-shell-terminal-v1.2.2-armeabi-v7a-889f4c86.apk",
+      "sha256": "24e2116324dbccee9617ebd617fed72aa1c652b04448239b78322ce3d248a883",
+      "sizeBytes": 2798937
+    },
+    {
+      "name": "autojs6-plugin-three-shell-terminal-v1.2.2-universal-b7cbc593.apk",
+      "sha256": "7963cffdc49e7abfc36f72a633cc77900111a3fad6bdfc6cc673b1d895754b83",
+      "sizeBytes": 2950229
+    },
+    {
+      "name": "autojs6-plugin-three-shell-terminal-v1.2.2-x86-ccd15fce.apk",
+      "sha256": "2eaa5902a6d9af54fb7afbd9a0ea2e7171eb9991e89f6d638c2bdea42a86f560",
+      "sizeBytes": 2800145
+    },
+    {
+      "name": "autojs6-plugin-three-shell-terminal-v1.2.2-x86_64-c4652022.apk",
+      "sha256": "014333ac497e1ccf9a0905b846eb2efe1281d559d6d6780da9cff4ee52842cb4",
+      "sizeBytes": 2802014
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ]
+}
