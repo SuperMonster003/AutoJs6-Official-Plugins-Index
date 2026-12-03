@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-Three-Adapt-A11y",
+  "releaseTag": "v1.4.4",
+  "sourceCommit": "0b9e49169dba51a0adb53a9346ef78f40b572dff",
+  "packageName": "io.github.supermonster003.autojs6.plugin.three.adapt.a11y",
+  "versionName": "1.4.4",
+  "versionCode": 78,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-three-adapt-a11y-v1.4.4-897FA183.apk",
+      "sha256": "0adf9be7f57fb3a8a6a5eaae7022bf4af81ccb3a1c99a0e9c6e46bec65915eab",
+      "sizeBytes": 2871778
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ]
+}

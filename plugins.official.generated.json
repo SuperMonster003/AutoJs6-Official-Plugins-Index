@@ -9504,7 +9504,21 @@
               "name": "autojs6-plugin-three-adapt-a11y-v1.4.4-897FA183.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Adapt-A11y/releases/download/v1.4.4/autojs6-plugin-three-adapt-a11y-v1.4.4-897FA183.apk",
               "size": 2871778,
-              "digest": "sha256:0adf9be7f57fb3a8a6a5eaae7022bf4af81ccb3a1c99a0e9c6e46bec65915eab"
+              "digest": "sha256:0adf9be7f57fb3a8a6a5eaae7022bf4af81ccb3a1c99a0e9c6e46bec65915eab",
+              "sha256": "0adf9be7f57fb3a8a6a5eaae7022bf4af81ccb3a1c99a0e9c6e46bec65915eab",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.4.4",
+              "versionCode": 78,
+              "packageName": "io.github.supermonster003.autojs6.plugin.three.adapt.a11y",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "0b9e49169dba51a0adb53a9346ef78f40b572dff"
             }
           ],
           "prerelease": false,
