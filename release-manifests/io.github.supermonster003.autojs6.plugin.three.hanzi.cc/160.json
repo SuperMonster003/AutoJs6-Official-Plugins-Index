@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-Three-Hanzi-CC",
+  "releaseTag": "v2.1.2",
+  "sourceCommit": "a8c09e90a962450d273177e4324872433f6d8b79",
+  "packageName": "io.github.supermonster003.autojs6.plugin.three.hanzi.cc",
+  "versionName": "2.1.2",
+  "versionCode": 160,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-three-hanzi-cc-v2.1.2-arm64-v8a-d9e774c7.apk",
+      "sha256": "05b8a64543d4740cf83dd45b27284d0188a4ac2fd5b49855145f651070b67408",
+      "sizeBytes": 5285735
+    },
+    {
+      "name": "autojs6-plugin-three-hanzi-cc-v2.1.2-armeabi-v7a-0e479c74.apk",
+      "sha256": "bc41fe69e125922fbcaba030da0201431398957391eb490347c699956bd9a852",
+      "sizeBytes": 4947007
+    },
+    {
+      "name": "autojs6-plugin-three-hanzi-cc-v2.1.2-universal-82fe1118.apk",
+      "sha256": "e68d8aab6213544046979b99d9911dcd00a2693b9fc0652419bd100612992f18",
+      "sizeBytes": 7670693
+    },
+    {
+      "name": "autojs6-plugin-three-hanzi-cc-v2.1.2-x86-af4f6162.apk",
+      "sha256": "b07be310157e8c82cc1ca43b1e0d744a4475d89f5a55e81f77b5c7668a9a59d2",
+      "sizeBytes": 5247955
+    },
+    {
+      "name": "autojs6-plugin-three-hanzi-cc-v2.1.2-x86_64-6f3a59c4.apk",
+      "sha256": "e33b037badaf23ddb99155abea8087ff7b7064affa36a4617c3fe4ecb74bc858",
+      "sizeBytes": 5294529
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ]
+}
