@@ -10944,31 +10944,101 @@
               "name": "autojs6-plugin-three-stone-ai-v1.10.0-arm64-v8a-27CE6807.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/releases/download/v1.10.0/autojs6-plugin-three-stone-ai-v1.10.0-arm64-v8a-27CE6807.apk",
               "size": 26188607,
-              "digest": "sha256:31020e0312464e937bcfc5bb902775e03c4ff985a6c8fd3bb33fe7745fb10dea"
+              "digest": "sha256:31020e0312464e937bcfc5bb902775e03c4ff985a6c8fd3bb33fe7745fb10dea",
+              "sha256": "31020e0312464e937bcfc5bb902775e03c4ff985a6c8fd3bb33fe7745fb10dea",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.10.0",
+              "versionCode": 409,
+              "packageName": "io.github.supermonster003.autojs6.plugin.threestoneai",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "0dd8a832a68d2b94aafdd43db9529b66b0ea5c57"
             },
             {
               "name": "autojs6-plugin-three-stone-ai-v1.10.0-armeabi-v7a-DDA91F45.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/releases/download/v1.10.0/autojs6-plugin-three-stone-ai-v1.10.0-armeabi-v7a-DDA91F45.apk",
               "size": 4980143,
-              "digest": "sha256:98a83ed350910da13659722856d6dce678326f91c243891cef9b6a96d0da72fb"
+              "digest": "sha256:98a83ed350910da13659722856d6dce678326f91c243891cef9b6a96d0da72fb",
+              "sha256": "98a83ed350910da13659722856d6dce678326f91c243891cef9b6a96d0da72fb",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.10.0",
+              "versionCode": 409,
+              "packageName": "io.github.supermonster003.autojs6.plugin.threestoneai",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "0dd8a832a68d2b94aafdd43db9529b66b0ea5c57"
             },
             {
               "name": "autojs6-plugin-three-stone-ai-v1.10.0-universal-BE8E039A.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/releases/download/v1.10.0/autojs6-plugin-three-stone-ai-v1.10.0-universal-BE8E039A.apk",
               "size": 51461747,
-              "digest": "sha256:b3a7d17f52c156c2d0ccd9fb0602a54caaa209f7d6dea269102af5a62f590457"
+              "digest": "sha256:b3a7d17f52c156c2d0ccd9fb0602a54caaa209f7d6dea269102af5a62f590457",
+              "sha256": "b3a7d17f52c156c2d0ccd9fb0602a54caaa209f7d6dea269102af5a62f590457",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.10.0",
+              "versionCode": 409,
+              "packageName": "io.github.supermonster003.autojs6.plugin.threestoneai",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "0dd8a832a68d2b94aafdd43db9529b66b0ea5c57"
             },
             {
               "name": "autojs6-plugin-three-stone-ai-v1.10.0-x86-F34A5AA6.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/releases/download/v1.10.0/autojs6-plugin-three-stone-ai-v1.10.0-x86-F34A5AA6.apk",
               "size": 4982167,
-              "digest": "sha256:9cf94697cf8f37449bb80aad4d7a79e387430adf0000357a9dbb51fea99e7325"
+              "digest": "sha256:9cf94697cf8f37449bb80aad4d7a79e387430adf0000357a9dbb51fea99e7325",
+              "sha256": "9cf94697cf8f37449bb80aad4d7a79e387430adf0000357a9dbb51fea99e7325",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.10.0",
+              "versionCode": 409,
+              "packageName": "io.github.supermonster003.autojs6.plugin.threestoneai",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "0dd8a832a68d2b94aafdd43db9529b66b0ea5c57"
             },
             {
               "name": "autojs6-plugin-three-stone-ai-v1.10.0-x86_64-3D951016.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stone-AI/releases/download/v1.10.0/autojs6-plugin-three-stone-ai-v1.10.0-x86_64-3D951016.apk",
               "size": 30211361,
-              "digest": "sha256:ec38407069b7c61d6381f05b103978e34fe78dada14ed81308dfb310d306c69a"
+              "digest": "sha256:ec38407069b7c61d6381f05b103978e34fe78dada14ed81308dfb310d306c69a",
+              "sha256": "ec38407069b7c61d6381f05b103978e34fe78dada14ed81308dfb310d306c69a",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.10.0",
+              "versionCode": 409,
+              "packageName": "io.github.supermonster003.autojs6.plugin.threestoneai",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "0dd8a832a68d2b94aafdd43db9529b66b0ea5c57"
             }
           ],
           "prerelease": false,
