@@ -8611,7 +8611,15 @@
               "name": "autojs6-plugin-pinyin-v1.0.6-universal-B1B86BCC.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin/releases/download/v1.0.6/autojs6-plugin-pinyin-v1.0.6-universal-B1B86BCC.apk",
               "size": 6299769,
-              "digest": "sha256:aeced1caa890c40ddcb093ff348cac8a002ca35d5b795664cb24718197052891"
+              "digest": "sha256:aeced1caa890c40ddcb093ff348cac8a002ca35d5b795664cb24718197052891",
+              "sha256": "aeced1caa890c40ddcb093ff348cac8a002ca35d5b795664cb24718197052891",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.0.6",
+              "versionCode": 42,
+              "packageName": "io.github.supermonster003.autojs6.plugin.pinyin",
+              "sourceCommit": "8921fcdee34f26830d48da740a132cd5f5c9178e"
             }
           ],
           "prerelease": false,
