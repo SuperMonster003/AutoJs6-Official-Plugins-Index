@@ -11199,7 +11199,21 @@
               "name": "autojs6-plugin-three-terra-player-v1.7.4-universal-2CBA1E06.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Terra-Player/releases/download/v1.7.4/autojs6-plugin-three-terra-player-v1.7.4-universal-2CBA1E06.apk",
               "size": 3983268,
-              "digest": "sha256:98b743c56c75382423ddc1e4fdaeb8ee0e982231c7e3cde488de1247dd8ab0bf"
+              "digest": "sha256:98b743c56c75382423ddc1e4fdaeb8ee0e982231c7e3cde488de1247dd8ab0bf",
+              "sha256": "98b743c56c75382423ddc1e4fdaeb8ee0e982231c7e3cde488de1247dd8ab0bf",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.7.4",
+              "versionCode": 87,
+              "packageName": "io.github.supermonster003.autojs6.plugin.audioplayer",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "4c314778ee83203a339c55382a73238f09b015de"
             }
           ],
           "prerelease": false,

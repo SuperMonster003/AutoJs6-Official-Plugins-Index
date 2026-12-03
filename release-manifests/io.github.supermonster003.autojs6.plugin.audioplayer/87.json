@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-Three-Terra-Player",
+  "releaseTag": "v1.7.4",
+  "sourceCommit": "4c314778ee83203a339c55382a73238f09b015de",
+  "packageName": "io.github.supermonster003.autojs6.plugin.audioplayer",
+  "versionName": "1.7.4",
+  "versionCode": 87,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-three-terra-player-v1.7.4-universal-2CBA1E06.apk",
+      "sha256": "98b743c56c75382423ddc1e4fdaeb8ee0e982231c7e3cde488de1247dd8ab0bf",
+      "sizeBytes": 3983268
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ]
+}
