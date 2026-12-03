@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-Lua-Runtime",
+  "releaseTag": "v0.1.4",
+  "sourceCommit": "ba29b1aaa466fe68c2400abf8cc4bd819ee727cc",
+  "packageName": "io.github.supermonster003.autojs6.plugin.lua.runtime",
+  "versionName": "0.1.4",
+  "versionCode": 111,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-lua-runtime-v0.1.4-arm64-v8a-C12B8284.apk",
+      "sha256": "06acb221f89180d709f16c34a6a3786f90c6f01b282f885607ed73a79b7fbf9d",
+      "sizeBytes": 1090685
+    },
+    {
+      "name": "autojs6-plugin-lua-runtime-v0.1.4-armeabi-v7a-FC77FE79.apk",
+      "sha256": "011b4f4846e6a6de858c0d631cb5f09ebfd5122e50a8e7d78e254278f36e5e4c",
+      "sizeBytes": 877423
+    },
+    {
+      "name": "autojs6-plugin-lua-runtime-v0.1.4-universal-DD6CE77E.apk",
+      "sha256": "433aa91fc70622a7b80f9b16da6b8ecce591ba3b2d2359eff288938275082e01",
+      "sizeBytes": 2636106
+    },
+    {
+      "name": "autojs6-plugin-lua-runtime-v0.1.4-x86-2E432C44.apk",
+      "sha256": "ca0281324e5e76a3df3b8152a190d7fb719d931e2c12d3492a4b3a1adb27d6d0",
+      "sizeBytes": 1051639
+    },
+    {
+      "name": "autojs6-plugin-lua-runtime-v0.1.4-x86_64-87F03F9A.apk",
+      "sha256": "474025b016ca7226596718884dba0638803fdba4711475ebb252887c24ae25c1",
+      "sizeBytes": 1079378
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ]
+}
