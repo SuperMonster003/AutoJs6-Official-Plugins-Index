@@ -1454,31 +1454,101 @@
               "name": "autojs6-plugin-imgui-v1.18.3-arm64-v8a-4C461163.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-ImGui/releases/download/v1.18.3/autojs6-plugin-imgui-v1.18.3-arm64-v8a-4C461163.apk",
               "size": 2974452,
-              "digest": "sha256:8ec199b54dc3250aca8113e22a8dd67b74a4108c1519a6ef741d1ce0ebfb1943"
+              "digest": "sha256:8ec199b54dc3250aca8113e22a8dd67b74a4108c1519a6ef741d1ce0ebfb1943",
+              "sha256": "8ec199b54dc3250aca8113e22a8dd67b74a4108c1519a6ef741d1ce0ebfb1943",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.18.3",
+              "versionCode": 72,
+              "packageName": "io.github.supermonster003.autojs6.plugin.imgui",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "0db8fb012292f900587ad6fa547b4c0f53f3f12d"
             },
             {
               "name": "autojs6-plugin-imgui-v1.18.3-armeabi-v7a-CBC68F3C.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-ImGui/releases/download/v1.18.3/autojs6-plugin-imgui-v1.18.3-armeabi-v7a-CBC68F3C.apk",
               "size": 2945214,
-              "digest": "sha256:2cd75a04b219cd004b8354f19890d0e822c100bb78123466746a06511363307c"
+              "digest": "sha256:2cd75a04b219cd004b8354f19890d0e822c100bb78123466746a06511363307c",
+              "sha256": "2cd75a04b219cd004b8354f19890d0e822c100bb78123466746a06511363307c",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.18.3",
+              "versionCode": 72,
+              "packageName": "io.github.supermonster003.autojs6.plugin.imgui",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "0db8fb012292f900587ad6fa547b4c0f53f3f12d"
             },
             {
               "name": "autojs6-plugin-imgui-v1.18.3-universal-E8817A60.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-ImGui/releases/download/v1.18.3/autojs6-plugin-imgui-v1.18.3-universal-E8817A60.apk",
               "size": 5083366,
-              "digest": "sha256:63e9041776751b3eddb488150ba078e5cbd71bb4c9d198d80df1db5227f55013"
+              "digest": "sha256:63e9041776751b3eddb488150ba078e5cbd71bb4c9d198d80df1db5227f55013",
+              "sha256": "63e9041776751b3eddb488150ba078e5cbd71bb4c9d198d80df1db5227f55013",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.18.3",
+              "versionCode": 72,
+              "packageName": "io.github.supermonster003.autojs6.plugin.imgui",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "0db8fb012292f900587ad6fa547b4c0f53f3f12d"
             },
             {
               "name": "autojs6-plugin-imgui-v1.18.3-x86-EBDAC550.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-ImGui/releases/download/v1.18.3/autojs6-plugin-imgui-v1.18.3-x86-EBDAC550.apk",
               "size": 3019850,
-              "digest": "sha256:d203d71b3355b59076749781623f55d73ca3f9b2bb5c3d3776d1063a6e0516a3"
+              "digest": "sha256:d203d71b3355b59076749781623f55d73ca3f9b2bb5c3d3776d1063a6e0516a3",
+              "sha256": "d203d71b3355b59076749781623f55d73ca3f9b2bb5c3d3776d1063a6e0516a3",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.18.3",
+              "versionCode": 72,
+              "packageName": "io.github.supermonster003.autojs6.plugin.imgui",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "0db8fb012292f900587ad6fa547b4c0f53f3f12d"
             },
             {
               "name": "autojs6-plugin-imgui-v1.18.3-x86_64-E8588839.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-ImGui/releases/download/v1.18.3/autojs6-plugin-imgui-v1.18.3-x86_64-E8588839.apk",
               "size": 3016377,
-              "digest": "sha256:dfd973904a30fbbb073fcd833b89c3eedad38a7c56969c452866131a916e2ba7"
+              "digest": "sha256:dfd973904a30fbbb073fcd833b89c3eedad38a7c56969c452866131a916e2ba7",
+              "sha256": "dfd973904a30fbbb073fcd833b89c3eedad38a7c56969c452866131a916e2ba7",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.18.3",
+              "versionCode": 72,
+              "packageName": "io.github.supermonster003.autojs6.plugin.imgui",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "0db8fb012292f900587ad6fa547b4c0f53f3f12d"
             }
           ],
           "prerelease": false,
@@ -8684,19 +8754,55 @@
               "name": "autojs6-plugin-python-runtime-v0.5.6-arm64-v8a-1DB30BD3.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Python-Runtime/releases/download/v0.5.6/autojs6-plugin-python-runtime-v0.5.6-arm64-v8a-1DB30BD3.apk",
               "size": 23013753,
-              "digest": "sha256:99266d36e050a1fa25b917a2f04e1c2130b6cd2c488ebc90333f80cd9635723b"
+              "digest": "sha256:99266d36e050a1fa25b917a2f04e1c2130b6cd2c488ebc90333f80cd9635723b",
+              "sha256": "99266d36e050a1fa25b917a2f04e1c2130b6cd2c488ebc90333f80cd9635723b",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "0.5.6",
+              "versionCode": 142,
+              "packageName": "io.github.supermonster003.autojs6.plugin.python.runtime",
+              "supportedAbis": [
+                "arm64-v8a",
+                "x86_64"
+              ],
+              "sourceCommit": "5b3e3af4e55e124e4db91d529206a65311e0f39a"
             },
             {
               "name": "autojs6-plugin-python-runtime-v0.5.6-universal-89719D81.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Python-Runtime/releases/download/v0.5.6/autojs6-plugin-python-runtime-v0.5.6-universal-89719D81.apk",
               "size": 33926104,
-              "digest": "sha256:0c572660bbca5fb0115cb878eaaaf781cb2640eb7c12f9764db15a202aff3e91"
+              "digest": "sha256:0c572660bbca5fb0115cb878eaaaf781cb2640eb7c12f9764db15a202aff3e91",
+              "sha256": "0c572660bbca5fb0115cb878eaaaf781cb2640eb7c12f9764db15a202aff3e91",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "0.5.6",
+              "versionCode": 142,
+              "packageName": "io.github.supermonster003.autojs6.plugin.python.runtime",
+              "supportedAbis": [
+                "arm64-v8a",
+                "x86_64"
+              ],
+              "sourceCommit": "5b3e3af4e55e124e4db91d529206a65311e0f39a"
             },
             {
               "name": "autojs6-plugin-python-runtime-v0.5.6-x86_64-0A56BD44.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Python-Runtime/releases/download/v0.5.6/autojs6-plugin-python-runtime-v0.5.6-x86_64-0A56BD44.apk",
               "size": 23030113,
-              "digest": "sha256:f90399bbcbe78036f57c49523a02f42942e7c19ed323a3ccd1fef7763300500f"
+              "digest": "sha256:f90399bbcbe78036f57c49523a02f42942e7c19ed323a3ccd1fef7763300500f",
+              "sha256": "f90399bbcbe78036f57c49523a02f42942e7c19ed323a3ccd1fef7763300500f",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "0.5.6",
+              "versionCode": 142,
+              "packageName": "io.github.supermonster003.autojs6.plugin.python.runtime",
+              "supportedAbis": [
+                "arm64-v8a",
+                "x86_64"
+              ],
+              "sourceCommit": "5b3e3af4e55e124e4db91d529206a65311e0f39a"
             }
           ],
           "prerelease": false,
@@ -8771,31 +8877,101 @@
               "name": "autojs6-plugin-quickjs-runtime-v1.0.5-arm64-v8a-2cbf24e2.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-QuickJS-Runtime/releases/download/v1.0.5/autojs6-plugin-quickjs-runtime-v1.0.5-arm64-v8a-2cbf24e2.apk",
               "size": 1473418,
-              "digest": "sha256:fcc501a98f14c41afd64257dbf5c90d626eb32be75b1c0d04b0749c343d392e4"
+              "digest": "sha256:fcc501a98f14c41afd64257dbf5c90d626eb32be75b1c0d04b0749c343d392e4",
+              "sha256": "fcc501a98f14c41afd64257dbf5c90d626eb32be75b1c0d04b0749c343d392e4",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.0.5",
+              "versionCode": 46,
+              "packageName": "io.github.supermonster003.autojs6.plugin.quickjs.runtime",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "1615981b0f3a8ed2fed7f8da4d326a41bfbd2806"
             },
             {
               "name": "autojs6-plugin-quickjs-runtime-v1.0.5-armeabi-v7a-bbd5f9f6.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-QuickJS-Runtime/releases/download/v1.0.5/autojs6-plugin-quickjs-runtime-v1.0.5-armeabi-v7a-bbd5f9f6.apk",
               "size": 1087720,
-              "digest": "sha256:5bdd053ff024bea5f4bd1f8dd925b74ae6de80c9ecb5451ea1b5f452ba94fa23"
+              "digest": "sha256:5bdd053ff024bea5f4bd1f8dd925b74ae6de80c9ecb5451ea1b5f452ba94fa23",
+              "sha256": "5bdd053ff024bea5f4bd1f8dd925b74ae6de80c9ecb5451ea1b5f452ba94fa23",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.0.5",
+              "versionCode": 46,
+              "packageName": "io.github.supermonster003.autojs6.plugin.quickjs.runtime",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "1615981b0f3a8ed2fed7f8da4d326a41bfbd2806"
             },
             {
               "name": "autojs6-plugin-quickjs-runtime-v1.0.5-universal-8dd32e67.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-QuickJS-Runtime/releases/download/v1.0.5/autojs6-plugin-quickjs-runtime-v1.0.5-universal-8dd32e67.apk",
               "size": 4922251,
-              "digest": "sha256:bf3a833aedd8836ef86a733142329346a6062d72ec5674487444d87f97f5d358"
+              "digest": "sha256:bf3a833aedd8836ef86a733142329346a6062d72ec5674487444d87f97f5d358",
+              "sha256": "bf3a833aedd8836ef86a733142329346a6062d72ec5674487444d87f97f5d358",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.0.5",
+              "versionCode": 46,
+              "packageName": "io.github.supermonster003.autojs6.plugin.quickjs.runtime",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "1615981b0f3a8ed2fed7f8da4d326a41bfbd2806"
             },
             {
               "name": "autojs6-plugin-quickjs-runtime-v1.0.5-x86-6a214620.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-QuickJS-Runtime/releases/download/v1.0.5/autojs6-plugin-quickjs-runtime-v1.0.5-x86-6a214620.apk",
               "size": 1480484,
-              "digest": "sha256:3e347870bbd0f78165f24eaaa7215154e1e621717971b34309d2005c49051b7d"
+              "digest": "sha256:3e347870bbd0f78165f24eaaa7215154e1e621717971b34309d2005c49051b7d",
+              "sha256": "3e347870bbd0f78165f24eaaa7215154e1e621717971b34309d2005c49051b7d",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.0.5",
+              "versionCode": 46,
+              "packageName": "io.github.supermonster003.autojs6.plugin.quickjs.runtime",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "1615981b0f3a8ed2fed7f8da4d326a41bfbd2806"
             },
             {
               "name": "autojs6-plugin-quickjs-runtime-v1.0.5-x86_64-f1c61e00.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-QuickJS-Runtime/releases/download/v1.0.5/autojs6-plugin-quickjs-runtime-v1.0.5-x86_64-f1c61e00.apk",
               "size": 1546887,
-              "digest": "sha256:720d1c4fc2dfe2d91ca6a1ef3583261c201a509fdae1d9ea84c8bf5808739984"
+              "digest": "sha256:720d1c4fc2dfe2d91ca6a1ef3583261c201a509fdae1d9ea84c8bf5808739984",
+              "sha256": "720d1c4fc2dfe2d91ca6a1ef3583261c201a509fdae1d9ea84c8bf5808739984",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.0.5",
+              "versionCode": 46,
+              "packageName": "io.github.supermonster003.autojs6.plugin.quickjs.runtime",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "1615981b0f3a8ed2fed7f8da4d326a41bfbd2806"
             }
           ],
           "prerelease": false,
@@ -9483,7 +9659,15 @@
               "name": "autojs6-plugin-three-block-compose-v2.0.1-7f9d34f7.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Block-Compose/releases/download/v2.0.1/autojs6-plugin-three-block-compose-v2.0.1-7f9d34f7.apk",
               "size": 6066026,
-              "digest": "sha256:7d85c62c876c6edc3b0c0bf66e1e29dbc947f1a39ede9c479dc0517b09c1a8cb"
+              "digest": "sha256:7d85c62c876c6edc3b0c0bf66e1e29dbc947f1a39ede9c479dc0517b09c1a8cb",
+              "sha256": "7d85c62c876c6edc3b0c0bf66e1e29dbc947f1a39ede9c479dc0517b09c1a8cb",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "2.0.1",
+              "versionCode": 235,
+              "packageName": "io.github.supermonster003.autojs6.plugin.three.block.compose",
+              "sourceCommit": "62a2c781d15f57384b77619f815bad44c96a4024"
             }
           ],
           "prerelease": false,
@@ -9649,7 +9833,21 @@
               "name": "autojs6-plugin-three-folio-epub-v2.1.4-65b18aea.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Folio-EPUB/releases/download/v2.1.4/autojs6-plugin-three-folio-epub-v2.1.4-65b18aea.apk",
               "size": 4621452,
-              "digest": "sha256:fbdfa21b88112fa9574395594760e753a0948a4178288efdb205b78b350f6bcb"
+              "digest": "sha256:fbdfa21b88112fa9574395594760e753a0948a4178288efdb205b78b350f6bcb",
+              "sha256": "fbdfa21b88112fa9574395594760e753a0948a4178288efdb205b78b350f6bcb",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "2.1.4",
+              "versionCode": 197,
+              "packageName": "io.github.supermonster003.autojs6.plugin.three.folio.epub",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "114ec65e088e777df94df82089538ef674410e84"
             }
           ],
           "prerelease": false,
@@ -9730,31 +9928,101 @@
               "name": "autojs6-plugin-three-hanzi-cc-v2.1.2-arm64-v8a-d9e774c7.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Hanzi-CC/releases/download/v2.1.2/autojs6-plugin-three-hanzi-cc-v2.1.2-arm64-v8a-d9e774c7.apk",
               "size": 5285735,
-              "digest": "sha256:05b8a64543d4740cf83dd45b27284d0188a4ac2fd5b49855145f651070b67408"
+              "digest": "sha256:05b8a64543d4740cf83dd45b27284d0188a4ac2fd5b49855145f651070b67408",
+              "sha256": "05b8a64543d4740cf83dd45b27284d0188a4ac2fd5b49855145f651070b67408",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "2.1.2",
+              "versionCode": 160,
+              "packageName": "io.github.supermonster003.autojs6.plugin.three.hanzi.cc",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "a8c09e90a962450d273177e4324872433f6d8b79"
             },
             {
               "name": "autojs6-plugin-three-hanzi-cc-v2.1.2-armeabi-v7a-0e479c74.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Hanzi-CC/releases/download/v2.1.2/autojs6-plugin-three-hanzi-cc-v2.1.2-armeabi-v7a-0e479c74.apk",
               "size": 4947007,
-              "digest": "sha256:bc41fe69e125922fbcaba030da0201431398957391eb490347c699956bd9a852"
+              "digest": "sha256:bc41fe69e125922fbcaba030da0201431398957391eb490347c699956bd9a852",
+              "sha256": "bc41fe69e125922fbcaba030da0201431398957391eb490347c699956bd9a852",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "2.1.2",
+              "versionCode": 160,
+              "packageName": "io.github.supermonster003.autojs6.plugin.three.hanzi.cc",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "a8c09e90a962450d273177e4324872433f6d8b79"
             },
             {
               "name": "autojs6-plugin-three-hanzi-cc-v2.1.2-universal-82fe1118.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Hanzi-CC/releases/download/v2.1.2/autojs6-plugin-three-hanzi-cc-v2.1.2-universal-82fe1118.apk",
               "size": 7670693,
-              "digest": "sha256:e68d8aab6213544046979b99d9911dcd00a2693b9fc0652419bd100612992f18"
+              "digest": "sha256:e68d8aab6213544046979b99d9911dcd00a2693b9fc0652419bd100612992f18",
+              "sha256": "e68d8aab6213544046979b99d9911dcd00a2693b9fc0652419bd100612992f18",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "2.1.2",
+              "versionCode": 160,
+              "packageName": "io.github.supermonster003.autojs6.plugin.three.hanzi.cc",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "a8c09e90a962450d273177e4324872433f6d8b79"
             },
             {
               "name": "autojs6-plugin-three-hanzi-cc-v2.1.2-x86-af4f6162.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Hanzi-CC/releases/download/v2.1.2/autojs6-plugin-three-hanzi-cc-v2.1.2-x86-af4f6162.apk",
               "size": 5247955,
-              "digest": "sha256:b07be310157e8c82cc1ca43b1e0d744a4475d89f5a55e81f77b5c7668a9a59d2"
+              "digest": "sha256:b07be310157e8c82cc1ca43b1e0d744a4475d89f5a55e81f77b5c7668a9a59d2",
+              "sha256": "b07be310157e8c82cc1ca43b1e0d744a4475d89f5a55e81f77b5c7668a9a59d2",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "2.1.2",
+              "versionCode": 160,
+              "packageName": "io.github.supermonster003.autojs6.plugin.three.hanzi.cc",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "a8c09e90a962450d273177e4324872433f6d8b79"
             },
             {
               "name": "autojs6-plugin-three-hanzi-cc-v2.1.2-x86_64-6f3a59c4.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Hanzi-CC/releases/download/v2.1.2/autojs6-plugin-three-hanzi-cc-v2.1.2-x86_64-6f3a59c4.apk",
               "size": 5294529,
-              "digest": "sha256:e33b037badaf23ddb99155abea8087ff7b7064affa36a4617c3fe4ecb74bc858"
+              "digest": "sha256:e33b037badaf23ddb99155abea8087ff7b7064affa36a4617c3fe4ecb74bc858",
+              "sha256": "e33b037badaf23ddb99155abea8087ff7b7064affa36a4617c3fe4ecb74bc858",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "2.1.2",
+              "versionCode": 160,
+              "packageName": "io.github.supermonster003.autojs6.plugin.three.hanzi.cc",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "a8c09e90a962450d273177e4324872433f6d8b79"
             }
           ],
           "prerelease": false,
@@ -10010,7 +10278,21 @@
               "name": "autojs6-plugin-three-maple-image-v3.5.2-a2b5e6b0.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Maple-Image/releases/download/v3.5.2/autojs6-plugin-three-maple-image-v3.5.2-a2b5e6b0.apk",
               "size": 4433758,
-              "digest": "sha256:974fe3acfb43dc7f7416eb9f11eace52e6e9c00e3dd17620514d88172d06db4b"
+              "digest": "sha256:974fe3acfb43dc7f7416eb9f11eace52e6e9c00e3dd17620514d88172d06db4b",
+              "sha256": "974fe3acfb43dc7f7416eb9f11eace52e6e9c00e3dd17620514d88172d06db4b",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "3.5.2",
+              "versionCode": 229,
+              "packageName": "io.github.supermonster003.autojs6.plugin.three.maple.image",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "a2c4da72a584288aba6f298696ad3ad615fa6767"
             }
           ],
           "prerelease": false,
@@ -10091,7 +10373,21 @@
               "name": "autojs6-plugin-three-setup-installer-v1.2.4-56577f06.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Setup-Installer/releases/download/v1.2.4/autojs6-plugin-three-setup-installer-v1.2.4-56577f06.apk",
               "size": 3082020,
-              "digest": "sha256:2240901d430d384c195dd431a62e60eadf804678137397762e5229afcf979819"
+              "digest": "sha256:2240901d430d384c195dd431a62e60eadf804678137397762e5229afcf979819",
+              "sha256": "2240901d430d384c195dd431a62e60eadf804678137397762e5229afcf979819",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.2.4",
+              "versionCode": 163,
+              "packageName": "io.github.supermonster003.autojs6.plugin.three.setup.installer",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "8983c17caf8c78801b777cf4bbd5563901e25a71"
             }
           ],
           "prerelease": false,
@@ -10172,31 +10468,101 @@
               "name": "autojs6-plugin-three-shell-terminal-v1.2.2-arm64-v8a-29793ff2.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Shell-Terminal/releases/download/v1.2.2/autojs6-plugin-three-shell-terminal-v1.2.2-arm64-v8a-29793ff2.apk",
               "size": 2801719,
-              "digest": "sha256:3d16fad99b3d0a7cce9a38d904847c7afd06106b35bd928cd088fdf8ece01304"
+              "digest": "sha256:3d16fad99b3d0a7cce9a38d904847c7afd06106b35bd928cd088fdf8ece01304",
+              "sha256": "3d16fad99b3d0a7cce9a38d904847c7afd06106b35bd928cd088fdf8ece01304",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.2.2",
+              "versionCode": 105,
+              "packageName": "io.github.supermonster003.autojs6.plugin.three.shell.terminal",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "3344e2f3be9951610ed30ec0d1b8e5b39bca7d8e"
             },
             {
               "name": "autojs6-plugin-three-shell-terminal-v1.2.2-armeabi-v7a-889f4c86.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Shell-Terminal/releases/download/v1.2.2/autojs6-plugin-three-shell-terminal-v1.2.2-armeabi-v7a-889f4c86.apk",
               "size": 2798937,
-              "digest": "sha256:24e2116324dbccee9617ebd617fed72aa1c652b04448239b78322ce3d248a883"
+              "digest": "sha256:24e2116324dbccee9617ebd617fed72aa1c652b04448239b78322ce3d248a883",
+              "sha256": "24e2116324dbccee9617ebd617fed72aa1c652b04448239b78322ce3d248a883",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.2.2",
+              "versionCode": 105,
+              "packageName": "io.github.supermonster003.autojs6.plugin.three.shell.terminal",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "3344e2f3be9951610ed30ec0d1b8e5b39bca7d8e"
             },
             {
               "name": "autojs6-plugin-three-shell-terminal-v1.2.2-universal-b7cbc593.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Shell-Terminal/releases/download/v1.2.2/autojs6-plugin-three-shell-terminal-v1.2.2-universal-b7cbc593.apk",
               "size": 2950229,
-              "digest": "sha256:7963cffdc49e7abfc36f72a633cc77900111a3fad6bdfc6cc673b1d895754b83"
+              "digest": "sha256:7963cffdc49e7abfc36f72a633cc77900111a3fad6bdfc6cc673b1d895754b83",
+              "sha256": "7963cffdc49e7abfc36f72a633cc77900111a3fad6bdfc6cc673b1d895754b83",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.2.2",
+              "versionCode": 105,
+              "packageName": "io.github.supermonster003.autojs6.plugin.three.shell.terminal",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "3344e2f3be9951610ed30ec0d1b8e5b39bca7d8e"
             },
             {
               "name": "autojs6-plugin-three-shell-terminal-v1.2.2-x86-ccd15fce.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Shell-Terminal/releases/download/v1.2.2/autojs6-plugin-three-shell-terminal-v1.2.2-x86-ccd15fce.apk",
               "size": 2800145,
-              "digest": "sha256:2eaa5902a6d9af54fb7afbd9a0ea2e7171eb9991e89f6d638c2bdea42a86f560"
+              "digest": "sha256:2eaa5902a6d9af54fb7afbd9a0ea2e7171eb9991e89f6d638c2bdea42a86f560",
+              "sha256": "2eaa5902a6d9af54fb7afbd9a0ea2e7171eb9991e89f6d638c2bdea42a86f560",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.2.2",
+              "versionCode": 105,
+              "packageName": "io.github.supermonster003.autojs6.plugin.three.shell.terminal",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "3344e2f3be9951610ed30ec0d1b8e5b39bca7d8e"
             },
             {
               "name": "autojs6-plugin-three-shell-terminal-v1.2.2-x86_64-c4652022.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Shell-Terminal/releases/download/v1.2.2/autojs6-plugin-three-shell-terminal-v1.2.2-x86_64-c4652022.apk",
               "size": 2802014,
-              "digest": "sha256:014333ac497e1ccf9a0905b846eb2efe1281d559d6d6780da9cff4ee52842cb4"
+              "digest": "sha256:014333ac497e1ccf9a0905b846eb2efe1281d559d6d6780da9cff4ee52842cb4",
+              "sha256": "014333ac497e1ccf9a0905b846eb2efe1281d559d6d6780da9cff4ee52842cb4",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.2.2",
+              "versionCode": 105,
+              "packageName": "io.github.supermonster003.autojs6.plugin.three.shell.terminal",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "3344e2f3be9951610ed30ec0d1b8e5b39bca7d8e"
             }
           ],
           "prerelease": false,
@@ -10275,31 +10641,106 @@
               "name": "autojs6-plugin-three-stack-archive-v3.1.6-arm64-v8a-C30D1A95.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/releases/download/v3.1.6/autojs6-plugin-three-stack-archive-v3.1.6-arm64-v8a-C30D1A95.apk",
               "size": 4390536,
-              "digest": "sha256:9d33cc5665dce6f635dff3ea3b634c91cc6e75e7d36e1750d96185ad0a958d06"
+              "digest": "sha256:9d33cc5665dce6f635dff3ea3b634c91cc6e75e7d36e1750d96185ad0a958d06",
+              "sha256": "9d33cc5665dce6f635dff3ea3b634c91cc6e75e7d36e1750d96185ad0a958d06",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "3.1.6",
+              "versionCode": 144,
+              "packageName": "io.github.supermonster003.autojs6.plugin.three.stack.archive",
+              "runtimeComponent": "io.github.supermonster003.autojs6.plugin.three.stack.archive/io.github.supermonster003.autojs6.plugin.three.stack.archive.ExplorerActionService",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "e62e9f29d44adc4909e74fa1487dec1f68e87cf4"
             },
             {
               "name": "autojs6-plugin-three-stack-archive-v3.1.6-armeabi-v7a-49B6416D.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/releases/download/v3.1.6/autojs6-plugin-three-stack-archive-v3.1.6-armeabi-v7a-49B6416D.apk",
               "size": 4277512,
-              "digest": "sha256:f078c87a520fc2b6b2f81dc332be57563b7a1a0e53ce4bc6d7b8ecb4fab2f7b1"
+              "digest": "sha256:f078c87a520fc2b6b2f81dc332be57563b7a1a0e53ce4bc6d7b8ecb4fab2f7b1",
+              "sha256": "f078c87a520fc2b6b2f81dc332be57563b7a1a0e53ce4bc6d7b8ecb4fab2f7b1",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "3.1.6",
+              "versionCode": 144,
+              "packageName": "io.github.supermonster003.autojs6.plugin.three.stack.archive",
+              "runtimeComponent": "io.github.supermonster003.autojs6.plugin.three.stack.archive/io.github.supermonster003.autojs6.plugin.three.stack.archive.ExplorerActionService",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "e62e9f29d44adc4909e74fa1487dec1f68e87cf4"
             },
             {
               "name": "autojs6-plugin-three-stack-archive-v3.1.6-universal-ADB2F7A4.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/releases/download/v3.1.6/autojs6-plugin-three-stack-archive-v3.1.6-universal-ADB2F7A4.apk",
               "size": 5936667,
-              "digest": "sha256:d31130e137a127cf43b058c5dfabc6ba2a94e956286220555432be0b4aa5fe40"
+              "digest": "sha256:d31130e137a127cf43b058c5dfabc6ba2a94e956286220555432be0b4aa5fe40",
+              "sha256": "d31130e137a127cf43b058c5dfabc6ba2a94e956286220555432be0b4aa5fe40",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "3.1.6",
+              "versionCode": 144,
+              "packageName": "io.github.supermonster003.autojs6.plugin.three.stack.archive",
+              "runtimeComponent": "io.github.supermonster003.autojs6.plugin.three.stack.archive/io.github.supermonster003.autojs6.plugin.three.stack.archive.ExplorerActionService",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "e62e9f29d44adc4909e74fa1487dec1f68e87cf4"
             },
             {
               "name": "autojs6-plugin-three-stack-archive-v3.1.6-x86-449FCF25.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/releases/download/v3.1.6/autojs6-plugin-three-stack-archive-v3.1.6-x86-449FCF25.apk",
               "size": 4466484,
-              "digest": "sha256:79201f2f0c16ee5b4f0ccfd32b1f546cecaa0a5b655ffb9d358c59552abebb81"
+              "digest": "sha256:79201f2f0c16ee5b4f0ccfd32b1f546cecaa0a5b655ffb9d358c59552abebb81",
+              "sha256": "79201f2f0c16ee5b4f0ccfd32b1f546cecaa0a5b655ffb9d358c59552abebb81",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "3.1.6",
+              "versionCode": 144,
+              "packageName": "io.github.supermonster003.autojs6.plugin.three.stack.archive",
+              "runtimeComponent": "io.github.supermonster003.autojs6.plugin.three.stack.archive/io.github.supermonster003.autojs6.plugin.three.stack.archive.ExplorerActionService",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "e62e9f29d44adc4909e74fa1487dec1f68e87cf4"
             },
             {
               "name": "autojs6-plugin-three-stack-archive-v3.1.6-x86_64-B1BF56B3.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/releases/download/v3.1.6/autojs6-plugin-three-stack-archive-v3.1.6-x86_64-B1BF56B3.apk",
               "size": 4461602,
-              "digest": "sha256:9998b2b84b10079f47bfaa9d8898bd4db95dfb3f38d20ea6f7312ba8b2a30e64"
+              "digest": "sha256:9998b2b84b10079f47bfaa9d8898bd4db95dfb3f38d20ea6f7312ba8b2a30e64",
+              "sha256": "9998b2b84b10079f47bfaa9d8898bd4db95dfb3f38d20ea6f7312ba8b2a30e64",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "3.1.6",
+              "versionCode": 144,
+              "packageName": "io.github.supermonster003.autojs6.plugin.three.stack.archive",
+              "runtimeComponent": "io.github.supermonster003.autojs6.plugin.three.stack.archive/io.github.supermonster003.autojs6.plugin.three.stack.archive.ExplorerActionService",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "e62e9f29d44adc4909e74fa1487dec1f68e87cf4"
             }
           ],
           "prerelease": false,
