@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-Bun-Runtime",
+  "releaseTag": "v0.23.0",
+  "sourceCommit": "20c55f523e2655c6149f5aa6c647c2a70be9a498",
+  "packageName": "io.github.supermonster003.autojs6.plugin.bun.runtime",
+  "versionName": "0.23.0",
+  "versionCode": 392,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-bun-runtime-v0.23.0-arm64-v8a-80e5e92a.apk",
+      "sha256": "a6bbd7e5740fbfa1a5f5928d0a55ec36632860e7d5e5f43941b7979cef4222e7",
+      "sizeBytes": 36425578
+    },
+    {
+      "name": "autojs6-plugin-bun-runtime-v0.23.0-universal-1f80a9e1.apk",
+      "sha256": "9aa3ec544082fe98c1b29dde553ce88ba5834ca820d5c8a4c32e469494242663",
+      "sizeBytes": 73005494
+    },
+    {
+      "name": "autojs6-plugin-bun-runtime-v0.23.0-x86_64-5b72ded4.apk",
+      "sha256": "d8d7c9c9a6add5c5e3e80b10bb512c958a30635d752646c42571ce1c5d0595cc",
+      "sizeBytes": 37818116
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "x86_64"
+  ]
+}
