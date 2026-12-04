@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-Three-Stamp-Mail",
+  "releaseTag": "v2.1.2",
+  "sourceCommit": "12653ce620112a5fbf870d31953d6cb239039140",
+  "packageName": "io.github.supermonster003.autojs6.plugin.three.stamp.mail",
+  "versionName": "2.1.2",
+  "versionCode": 176,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-three-stamp-mail-v2.1.2-35d2a7c7.apk",
+      "sha256": "a54a56f2a5344fa8c7952f327daff75ad231dbab04b4c8384d508a130d503d7f",
+      "sizeBytes": 3528935
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ]
+}
