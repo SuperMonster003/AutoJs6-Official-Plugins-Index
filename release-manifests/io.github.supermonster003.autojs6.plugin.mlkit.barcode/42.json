@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-MLKit-Barcode",
+  "releaseTag": "v1.0.6",
+  "sourceCommit": "a2dfadbb6605f40c456e49b216029da9681c9145",
+  "packageName": "io.github.supermonster003.autojs6.plugin.mlkit.barcode",
+  "versionName": "1.0.6",
+  "versionCode": 42,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-mlkit-barcode-v1.0.6-universal-AECFD1E9.apk",
+      "sha256": "70ddd1345fc732a84887bad9fb41e0710742339fba42f55c2515d33c6348afca",
+      "sizeBytes": 11101655
+    },
+    {
+      "name": "autojs6-plugin-mlkit-barcode-v1.0.6-armeabi-v7a-10675431.apk",
+      "sha256": "eafbdf281f7cdca9095708587b1b8b12cffa2e54926ed7a1dfb210c55535b889",
+      "sizeBytes": 4060862
+    },
+    {
+      "name": "autojs6-plugin-mlkit-barcode-v1.0.6-x86_64-FDF6FA0E.apk",
+      "sha256": "9aa665595241dff28b34055e247119206394b59d61f87c2675afcff597d34aac",
+      "sizeBytes": 4715329
+    },
+    {
+      "name": "autojs6-plugin-mlkit-barcode-v1.0.6-x86-3A98D6DE.apk",
+      "sha256": "c31a0e98cc985d647d939f58e2cb7166a3fbe51b30edc8496ef0a67f782be542",
+      "sizeBytes": 4765690
+    },
+    {
+      "name": "autojs6-plugin-mlkit-barcode-v1.0.6-arm64-v8a-4A11C146.apk",
+      "sha256": "44071a80e659923cba4a7e82847eb4bfcf157273d4a39718668c3b10767ba89d",
+      "sizeBytes": 4378832
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ]
+}
