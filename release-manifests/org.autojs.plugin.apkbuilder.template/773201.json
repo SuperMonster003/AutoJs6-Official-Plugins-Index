@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-APK-Builder-Template",
+  "releaseTag": "v6.8.1",
+  "sourceCommit": "39438a53ec82b2626a5588eb0999688adfc7d167",
+  "packageName": "org.autojs.plugin.apkbuilder.template",
+  "versionName": "1.3.0+autojs6-6.8.1",
+  "versionCode": 773201,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-apk-builder-template-v1.3.0-autojs6-v6.8.1-arm64-v8a-d8317158.apk",
+      "sha256": "bc1ee3c1e3e1159073f2a563bc762c255fc2e560f72312693b066b2c54464d7c",
+      "sizeBytes": 37212683
+    },
+    {
+      "name": "autojs6-apk-builder-template-v1.3.0-autojs6-v6.8.1-armeabi-v7a-1968f2f9.apk",
+      "sha256": "5d405f970d96e284c85be10cb28eba739deb1b9edd2fbc40891b76d1fc6de914",
+      "sizeBytes": 37160759
+    },
+    {
+      "name": "autojs6-apk-builder-template-v1.3.0-autojs6-v6.8.1-x86_64-6b18c9b9.apk",
+      "sha256": "b890173aa58cc5e2a4efd1daa0b420ae7d6762498dc77f98fd4594391ca55629",
+      "sizeBytes": 37228611
+    },
+    {
+      "name": "autojs6-apk-builder-template-v1.3.0-autojs6-v6.8.1-x86-337abe7f.apk",
+      "sha256": "28a54c527de9cb3f5c97847a3942d0ac2b7ad2146825d12ae23ad8b2fba57978",
+      "sizeBytes": 37231383
+    },
+    {
+      "name": "autojs6-apk-builder-template-v1.3.0-autojs6-v6.8.1-universal-5f67de0f.apk",
+      "sha256": "a13975afcebf9bef85774b2c13b5a05afebb43fa0704ea12ee561288dff6d7ec",
+      "sizeBytes": 38424043
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ]
+}
