@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-Paddle-OCR-PP-OCRv3-Paddle-Lite",
+  "releaseTag": "v1.1.1",
+  "sourceCommit": "52070a080b3111aead465271d59eef7407a4eb8b",
+  "packageName": "io.github.supermonster003.autojs6.plugin.paddleocr.v3.paddlelite",
+  "versionName": "1.1.1",
+  "versionCode": 72,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-paddle-ocr-pp-ocrv3-paddle-lite-v1.1.1-universal-60CB9B2D.apk",
+      "sha256": "e523a90a3d118909c10872f134fe03302936d1b2953812eb0b2fdfd0d8cbdf2c",
+      "sizeBytes": 29661908
+    },
+    {
+      "name": "autojs6-plugin-paddle-ocr-pp-ocrv3-paddle-lite-v1.1.1-armeabi-v7a-B9114648.apk",
+      "sha256": "93a6e7aefc08632c59737b9354fa2bf9e00682a796182cda58ff44f3136b57f4",
+      "sizeBytes": 22403559
+    },
+    {
+      "name": "autojs6-plugin-paddle-ocr-pp-ocrv3-paddle-lite-v1.1.1-arm64-v8a-21FB5F28.apk",
+      "sha256": "da04a940533ffb2d967bc68e70bd6017e3897952cf604ac780997b6c64514465",
+      "sizeBytes": 25045377
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a"
+  ]
+}
