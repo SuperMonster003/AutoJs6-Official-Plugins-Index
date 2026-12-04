@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-Yolo-NCNN",
+  "releaseTag": "v0.2.1",
+  "sourceCommit": "689a349312c22e56e26b814ef58dd45c460ec8bd",
+  "packageName": "io.github.supermonster003.autojs6.plugin.yolo.ncnn",
+  "versionName": "0.2.1",
+  "versionCode": 70,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-yolo-ncnn-v0.2.1-universal-4DB2B34B.apk",
+      "sha256": "22c24668638dc8e37090c35c231fe922905ea56786fffd23dfad1b3abdc833b7",
+      "sizeBytes": 16382702
+    },
+    {
+      "name": "autojs6-plugin-yolo-ncnn-v0.2.1-armeabi-v7a-2AF61A8A.apk",
+      "sha256": "912035945df94125b007535c085f2478b61ca67358d3dc2c6ea08a3592865ab8",
+      "sizeBytes": 1887256
+    },
+    {
+      "name": "autojs6-plugin-yolo-ncnn-v0.2.1-x86_64-5CEA99E0.apk",
+      "sha256": "7720051115cba99da4d23f099fff89c25d1f7598bfbf0b7025291d1a2e7dd860",
+      "sizeBytes": 6658271
+    },
+    {
+      "name": "autojs6-plugin-yolo-ncnn-v0.2.1-x86-ADE5959A.apk",
+      "sha256": "2ecf0e771725a16abd826555aa5fa669d21d37618c5915445fffddfd2cb9aa52",
+      "sizeBytes": 6431652
+    },
+    {
+      "name": "autojs6-plugin-yolo-ncnn-v0.2.1-arm64-v8a-CE6EE5C3.apk",
+      "sha256": "2c4ec920ebebf8faed59a7c994b250a100804571ab3b35948fe6037300ac7b31",
+      "sizeBytes": 2811582
+    }
+  ],
+  "runtimeComponent": "io.github.supermonster003.autojs6.plugin.yolo.ncnn/io.github.supermonster003.autojs6.plugin.yolo.ncnn.provider.YoloProviderService",
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ]
+}
