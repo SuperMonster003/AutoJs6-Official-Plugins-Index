@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-Three-Tally-Sheet",
+  "releaseTag": "v1.1.2",
+  "sourceCommit": "0e3c1d073c0ead0e9e24c2cd07b292ca48e85e46",
+  "packageName": "io.github.supermonster003.autojs6.plugin.three.tally.sheet",
+  "versionName": "1.1.2",
+  "versionCode": 177,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-three-tally-sheet-v1.1.2-b2611156.apk",
+      "sha256": "917020f6c23867c3426012f251e16e466a3c639f309f1effc7edc738e3df58c7",
+      "sizeBytes": 7274558
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ]
+}
