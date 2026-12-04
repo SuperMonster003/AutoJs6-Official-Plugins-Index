@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-Three-Stove-Agent",
+  "releaseTag": "v1.5.2",
+  "sourceCommit": "4acef657e60ce504258b3fbd3f757d83ec3bbbc5",
+  "packageName": "io.github.supermonster003.autojs6.plugin.three.stove.agent",
+  "versionName": "1.5.2",
+  "versionCode": 484,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-three-stove-agent-v1.5.2-4084fa99.apk",
+      "sha256": "8a0f634acc046529f48613ded364c59c3ed50770f0f85b8a55c5bbba9fecbc3d",
+      "sizeBytes": 3735305
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ]
+}
