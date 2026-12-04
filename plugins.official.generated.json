@@ -801,19 +801,55 @@
               "name": "autojs6-plugin-bun-runtime-v0.23.0-arm64-v8a-80e5e92a.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Bun-Runtime/releases/download/v0.23.0/autojs6-plugin-bun-runtime-v0.23.0-arm64-v8a-80e5e92a.apk",
               "size": 36425578,
-              "digest": "sha256:a6bbd7e5740fbfa1a5f5928d0a55ec36632860e7d5e5f43941b7979cef4222e7"
+              "digest": "sha256:a6bbd7e5740fbfa1a5f5928d0a55ec36632860e7d5e5f43941b7979cef4222e7",
+              "sha256": "a6bbd7e5740fbfa1a5f5928d0a55ec36632860e7d5e5f43941b7979cef4222e7",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "0.23.0",
+              "versionCode": 392,
+              "packageName": "io.github.supermonster003.autojs6.plugin.bun.runtime",
+              "supportedAbis": [
+                "arm64-v8a",
+                "x86_64"
+              ],
+              "sourceCommit": "20c55f523e2655c6149f5aa6c647c2a70be9a498"
             },
             {
               "name": "autojs6-plugin-bun-runtime-v0.23.0-universal-1f80a9e1.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Bun-Runtime/releases/download/v0.23.0/autojs6-plugin-bun-runtime-v0.23.0-universal-1f80a9e1.apk",
               "size": 73005494,
-              "digest": "sha256:9aa3ec544082fe98c1b29dde553ce88ba5834ca820d5c8a4c32e469494242663"
+              "digest": "sha256:9aa3ec544082fe98c1b29dde553ce88ba5834ca820d5c8a4c32e469494242663",
+              "sha256": "9aa3ec544082fe98c1b29dde553ce88ba5834ca820d5c8a4c32e469494242663",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "0.23.0",
+              "versionCode": 392,
+              "packageName": "io.github.supermonster003.autojs6.plugin.bun.runtime",
+              "supportedAbis": [
+                "arm64-v8a",
+                "x86_64"
+              ],
+              "sourceCommit": "20c55f523e2655c6149f5aa6c647c2a70be9a498"
             },
             {
               "name": "autojs6-plugin-bun-runtime-v0.23.0-x86_64-5b72ded4.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Bun-Runtime/releases/download/v0.23.0/autojs6-plugin-bun-runtime-v0.23.0-x86_64-5b72ded4.apk",
               "size": 37818116,
-              "digest": "sha256:d8d7c9c9a6add5c5e3e80b10bb512c958a30635d752646c42571ce1c5d0595cc"
+              "digest": "sha256:d8d7c9c9a6add5c5e3e80b10bb512c958a30635d752646c42571ce1c5d0595cc",
+              "sha256": "d8d7c9c9a6add5c5e3e80b10bb512c958a30635d752646c42571ce1c5d0595cc",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "0.23.0",
+              "versionCode": 392,
+              "packageName": "io.github.supermonster003.autojs6.plugin.bun.runtime",
+              "supportedAbis": [
+                "arm64-v8a",
+                "x86_64"
+              ],
+              "sourceCommit": "20c55f523e2655c6149f5aa6c647c2a70be9a498"
             }
           ],
           "prerelease": false,
@@ -2785,25 +2821,77 @@
               "name": "autojs6-plugin-nodejs-runtime-v2.2.0-arm64-v8a-426c1d75.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-NodeJs-Runtime/releases/download/v2.2.0/autojs6-plugin-nodejs-runtime-v2.2.0-arm64-v8a-426c1d75.apk",
               "size": 46594382,
-              "digest": "sha256:fe0efcc96f25fcbd821484fc04bb476e3585d534de0b1acdb681dfc08d27062f"
+              "digest": "sha256:fe0efcc96f25fcbd821484fc04bb476e3585d534de0b1acdb681dfc08d27062f",
+              "sha256": "fe0efcc96f25fcbd821484fc04bb476e3585d534de0b1acdb681dfc08d27062f",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "2.2.0",
+              "versionCode": 424,
+              "packageName": "io.github.supermonster003.autojs6.plugin.nodejs",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64"
+              ],
+              "sourceCommit": "406967c6ecb8601e7311ea63fab133ca28a82bbd"
             },
             {
               "name": "autojs6-plugin-nodejs-runtime-v2.2.0-armeabi-v7a-d14c2981.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-NodeJs-Runtime/releases/download/v2.2.0/autojs6-plugin-nodejs-runtime-v2.2.0-armeabi-v7a-d14c2981.apk",
               "size": 45638482,
-              "digest": "sha256:3fb29d84c46496a4ad980346e38b34fbd9cb773d928ef1f649aa960ac8aea05a"
+              "digest": "sha256:3fb29d84c46496a4ad980346e38b34fbd9cb773d928ef1f649aa960ac8aea05a",
+              "sha256": "3fb29d84c46496a4ad980346e38b34fbd9cb773d928ef1f649aa960ac8aea05a",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "2.2.0",
+              "versionCode": 424,
+              "packageName": "io.github.supermonster003.autojs6.plugin.nodejs",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64"
+              ],
+              "sourceCommit": "406967c6ecb8601e7311ea63fab133ca28a82bbd"
             },
             {
               "name": "autojs6-plugin-nodejs-runtime-v2.2.0-universal-0530bbfd.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-NodeJs-Runtime/releases/download/v2.2.0/autojs6-plugin-nodejs-runtime-v2.2.0-universal-0530bbfd.apk",
               "size": 132929346,
-              "digest": "sha256:a6642c0690b85ab5007386afb4d5b370216468db4284e730bac9a40b1e67114b"
+              "digest": "sha256:a6642c0690b85ab5007386afb4d5b370216468db4284e730bac9a40b1e67114b",
+              "sha256": "a6642c0690b85ab5007386afb4d5b370216468db4284e730bac9a40b1e67114b",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "2.2.0",
+              "versionCode": 424,
+              "packageName": "io.github.supermonster003.autojs6.plugin.nodejs",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64"
+              ],
+              "sourceCommit": "406967c6ecb8601e7311ea63fab133ca28a82bbd"
             },
             {
               "name": "autojs6-plugin-nodejs-runtime-v2.2.0-x86_64-0f5ef113.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-NodeJs-Runtime/releases/download/v2.2.0/autojs6-plugin-nodejs-runtime-v2.2.0-x86_64-0f5ef113.apk",
               "size": 48421302,
-              "digest": "sha256:98be1808bb3ddebec9d74dac0124bb6a188b87e8390f81e6b3a57585343f6c19"
+              "digest": "sha256:98be1808bb3ddebec9d74dac0124bb6a188b87e8390f81e6b3a57585343f6c19",
+              "sha256": "98be1808bb3ddebec9d74dac0124bb6a188b87e8390f81e6b3a57585343f6c19",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "2.2.0",
+              "versionCode": 424,
+              "packageName": "io.github.supermonster003.autojs6.plugin.nodejs",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64"
+              ],
+              "sourceCommit": "406967c6ecb8601e7311ea63fab133ca28a82bbd"
             }
           ],
           "prerelease": false,
