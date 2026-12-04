@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-Pinyin4j",
+  "releaseTag": "v1.4.2",
+  "sourceCommit": "50aa51e7f47a9fab1e288ffab830fa72a6a7333f",
+  "packageName": "io.github.supermonster003.autojs6.plugin.pinyin4j",
+  "versionName": "1.4.2",
+  "versionCode": 47,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-pinyin4j-v1.4.2-universal-280C86D2.apk",
+      "sha256": "037a1e084e9d5d833ed8d9ff81ae6d1e898bb875e76cb3f8fd619e8a697b505b",
+      "sizeBytes": 451803
+    }
+  ]
+}
