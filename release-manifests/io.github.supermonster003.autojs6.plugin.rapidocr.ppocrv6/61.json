@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-Rapid-OCR-PP-OCRv6",
+  "releaseTag": "v1.0.7",
+  "sourceCommit": "44eef5a6f72d3fce34849b7a0379970aed7b57bd",
+  "packageName": "io.github.supermonster003.autojs6.plugin.rapidocr.ppocrv6",
+  "versionName": "1.0.7",
+  "versionCode": 61,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-rapid-ocr-pp-ocrv6-v1.0.7-universal-E9EDA747.apk",
+      "sha256": "8240847e0e93bc2f79a1a2ad66e518ae014f577ba9ad864714299b8a879ac0e2",
+      "sizeBytes": 64805618
+    },
+    {
+      "name": "autojs6-plugin-rapid-ocr-pp-ocrv6-v1.0.7-x86_64-A7FC6575.apk",
+      "sha256": "eaa560a0829be98d3f8cec29474610338428551a62bcf720c478529367e7e74b",
+      "sizeBytes": 38030301
+    },
+    {
+      "name": "autojs6-plugin-rapid-ocr-pp-ocrv6-v1.0.7-armeabi-v7a-7C5FA68E.apk",
+      "sha256": "d60d9222546e47c6fb7612bd97fe27dddd530697c2bd8c62362bb32e36363b82",
+      "sizeBytes": 35403156
+    },
+    {
+      "name": "autojs6-plugin-rapid-ocr-pp-ocrv6-v1.0.7-x86-845A90EC.apk",
+      "sha256": "8a5caaecbabffe7ea96ad4a78594e53adce091234b90033936b2b46f81c42a5d",
+      "sizeBytes": 40551920
+    },
+    {
+      "name": "autojs6-plugin-rapid-ocr-pp-ocrv6-v1.0.7-arm64-v8a-5588AD92.apk",
+      "sha256": "d4d32174cb81c42e666caf100f10290c43d003d03c448eb7126565c39c92d4bd",
+      "sizeBytes": 36196558
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ]
+}
