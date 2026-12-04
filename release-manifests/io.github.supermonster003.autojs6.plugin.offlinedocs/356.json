@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-Offline-Docs",
+  "releaseTag": "v6.8.42",
+  "sourceCommit": "2fb48e02b67e237d42eeca32beece78e04bce836",
+  "packageName": "io.github.supermonster003.autojs6.plugin.offlinedocs",
+  "versionName": "6.8.42",
+  "versionCode": 356,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-offline-docs-v6.8.42-universal-d33b84f4.apk",
+      "sha256": "fd202f22d13f75429cb64dfdc0b3570334060078f4259ba73df41ec2ec1acafb",
+      "sizeBytes": 6530105
+    }
+  ]
+}
