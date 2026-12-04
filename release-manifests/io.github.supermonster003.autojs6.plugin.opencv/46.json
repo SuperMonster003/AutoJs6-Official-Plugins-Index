@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-OpenCV",
+  "releaseTag": "v1.1.6",
+  "sourceCommit": "e359299713fa8d73f39ac000c9ca85273898942f",
+  "packageName": "io.github.supermonster003.autojs6.plugin.opencv",
+  "versionName": "1.1.6",
+  "versionCode": 46,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-opencv-v1.1.6-universal-EF292C7A.apk",
+      "sha256": "7ac15ad14ed75261146d6ade0974806d6109942907e48a312e13306f39aa1c9f",
+      "sizeBytes": 53432728
+    },
+    {
+      "name": "autojs6-plugin-opencv-v1.1.6-x86_64-0D4C5B31.apk",
+      "sha256": "6d785f85b8950a6fe5d1bdadceb43836bd0b1ac665de162e2c54650a2238d84a",
+      "sizeBytes": 22188118
+    },
+    {
+      "name": "autojs6-plugin-opencv-v1.1.6-armeabi-v7a-AD7D8A4E.apk",
+      "sha256": "f0bc2b57759c7a39d36cce357a42ccab4c96dc95c2afe100f1841b2dc475c4d7",
+      "sizeBytes": 7553207
+    },
+    {
+      "name": "autojs6-plugin-opencv-v1.1.6-x86-674BBBB5.apk",
+      "sha256": "04df1a9266198d90a7e7c2092312d88d6219ccf8931cdc41bfd4bd2ec287ff02",
+      "sizeBytes": 16276559
+    },
+    {
+      "name": "autojs6-plugin-opencv-v1.1.6-arm64-v8a-F21EA278.apk",
+      "sha256": "ed59f0bbeff8eaed9cd48f900f61f6612bccb1f835c605d60d7129832f93b3a5",
+      "sizeBytes": 8529573
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ]
+}
