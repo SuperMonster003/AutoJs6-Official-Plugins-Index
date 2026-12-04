@@ -253,31 +253,101 @@
               "name": "autojs6-apk-builder-template-v1.3.0-autojs6-v6.8.1-arm64-v8a-d8317158.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-APK-Builder-Template/releases/download/v6.8.1/autojs6-apk-builder-template-v1.3.0-autojs6-v6.8.1-arm64-v8a-d8317158.apk",
               "size": 37212683,
-              "digest": "sha256:bc1ee3c1e3e1159073f2a563bc762c255fc2e560f72312693b066b2c54464d7c"
+              "digest": "sha256:bc1ee3c1e3e1159073f2a563bc762c255fc2e560f72312693b066b2c54464d7c",
+              "sha256": "bc1ee3c1e3e1159073f2a563bc762c255fc2e560f72312693b066b2c54464d7c",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.3.0+autojs6-6.8.1",
+              "versionCode": 773201,
+              "packageName": "org.autojs.plugin.apkbuilder.template",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "39438a53ec82b2626a5588eb0999688adfc7d167"
             },
             {
               "name": "autojs6-apk-builder-template-v1.3.0-autojs6-v6.8.1-armeabi-v7a-1968f2f9.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-APK-Builder-Template/releases/download/v6.8.1/autojs6-apk-builder-template-v1.3.0-autojs6-v6.8.1-armeabi-v7a-1968f2f9.apk",
               "size": 37160759,
-              "digest": "sha256:5d405f970d96e284c85be10cb28eba739deb1b9edd2fbc40891b76d1fc6de914"
+              "digest": "sha256:5d405f970d96e284c85be10cb28eba739deb1b9edd2fbc40891b76d1fc6de914",
+              "sha256": "5d405f970d96e284c85be10cb28eba739deb1b9edd2fbc40891b76d1fc6de914",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.3.0+autojs6-6.8.1",
+              "versionCode": 773201,
+              "packageName": "org.autojs.plugin.apkbuilder.template",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "39438a53ec82b2626a5588eb0999688adfc7d167"
             },
             {
               "name": "autojs6-apk-builder-template-v1.3.0-autojs6-v6.8.1-universal-5f67de0f.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-APK-Builder-Template/releases/download/v6.8.1/autojs6-apk-builder-template-v1.3.0-autojs6-v6.8.1-universal-5f67de0f.apk",
               "size": 38424043,
-              "digest": "sha256:a13975afcebf9bef85774b2c13b5a05afebb43fa0704ea12ee561288dff6d7ec"
+              "digest": "sha256:a13975afcebf9bef85774b2c13b5a05afebb43fa0704ea12ee561288dff6d7ec",
+              "sha256": "a13975afcebf9bef85774b2c13b5a05afebb43fa0704ea12ee561288dff6d7ec",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.3.0+autojs6-6.8.1",
+              "versionCode": 773201,
+              "packageName": "org.autojs.plugin.apkbuilder.template",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "39438a53ec82b2626a5588eb0999688adfc7d167"
             },
             {
               "name": "autojs6-apk-builder-template-v1.3.0-autojs6-v6.8.1-x86-337abe7f.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-APK-Builder-Template/releases/download/v6.8.1/autojs6-apk-builder-template-v1.3.0-autojs6-v6.8.1-x86-337abe7f.apk",
               "size": 37231383,
-              "digest": "sha256:28a54c527de9cb3f5c97847a3942d0ac2b7ad2146825d12ae23ad8b2fba57978"
+              "digest": "sha256:28a54c527de9cb3f5c97847a3942d0ac2b7ad2146825d12ae23ad8b2fba57978",
+              "sha256": "28a54c527de9cb3f5c97847a3942d0ac2b7ad2146825d12ae23ad8b2fba57978",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.3.0+autojs6-6.8.1",
+              "versionCode": 773201,
+              "packageName": "org.autojs.plugin.apkbuilder.template",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "39438a53ec82b2626a5588eb0999688adfc7d167"
             },
             {
               "name": "autojs6-apk-builder-template-v1.3.0-autojs6-v6.8.1-x86_64-6b18c9b9.apk",
               "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-APK-Builder-Template/releases/download/v6.8.1/autojs6-apk-builder-template-v1.3.0-autojs6-v6.8.1-x86_64-6b18c9b9.apk",
               "size": 37228611,
-              "digest": "sha256:b890173aa58cc5e2a4efd1daa0b420ae7d6762498dc77f98fd4594391ca55629"
+              "digest": "sha256:b890173aa58cc5e2a4efd1daa0b420ae7d6762498dc77f98fd4594391ca55629",
+              "sha256": "b890173aa58cc5e2a4efd1daa0b420ae7d6762498dc77f98fd4594391ca55629",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.3.0+autojs6-6.8.1",
+              "versionCode": 773201,
+              "packageName": "org.autojs.plugin.apkbuilder.template",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "39438a53ec82b2626a5588eb0999688adfc7d167"
             }
           ],
           "prerelease": false,
