@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-MLKit-OCR",
+  "releaseTag": "v1.0.5",
+  "sourceCommit": "12384fe63af37726e207c6ff27291217b9f8c015",
+  "packageName": "io.github.supermonster003.autojs6.plugin.mlkitocr",
+  "versionName": "1.0.5",
+  "versionCode": 39,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-mlkit-ocr-v1.0.5-universal-30B704F6.apk",
+      "sha256": "cedf8d1de380aac48aad052b58a2a831d5167e601ab38aeb381a1205baf6b2ec",
+      "sizeBytes": 20393636
+    },
+    {
+      "name": "autojs6-plugin-mlkit-ocr-v1.0.5-armeabi-v7a-4309C002.apk",
+      "sha256": "0f09b1af7839fb4e7d7c8771eda8e3470c8650021ac1d80729eff034e56018c5",
+      "sizeBytes": 6918868
+    },
+    {
+      "name": "autojs6-plugin-mlkit-ocr-v1.0.5-x86_64-AD5E1807.apk",
+      "sha256": "e76efb1f41fd56e0b00e476e6d6fdda3aaf982f5f2e7179d22014569d0a6abe8",
+      "sizeBytes": 7876419
+    },
+    {
+      "name": "autojs6-plugin-mlkit-ocr-v1.0.5-x86-5BB0FBFE.apk",
+      "sha256": "abced746b9cbd21ad9163395804119886d67bfc6c16b8b60d1de48ca7d220f6b",
+      "sizeBytes": 8003676
+    },
+    {
+      "name": "autojs6-plugin-mlkit-ocr-v1.0.5-arm64-v8a-BF91BBFA.apk",
+      "sha256": "e1d8e0f840075c288dc55e3eaa7ab6bdd5e7a5590dcd8620aceca47619b08c42",
+      "sizeBytes": 7811418
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ]
+}
