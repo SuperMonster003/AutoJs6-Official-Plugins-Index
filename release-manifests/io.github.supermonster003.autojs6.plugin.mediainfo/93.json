@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-MediaInfo",
+  "releaseTag": "v2.1.5",
+  "sourceCommit": "a14d3aed9750b59a54737162332a6e17f8bac89f",
+  "packageName": "io.github.supermonster003.autojs6.plugin.mediainfo",
+  "versionName": "2.1.5",
+  "versionCode": 93,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-mediainfo-v2.1.5-arm64-v8a-10565E4E.apk",
+      "sha256": "5ccf8b94a2f4440cdcbf84ec9c474a827eb14bd88840f41b0faae322bbbe398e",
+      "sizeBytes": 3117555
+    },
+    {
+      "name": "autojs6-plugin-mediainfo-v2.1.5-armeabi-v7a-90FB1E77.apk",
+      "sha256": "ad8e64e9bfeaeb39c97f35a2ea7b60c6ba106fced73464b4d06016cd824aed39",
+      "sizeBytes": 2887597
+    },
+    {
+      "name": "autojs6-plugin-mediainfo-v2.1.5-universal-0ACD2A13.apk",
+      "sha256": "94cd57ae35215cfc518c0854e52a676db014c6468f163636d066aaa4047a5461",
+      "sizeBytes": 11887781
+    },
+    {
+      "name": "autojs6-plugin-mediainfo-v2.1.5-x86-E162C3B8.apk",
+      "sha256": "df63843c6272cea3a281c2b2e3cb4bec1243d0e75c614d6c17efe36067442b60",
+      "sizeBytes": 3505889
+    },
+    {
+      "name": "autojs6-plugin-mediainfo-v2.1.5-x86_64-F1F5DD9C.apk",
+      "sha256": "52423a5b83eab285482dfce4ebcfab79a2bf527f324e7c145cedafc56377e400",
+      "sizeBytes": 3239916
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ]
+}
