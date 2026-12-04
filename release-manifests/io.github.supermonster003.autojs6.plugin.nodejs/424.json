@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-NodeJs-Runtime",
+  "releaseTag": "v2.2.0",
+  "sourceCommit": "406967c6ecb8601e7311ea63fab133ca28a82bbd",
+  "packageName": "io.github.supermonster003.autojs6.plugin.nodejs",
+  "versionName": "2.2.0",
+  "versionCode": 424,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-nodejs-runtime-v2.2.0-arm64-v8a-426c1d75.apk",
+      "sha256": "fe0efcc96f25fcbd821484fc04bb476e3585d534de0b1acdb681dfc08d27062f",
+      "sizeBytes": 46594382
+    },
+    {
+      "name": "autojs6-plugin-nodejs-runtime-v2.2.0-armeabi-v7a-d14c2981.apk",
+      "sha256": "3fb29d84c46496a4ad980346e38b34fbd9cb773d928ef1f649aa960ac8aea05a",
+      "sizeBytes": 45638482
+    },
+    {
+      "name": "autojs6-plugin-nodejs-runtime-v2.2.0-universal-0530bbfd.apk",
+      "sha256": "a6642c0690b85ab5007386afb4d5b370216468db4284e730bac9a40b1e67114b",
+      "sizeBytes": 132929346
+    },
+    {
+      "name": "autojs6-plugin-nodejs-runtime-v2.2.0-x86_64-0f5ef113.apk",
+      "sha256": "98be1808bb3ddebec9d74dac0124bb6a188b87e8390f81e6b3a57585343f6c19",
+      "sizeBytes": 48421302
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64"
+  ]
+}
