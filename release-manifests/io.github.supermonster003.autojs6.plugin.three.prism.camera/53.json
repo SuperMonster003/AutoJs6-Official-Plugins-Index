@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-Three-Prism-Camera",
+  "releaseTag": "v1.0.2",
+  "sourceCommit": "d9fb0e3a52c189f04542efa9a476b5c66e1c724d",
+  "packageName": "io.github.supermonster003.autojs6.plugin.three.prism.camera",
+  "versionName": "1.0.2",
+  "versionCode": 53,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-three-prism-camera-v1.0.2-arm64-v8a-121d4df5.apk",
+      "sha256": "f6d2a1c8df8d7b57c4a5f803e0c545a59f9a328788e751909a5b211890496bae",
+      "sizeBytes": 2318616
+    },
+    {
+      "name": "autojs6-plugin-three-prism-camera-v1.0.2-armeabi-v7a-be37ae26.apk",
+      "sha256": "eb94a7fb9a9cc63b2492ae5939b4dbcd02b5a26ab2fb47199bd9110364a1769f",
+      "sizeBytes": 2317186
+    },
+    {
+      "name": "autojs6-plugin-three-prism-camera-v1.0.2-x86_64-3f4d53e7.apk",
+      "sha256": "8a25e2d3d9cce9cf3f65d1115cd242f4afdc037ddb9c63a71114921a83a3b988",
+      "sizeBytes": 2351391
+    },
+    {
+      "name": "autojs6-plugin-three-prism-camera-v1.0.2-x86-6fb729bd.apk",
+      "sha256": "b264e9f48c54950168567ea51e4634dd411a5a212e8bdda81fd9149148818a36",
+      "sizeBytes": 2333898
+    },
+    {
+      "name": "autojs6-plugin-three-prism-camera-v1.0.2-universal-7b23f1df.apk",
+      "sha256": "d3448ae09abb166e34ad182fb056ec40e40fdc4f7bbdaa8e6d11e65328caea26",
+      "sizeBytes": 2565154
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ]
+}
