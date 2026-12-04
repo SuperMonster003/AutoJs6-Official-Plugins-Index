@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-Three-Slate-Studio",
+  "releaseTag": "v1.0.2",
+  "sourceCommit": "0aeee27db6a4deeed6f9ddab75bc009577efe982",
+  "packageName": "io.github.supermonster003.autojs6.plugin.three.slate.studio",
+  "versionName": "1.0.2",
+  "versionCode": 47,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-three-slate-studio-v1.0.2-d5c22ec5.apk",
+      "sha256": "4a293fed3dd9d92ac339b63d180dc8f06dc393ae40e39efc39ff091687aaa13c",
+      "sizeBytes": 4415244
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ]
+}
