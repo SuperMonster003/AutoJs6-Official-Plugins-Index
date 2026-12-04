@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-Paddle-OCR-PP-OCRv3",
+  "releaseTag": "v2.1.1",
+  "sourceCommit": "d7c8bdde00d10308333d6981c75f44bf607b243c",
+  "packageName": "io.github.supermonster003.autojs6.plugin.paddleocr.v3.te",
+  "versionName": "2.1.1",
+  "versionCode": 86,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-paddle-ocr-pp-ocrv3-v2.1.1-te-arm64-v8a-DE0041CB.apk",
+      "sha256": "ee72970aeb277c63f51bc83a848783b4219688b49647530c6f42a9efbeb6cd88",
+      "sizeBytes": 31950044
+    },
+    {
+      "name": "autojs6-plugin-paddle-ocr-pp-ocrv3-v2.1.1-te-armeabi-v7a-DAD4D132.apk",
+      "sha256": "94cdee3e8d02aff01ffa0d2947645ee453a4ef874334ae9413db63ab63003346",
+      "sizeBytes": 30373648
+    },
+    {
+      "name": "autojs6-plugin-paddle-ocr-pp-ocrv3-v2.1.1-te-universal-32187EEF.apk",
+      "sha256": "9059c28ff68d04cf735144fcd8846dcd2b97f7b7bece1e8d9198e62cbb6d7059",
+      "sizeBytes": 99289294
+    },
+    {
+      "name": "autojs6-plugin-paddle-ocr-pp-ocrv3-v2.1.1-te-x86-41B33917.apk",
+      "sha256": "bed510a1b962025fbdec8b7da40da76096b910e4795f0bbdb887e50fbd7d9022",
+      "sizeBytes": 40959956
+    },
+    {
+      "name": "autojs6-plugin-paddle-ocr-pp-ocrv3-v2.1.1-te-x86_64-10E6ACD9.apk",
+      "sha256": "3fb81eea30a1c827275847b53b280e0de7b03636010b5afa515e174e98c17b7b",
+      "sizeBytes": 46808360
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ]
+}
