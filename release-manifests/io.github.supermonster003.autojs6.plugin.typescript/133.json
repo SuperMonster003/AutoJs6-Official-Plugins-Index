@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-TypeScript-Engine",
+  "releaseTag": "v0.7.2",
+  "sourceCommit": "ba00dd420597d1918e62fbf4105be7d76aae70d6",
+  "packageName": "io.github.supermonster003.autojs6.plugin.typescript",
+  "versionName": "0.7.2",
+  "versionCode": 133,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-typescript-engine-v0.7.2-universal-8F6EC524.apk",
+      "sha256": "268b7a20d8d715ad227de2f525d949fa8020c66eb5e4dbc1765bfb77c332fc4b",
+      "sizeBytes": 4395033
+    },
+    {
+      "name": "autojs6-plugin-typescript-engine-v0.7.2-armeabi-v7a-129C6F4F.apk",
+      "sha256": "3d77d8313b1373e322af627a05ce0141a8d4773b801f91ae47a6b9b91ea9ee11",
+      "sizeBytes": 4344359
+    },
+    {
+      "name": "autojs6-plugin-typescript-engine-v0.7.2-x86_64-DC723D85.apk",
+      "sha256": "6761e56a06dae52ad09d122c2480950c0c0a8a1c8a93d36bc82f70f446b88542",
+      "sizeBytes": 4345630
+    },
+    {
+      "name": "autojs6-plugin-typescript-engine-v0.7.2-x86-D4937BA8.apk",
+      "sha256": "a4050b2f35974f7fb69f11268f346923a92e66eb30e9f450ec0a5c2c660d774b",
+      "sizeBytes": 4344607
+    },
+    {
+      "name": "autojs6-plugin-typescript-engine-v0.7.2-arm64-v8a-F26C95BA.apk",
+      "sha256": "7cdef234cd9be005285dc4b90fe65bab74c60b052c81db8b7181a357f9a7e302",
+      "sizeBytes": 4345617
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ]
+}
