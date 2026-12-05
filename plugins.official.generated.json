@@ -11972,8 +11972,8 @@
         "owner": "SuperMonster003",
         "name": "AutoJs6-Plugin-TypeScript-Engine"
       },
-      "iconUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-TypeScript-Engine/refs/tags/v0.7.1/app/src/main/res/mipmap/ic_plugin_center.png",
-      "nightIconUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-TypeScript-Engine/refs/tags/v0.7.1/app/src/main/res/mipmap-night/ic_plugin_center.png",
+      "iconUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-TypeScript-Engine/refs/tags/v0.7.2/app/src/main/res/mipmap/ic_plugin_center.png",
+      "nightIconUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-TypeScript-Engine/refs/tags/v0.7.2/app/src/main/res/mipmap-night/ic_plugin_center.png",
       "title": "TypeScript Engine",
       "description": "Full TypeScript project compiler frontend for AutoJs6",
       "localizedDescriptions": {
@@ -12003,30 +12003,43 @@
         "values-zh-rHK": "\u70ba Rhino \u548c Node.js \u9805\u76ee\u63d0\u4f9b\u57f7\u884c\u524d TypeScript \u7de8\u8b6f, \u8a3a\u65b7\u548c Source Map. Rhino \u7121\u9700 Node.js Runtime; Node \u914d\u7f6e\u9700\u8981\u5c0d\u61c9\u63d2\u4ef6.",
         "values-zh-rTW": "\u70ba Rhino \u548c Node.js \u5c08\u6848\u63d0\u4f9b\u57f7\u884c\u524d TypeScript \u7de8\u8b6f, \u8a3a\u65b7\u548c Source Map. Rhino \u7121\u9700 Node.js Runtime; Node \u8a2d\u5b9a\u9700\u8981\u5c0d\u61c9\u5916\u639b."
       },
-      "localizedInstructionMarkdownUrls": {},
+      "instructionMarkdownUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-TypeScript-Engine/refs/tags/v0.7.2/app/src/main/res/raw/plugin_instruction.md",
+      "localizedInstructionMarkdownUrls": {
+        "raw-ar": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-TypeScript-Engine/refs/tags/v0.7.2/app/src/main/res/raw-ar/plugin_instruction.md",
+        "raw-en": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-TypeScript-Engine/refs/tags/v0.7.2/app/src/main/res/raw-en/plugin_instruction.md",
+        "raw-es": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-TypeScript-Engine/refs/tags/v0.7.2/app/src/main/res/raw-es/plugin_instruction.md",
+        "raw-fr": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-TypeScript-Engine/refs/tags/v0.7.2/app/src/main/res/raw-fr/plugin_instruction.md",
+        "raw-ja": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-TypeScript-Engine/refs/tags/v0.7.2/app/src/main/res/raw-ja/plugin_instruction.md",
+        "raw-ko": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-TypeScript-Engine/refs/tags/v0.7.2/app/src/main/res/raw-ko/plugin_instruction.md",
+        "raw-ru": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-TypeScript-Engine/refs/tags/v0.7.2/app/src/main/res/raw-ru/plugin_instruction.md",
+        "raw-zh-rHK": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-TypeScript-Engine/refs/tags/v0.7.2/app/src/main/res/raw-zh-rHK/plugin_instruction.md",
+        "raw-zh-rTW": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-TypeScript-Engine/refs/tags/v0.7.2/app/src/main/res/raw-zh-rTW/plugin_instruction.md",
+        "raw-zh": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-TypeScript-Engine/refs/tags/v0.7.2/app/src/main/res/raw-zh/plugin_instruction.md",
+        "raw": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-TypeScript-Engine/refs/tags/v0.7.2/app/src/main/res/raw/plugin_instruction.md"
+      },
       "author": "SuperMonster003",
       "collaborators": [],
       "requiresHostVersion": 5253,
       "featured": true,
       "releases": [
         {
-          "versionName": "0.7.1",
-          "versionCode": 127,
-          "versionDate": "2026-11-17",
-          "changelogUrl": "https://github.com/SuperMonster003/AutoJs6-Plugin-TypeScript-Engine/releases/tag/v0.7.1",
-          "changelogText": "TypeScript Engine 0.7.1\n\nOfficial APKs signed with the AutoJs6 release certificate.\n\nSource: `7dfb0e8f8b31d03a89d376f52fb847a63e39166d`\n\nPublished release. Changes since 0.7.0:\n\n- Improvement: TypeScript declarations for the debugging module, letting TypeScript scripts call debugging.waitForAttach and other methods to wait for a debugger (requires AutoJs6 6.8.1 or later, not for Node.js scripts)\n- Improvement: Clear error when Chrome/WebView is below 119: TypeScript scripts fail at once, naming the required and the current WebView version (before, they failed only after a timeout, without the cause)\n- Hint: the debugging module is provided by AutoJs6 6.8.1 (not yet officially released at publication); on earlier hosts the declarations are visible but the module is not available at run time\n\nAPK checksums are in `SHA256SUMS`.",
+          "versionName": "0.7.2",
+          "versionCode": 133,
+          "versionDate": "2026-12-05",
+          "changelogUrl": "https://github.com/SuperMonster003/AutoJs6-Plugin-TypeScript-Engine/releases/tag/v0.7.2",
+          "changelogText": "TypeScript Engine 0.7.2\n\nOfficial APKs signed with the AutoJs6 release certificate.\n\nSource: `ba00dd420597d1918e62fbf4105be7d76aae70d6`\n\nPublished release. Changes since 0.7.1:\n\n- Feature: Instructions in Plugin Center, in five parts: getting started, main features, using it in scripts, requirements and FAQ\n- Fix: Rhino TypeScript scripts failing to compile (cannot find name) when they use globals such as ai, imgui, pdf and sqlite; these globals are now typed as any, without type checking\n- Improvement: Links to the AutoJs6 documentation in the built-in TypeScript declarations for Rhino scripts and in the configuration document now point to GitHub Pages (supermonster003.github.io/AutoJs6-Documentation)\n- Dependency: Upgraded AutoJs6 TypeScript Declarations (@sm003/autojs6-dts) version 2.1.3 -> 4.88.0\n\nAPK checksums are in `SHA256SUMS`.",
           "assets": [
             {
-              "name": "autojs6-plugin-typescript-engine-v0.7.1-arm64-v8a-153BB711.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-TypeScript-Engine/releases/download/v0.7.1/autojs6-plugin-typescript-engine-v0.7.1-arm64-v8a-153BB711.apk",
-              "size": 4207192,
-              "digest": "sha256:6f470d19b8f22cfa0e42b2e9cbef29db68d1241f905beb4f28e5244dbb4ece0e",
-              "sha256": "6f470d19b8f22cfa0e42b2e9cbef29db68d1241f905beb4f28e5244dbb4ece0e",
+              "name": "autojs6-plugin-typescript-engine-v0.7.2-arm64-v8a-F26C95BA.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-TypeScript-Engine/releases/download/v0.7.2/autojs6-plugin-typescript-engine-v0.7.2-arm64-v8a-F26C95BA.apk",
+              "size": 4345617,
+              "digest": "sha256:7cdef234cd9be005285dc4b90fe65bab74c60b052c81db8b7181a357f9a7e302",
+              "sha256": "7cdef234cd9be005285dc4b90fe65bab74c60b052c81db8b7181a357f9a7e302",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "0.7.1",
-              "versionCode": 127,
+              "versionName": "0.7.2",
+              "versionCode": 133,
               "packageName": "io.github.supermonster003.autojs6.plugin.typescript",
               "supportedAbis": [
                 "arm64-v8a",
@@ -12034,19 +12047,19 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "7dfb0e8f8b31d03a89d376f52fb847a63e39166d"
+              "sourceCommit": "ba00dd420597d1918e62fbf4105be7d76aae70d6"
             },
             {
-              "name": "autojs6-plugin-typescript-engine-v0.7.1-armeabi-v7a-9B706420.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-TypeScript-Engine/releases/download/v0.7.1/autojs6-plugin-typescript-engine-v0.7.1-armeabi-v7a-9B706420.apk",
-              "size": 4205934,
-              "digest": "sha256:71aae279f52ae09cbabade080e872035b59ea9f03ad2bc804cef3e09a5a42861",
-              "sha256": "71aae279f52ae09cbabade080e872035b59ea9f03ad2bc804cef3e09a5a42861",
+              "name": "autojs6-plugin-typescript-engine-v0.7.2-armeabi-v7a-129C6F4F.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-TypeScript-Engine/releases/download/v0.7.2/autojs6-plugin-typescript-engine-v0.7.2-armeabi-v7a-129C6F4F.apk",
+              "size": 4344359,
+              "digest": "sha256:3d77d8313b1373e322af627a05ce0141a8d4773b801f91ae47a6b9b91ea9ee11",
+              "sha256": "3d77d8313b1373e322af627a05ce0141a8d4773b801f91ae47a6b9b91ea9ee11",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "0.7.1",
-              "versionCode": 127,
+              "versionName": "0.7.2",
+              "versionCode": 133,
               "packageName": "io.github.supermonster003.autojs6.plugin.typescript",
               "supportedAbis": [
                 "arm64-v8a",
@@ -12054,19 +12067,19 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "7dfb0e8f8b31d03a89d376f52fb847a63e39166d"
+              "sourceCommit": "ba00dd420597d1918e62fbf4105be7d76aae70d6"
             },
             {
-              "name": "autojs6-plugin-typescript-engine-v0.7.1-universal-59BD897B.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-TypeScript-Engine/releases/download/v0.7.1/autojs6-plugin-typescript-engine-v0.7.1-universal-59BD897B.apk",
-              "size": 4256608,
-              "digest": "sha256:de5881235e1831352b1286eaa3d21f635c70dfd28f7849b099bf1ab774ab0de9",
-              "sha256": "de5881235e1831352b1286eaa3d21f635c70dfd28f7849b099bf1ab774ab0de9",
+              "name": "autojs6-plugin-typescript-engine-v0.7.2-universal-8F6EC524.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-TypeScript-Engine/releases/download/v0.7.2/autojs6-plugin-typescript-engine-v0.7.2-universal-8F6EC524.apk",
+              "size": 4395033,
+              "digest": "sha256:268b7a20d8d715ad227de2f525d949fa8020c66eb5e4dbc1765bfb77c332fc4b",
+              "sha256": "268b7a20d8d715ad227de2f525d949fa8020c66eb5e4dbc1765bfb77c332fc4b",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "0.7.1",
-              "versionCode": 127,
+              "versionName": "0.7.2",
+              "versionCode": 133,
               "packageName": "io.github.supermonster003.autojs6.plugin.typescript",
               "supportedAbis": [
                 "arm64-v8a",
@@ -12074,19 +12087,19 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "7dfb0e8f8b31d03a89d376f52fb847a63e39166d"
+              "sourceCommit": "ba00dd420597d1918e62fbf4105be7d76aae70d6"
             },
             {
-              "name": "autojs6-plugin-typescript-engine-v0.7.1-x86-A8C7F681.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-TypeScript-Engine/releases/download/v0.7.1/autojs6-plugin-typescript-engine-v0.7.1-x86-A8C7F681.apk",
-              "size": 4206182,
-              "digest": "sha256:55b74024a8f28bf50d97d9c396fcf07722593df166329f06a8a22cf012bf1d02",
-              "sha256": "55b74024a8f28bf50d97d9c396fcf07722593df166329f06a8a22cf012bf1d02",
+              "name": "autojs6-plugin-typescript-engine-v0.7.2-x86-D4937BA8.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-TypeScript-Engine/releases/download/v0.7.2/autojs6-plugin-typescript-engine-v0.7.2-x86-D4937BA8.apk",
+              "size": 4344607,
+              "digest": "sha256:a4050b2f35974f7fb69f11268f346923a92e66eb30e9f450ec0a5c2c660d774b",
+              "sha256": "a4050b2f35974f7fb69f11268f346923a92e66eb30e9f450ec0a5c2c660d774b",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "0.7.1",
-              "versionCode": 127,
+              "versionName": "0.7.2",
+              "versionCode": 133,
               "packageName": "io.github.supermonster003.autojs6.plugin.typescript",
               "supportedAbis": [
                 "arm64-v8a",
@@ -12094,19 +12107,19 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "7dfb0e8f8b31d03a89d376f52fb847a63e39166d"
+              "sourceCommit": "ba00dd420597d1918e62fbf4105be7d76aae70d6"
             },
             {
-              "name": "autojs6-plugin-typescript-engine-v0.7.1-x86_64-EA5EAB12.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-TypeScript-Engine/releases/download/v0.7.1/autojs6-plugin-typescript-engine-v0.7.1-x86_64-EA5EAB12.apk",
-              "size": 4207205,
-              "digest": "sha256:98c78b3fad31c4f1dd63811fdd99c49ce131029ff230c6d2f101cc41f81cdb51",
-              "sha256": "98c78b3fad31c4f1dd63811fdd99c49ce131029ff230c6d2f101cc41f81cdb51",
+              "name": "autojs6-plugin-typescript-engine-v0.7.2-x86_64-DC723D85.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-TypeScript-Engine/releases/download/v0.7.2/autojs6-plugin-typescript-engine-v0.7.2-x86_64-DC723D85.apk",
+              "size": 4345630,
+              "digest": "sha256:6761e56a06dae52ad09d122c2480950c0c0a8a1c8a93d36bc82f70f446b88542",
+              "sha256": "6761e56a06dae52ad09d122c2480950c0c0a8a1c8a93d36bc82f70f446b88542",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "0.7.1",
-              "versionCode": 127,
+              "versionName": "0.7.2",
+              "versionCode": 133,
               "packageName": "io.github.supermonster003.autojs6.plugin.typescript",
               "supportedAbis": [
                 "arm64-v8a",
@@ -12114,7 +12127,7 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "7dfb0e8f8b31d03a89d376f52fb847a63e39166d"
+              "sourceCommit": "ba00dd420597d1918e62fbf4105be7d76aae70d6"
             }
           ],
           "prerelease": false,
