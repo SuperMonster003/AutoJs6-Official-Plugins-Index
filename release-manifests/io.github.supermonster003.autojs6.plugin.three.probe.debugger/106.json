@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-Three-Probe-Debugger",
+  "releaseTag": "v1.1.0",
+  "sourceCommit": "c2ff9abd681a3a794b88946b31825a331092bfce",
+  "packageName": "io.github.supermonster003.autojs6.plugin.three.probe.debugger",
+  "versionName": "1.1.0",
+  "versionCode": 106,
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-three-probe-debugger-v1.1.0-ee05269e.apk",
+      "sha256": "409137c7645f724934d5d510791c417667247560a555dda14eb7269506549cd5",
+      "sizeBytes": 2217603
+    }
+  ],
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ]
+}

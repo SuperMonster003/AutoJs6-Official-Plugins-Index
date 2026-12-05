@@ -906,6 +906,25 @@
         "sha256": "c77de67c1bdfcbd18056fc0e3b58f2b4988942dc5a667fc85ba79bc5b4e3adab"
       }
     },
+    "io.github.supermonster003.autojs6.plugin.three.probe.debugger": {
+      "repository": "AutoJs6-Plugin-Three-Probe-Debugger",
+      "sourceCommit": "c2ff9abd681a3a794b88946b31825a331092bfce",
+      "sourceDirty": false,
+      "recipeSha256": "5baf0007a710af237c878bb4c08be875ce45af7e212602aaabd95458a7e74fb8",
+      "generatorVersion": "1.4.0",
+      "backgrounds": {
+        "day": "#fafafa",
+        "night": "#212121"
+      },
+      "day": {
+        "path": "icons/io.github.supermonster003.autojs6.plugin.three.probe.debugger/186d69fb976f8f9733f9fc83ffd11a7f5d9b9f809fd16f8ff2d5433833a69e9a.png",
+        "sha256": "186d69fb976f8f9733f9fc83ffd11a7f5d9b9f809fd16f8ff2d5433833a69e9a"
+      },
+      "night": {
+        "path": "icons/io.github.supermonster003.autojs6.plugin.three.probe.debugger/67d4bff5b28c3cb30f773e1d06eb93de8ab1688f7feadbc85020aa9eae335a95.png",
+        "sha256": "67d4bff5b28c3cb30f773e1d06eb93de8ab1688f7feadbc85020aa9eae335a95"
+      }
+    },
     "io.github.supermonster003.autojs6.plugin.three.setup.installer": {
       "repository": "AutoJs6-Plugin-Three-Setup-Installer",
       "sourceCommit": "e28f4db65bf1c4025f32dbac4d3647c505cbe8f3",

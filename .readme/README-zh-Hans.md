@@ -33,7 +33,7 @@ python tools/generate_official_plugin_index.py
 
 索引按发布时间选择每个仓库最近一次**已发布**的发行版, 包括里程碑版与候选版. 草稿和未发布版本不参与选择. 只有发行标签是以 `v` 开头的版本号 (例如 `v1.2.0`) 的发行版才参与选择, 只存放构建输入的发行版 (例如 Node.js 运行时插件仓库的 `libnode-26.13.0`) 不会被选中. GitHub 的 `/releases/latest` 端点排除预发行版, 因此直接使用它会遗漏仅发布里程碑版或候选版的官方插件. 附加的 `releases[].prerelease` 字段保留发行渠道, `repository.owner` / `repository.name` 则独立于 APK 分发变体标识来源仓库. 索引收录不会把预发行版变成稳定版.
 
-`official-repositories.json` 记录预期的 58 个官方项目, 包括 3-Setup Installer, 3-Stove Agent, 3-Folio EPUB 和 3-Shell Terminal. 如果任何必需项目缺少带有已发布 APK 资源的推荐条目, 或出现包名冲突, 生成器会在写入索引前失败. 其他仓库仍可自动发现; 新增官方项目时应将其加入清单, 防止意外遗漏. APK 分发变体可能使条目数超过项目数.
+`official-repositories.json` 记录预期的 59 个官方项目, 包括 3-Setup Installer, 3-Stove Agent, 3-Folio EPUB 和 3-Shell Terminal. 如果任何必需项目缺少带有已发布 APK 资源的推荐条目, 或出现包名冲突, 生成器会在写入索引前失败. 其他仓库仍可自动发现; 新增官方项目时应将其加入清单, 防止意外遗漏. APK 分发变体可能使条目数超过项目数.
 
 `published-host.json` 记录已向用户发布的最新 AutoJs6 宿主 (例如 6.8.0, 版本码 6640). 6.8.0 及更早的宿主不检查 `requiresHostVersion`, 会把要求更高宿主的插件当作可安装. 因此, 仓库最新发行要求的宿主版本码高于此值时, 该条目移入顶层 `deferredItems`, `items` 改列同一包名中满足要求且有准入清单的最近一次旧发行; 没有这样的发行时则不列出. 这些替代条目从旧发行标签重新生成, 保留该发行自身的 `requiresHostVersion`. 旧宿主忽略未知的顶层字段; 仓库覆盖检查同时计入 `deferredItems`, 顶层 `publishedHost` 记录本次生成使用的宿主版本. 新宿主发布后, 将 `versionName` 与 `versionCode` 改为该版本并推送, CI 重新生成后这些条目即回到 `items`. 每次生成都会与宿主仓库在 GitHub 上的最新正式发行比对, 不一致时只在 Actions 中给出警告, 不影响生成结果.
 
