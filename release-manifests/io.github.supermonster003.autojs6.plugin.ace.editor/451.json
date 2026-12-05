@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "owner": "SuperMonster003",
+  "repository": "AutoJs6-Plugin-Ace-Editor",
+  "releaseTag": "v2.51.0",
+  "sourceCommit": "19419c6d858dfe5f9084c326bdcb95beb9e5aaff",
+  "packageName": "io.github.supermonster003.autojs6.plugin.ace.editor",
+  "versionName": "2.51.0",
+  "versionCode": 451,
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ],
+  "signerSha256": [
+    "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+  ],
+  "artifacts": [
+    {
+      "name": "autojs6-plugin-ace-editor-v2.51.0-arm64-v8a-a994d481.apk",
+      "sha256": "6c3d7faa1c88b952a5b52519078d774973fde7d207fa05ad4350335ea84a0ce0",
+      "sizeBytes": 18792038
+    },
+    {
+      "name": "autojs6-plugin-ace-editor-v2.51.0-armeabi-v7a-ac6da763.apk",
+      "sha256": "9960be90468977957b34e3d2d3a9fc65c53ded00476eb9a30370d96ef13467db",
+      "sizeBytes": 18737740
+    },
+    {
+      "name": "autojs6-plugin-ace-editor-v2.51.0-universal-4f03557f.apk",
+      "sha256": "2612733c480f7ba77c0a38a97d18b9371c3e03f19dda8c98fcce10d8cac59cac",
+      "sizeBytes": 20352867
+    },
+    {
+      "name": "autojs6-plugin-ace-editor-v2.51.0-x86-424861c2.apk",
+      "sha256": "341aaf25b12fc30eccdf878b46d090f1ca7b83218a0bc73edeee208d7f4a32f6",
+      "sizeBytes": 18002063
+    },
+    {
+      "name": "autojs6-plugin-ace-editor-v2.51.0-x86_64-1c18d1db.apk",
+      "sha256": "9f6cd8bc0ad5374e66f49edc0b46e216ed39faae7f8158cd9a6026549dcedc82",
+      "sizeBytes": 18824943
+    }
+  ]
+}
