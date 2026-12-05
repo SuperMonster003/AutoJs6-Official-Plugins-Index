@@ -10873,6 +10873,98 @@
       "nightIconBackgroundColor": "#212121"
     },
     {
+      "packageName": "io.github.supermonster003.autojs6.plugin.three.probe.debugger",
+      "repository": {
+        "owner": "SuperMonster003",
+        "name": "AutoJs6-Plugin-Three-Probe-Debugger"
+      },
+      "iconUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Official-Plugins-Index/main/icons/io.github.supermonster003.autojs6.plugin.three.probe.debugger/186d69fb976f8f9733f9fc83ffd11a7f5d9b9f809fd16f8ff2d5433833a69e9a.png",
+      "nightIconUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Official-Plugins-Index/main/icons/io.github.supermonster003.autojs6.plugin.three.probe.debugger/67d4bff5b28c3cb30f773e1d06eb93de8ab1688f7feadbc85020aa9eae335a95.png",
+      "title": "3-Probe Debugger",
+      "description": "Debug scripts from VS Code, JetBrains IDEs and other DAP clients, with breakpoints, stepping, call stacks and variables",
+      "localizedDescriptions": {
+        "values": "Debug scripts from VS Code, JetBrains IDEs and other DAP clients, with breakpoints, stepping, call stacks and variables",
+        "values-ar": "\u062a\u0635\u062d\u064a\u062d \u0627\u0644\u0633\u0643\u0631\u0628\u062a\u0627\u062a \u0645\u0646 VS Code \u0648\u0628\u064a\u0626\u0627\u062a JetBrains \u0648\u0639\u0645\u0644\u0627\u0621 DAP \u0627\u0644\u0622\u062e\u0631\u064a\u0646, \u0645\u0639 \u0646\u0642\u0627\u0637 \u0627\u0644\u062a\u0648\u0642\u0641 \u0648\u0627\u0644\u062a\u0646\u0641\u064a\u0630 \u062e\u0637\u0648\u0629 \u0628\u062e\u0637\u0648\u0629 \u0648\u0645\u0643\u062f\u0633 \u0627\u0644\u0627\u0633\u062a\u062f\u0639\u0627\u0621\u0627\u062a \u0648\u0627\u0644\u0645\u062a\u063a\u064a\u0631\u0627\u062a",
+        "values-en": "Debug scripts from VS Code, JetBrains IDEs and other DAP clients, with breakpoints, stepping, call stacks and variables",
+        "values-es": "Depuraci\u00f3n de scripts desde VS Code, los IDE de JetBrains y otros clientes DAP, con puntos de interrupci\u00f3n, ejecuci\u00f3n paso a paso, pilas de llamadas y variables",
+        "values-fr": "D\u00e9bogage de scripts depuis VS Code, les IDE JetBrains et d'autres clients DAP, avec points d'arr\u00eat, ex\u00e9cution pas \u00e0 pas, piles d'appels et variables",
+        "values-ja": "VS Code, JetBrains IDE \u306a\u3069\u306e DAP \u30af\u30e9\u30a4\u30a2\u30f3\u30c8\u304b\u3089\u30b9\u30af\u30ea\u30d7\u30c8\u3092\u30c7\u30d0\u30c3\u30b0, \u30d6\u30ec\u30fc\u30af\u30dd\u30a4\u30f3\u30c8, \u30b9\u30c6\u30c3\u30d7\u5b9f\u884c, \u30b3\u30fc\u30eb\u30b9\u30bf\u30c3\u30af\u3068\u5909\u6570\u306e\u8868\u793a\u306b\u5bfe\u5fdc",
+        "values-ko": "VS Code, JetBrains IDE \ub4f1 DAP \ud074\ub77c\uc774\uc5b8\ud2b8\uc5d0\uc11c \uc2a4\ud06c\ub9bd\ud2b8 \ub514\ubc84\uadf8, \uc911\ub2e8\uc810, \ub2e8\uacc4\ubcc4 \uc2e4\ud589, \ud638\ucd9c \uc2a4\ud0dd\uacfc \ubcc0\uc218 \ubcf4\uae30 \uc9c0\uc6d0",
+        "values-ru": "\u041e\u0442\u043b\u0430\u0434\u043a\u0430 \u0441\u043a\u0440\u0438\u043f\u0442\u043e\u0432 \u0438\u0437 VS Code, JetBrains IDE \u0438 \u0434\u0440\u0443\u0433\u0438\u0445 DAP-\u043a\u043b\u0438\u0435\u043d\u0442\u043e\u0432: \u0442\u043e\u0447\u043a\u0438 \u043e\u0441\u0442\u0430\u043d\u043e\u0432\u0430, \u043f\u043e\u0448\u0430\u0433\u043e\u0432\u043e\u0435 \u0432\u044b\u043f\u043e\u043b\u043d\u0435\u043d\u0438\u0435, \u0441\u0442\u0435\u043a \u0432\u044b\u0437\u043e\u0432\u043e\u0432 \u0438 \u043f\u0435\u0440\u0435\u043c\u0435\u043d\u043d\u044b\u0435",
+        "values-zh": "\u5728 VS Code, JetBrains IDE \u7b49 DAP \u5ba2\u6237\u7aef\u4e2d\u8c03\u8bd5\u811a\u672c, \u652f\u6301\u65ad\u70b9, \u5355\u6b65\u6267\u884c, \u8c03\u7528\u6808\u4e0e\u53d8\u91cf\u67e5\u770b",
+        "values-zh-rHK": "\u5728 VS Code, JetBrains IDE \u7b49 DAP \u5ba2\u6236\u7aef\u4e2d\u8abf\u8a66\u8173\u672c, \u652f\u63f4\u65b7\u9ede, \u55ae\u6b65\u57f7\u884c, \u8abf\u7528\u5806\u758a\u8207\u8b8a\u91cf\u6aa2\u8996",
+        "values-zh-rTW": "\u5728 VS Code, JetBrains IDE \u7b49 DAP \u7528\u6236\u7aef\u4e2d\u5075\u932f\u6307\u4ee4\u78bc, \u652f\u63f4\u4e2d\u65b7\u9ede, \u9010\u6b65\u57f7\u884c, \u547c\u53eb\u5806\u758a\u8207\u8b8a\u6578\u6aa2\u8996"
+      },
+      "localizedInstructionHardCoded": {},
+      "instructionMarkdownUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Probe-Debugger/refs/tags/v1.1.0/app/src/main/res/raw/plugin_instruction.md",
+      "localizedInstructionMarkdownUrls": {
+        "raw-ar": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Probe-Debugger/refs/tags/v1.1.0/app/src/main/res/raw-ar/plugin_instruction.md",
+        "raw-en": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Probe-Debugger/refs/tags/v1.1.0/app/src/main/res/raw-en/plugin_instruction.md",
+        "raw-es": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Probe-Debugger/refs/tags/v1.1.0/app/src/main/res/raw-es/plugin_instruction.md",
+        "raw-fr": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Probe-Debugger/refs/tags/v1.1.0/app/src/main/res/raw-fr/plugin_instruction.md",
+        "raw-ja": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Probe-Debugger/refs/tags/v1.1.0/app/src/main/res/raw-ja/plugin_instruction.md",
+        "raw-ko": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Probe-Debugger/refs/tags/v1.1.0/app/src/main/res/raw-ko/plugin_instruction.md",
+        "raw-ru": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Probe-Debugger/refs/tags/v1.1.0/app/src/main/res/raw-ru/plugin_instruction.md",
+        "raw-zh-rHK": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Probe-Debugger/refs/tags/v1.1.0/app/src/main/res/raw-zh-rHK/plugin_instruction.md",
+        "raw-zh-rTW": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Probe-Debugger/refs/tags/v1.1.0/app/src/main/res/raw-zh-rTW/plugin_instruction.md",
+        "raw-zh": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Probe-Debugger/refs/tags/v1.1.0/app/src/main/res/raw-zh/plugin_instruction.md",
+        "raw": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Three-Probe-Debugger/refs/tags/v1.1.0/app/src/main/res/raw/plugin_instruction.md"
+      },
+      "author": "SuperMonster003",
+      "collaborators": [],
+      "requiresHostVersion": 6641,
+      "featured": true,
+      "releases": [
+        {
+          "versionName": "1.1.0",
+          "versionCode": 106,
+          "versionDate": "2026-12-05",
+          "changelogUrl": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Probe-Debugger/releases/tag/v1.1.0",
+          "changelogText": "3-Probe Debugger 1.1.0\n\nOfficial APK signed with the AutoJs6 release certificate.\n\nSource: `c2ff9abd681a3a794b88946b31825a331092bfce`\n\nFirst public release, and also the last one: AutoJs6 and its plugins are no longer maintained as of December 2026, so no later version will follow. 1.0.0 was never published on its own; its notes are kept as the v1.0.0 section of the changelog, and both sections are listed below.\n\nv1.1.0\n\n- Feature: Data breakpoints (pause when a value changes): pause the script after an object property, an array element or a variable is written, with conditions and hit counts; not for Node.js scripts (from the context menu of the editor's variables view, such as \"Break on Value Change\" in VS Code).\n- Fix: With the appearance following AutoJs6 and a system language or night mode different from AutoJs6, the screens sometimes showed the system language and night mode for a moment (such as a black flash); the choice dialog of an appearance change now closes before the screen refreshes.\n- Fix: In editors built on LSP4J that open one session per child script (such as a JetBrains IDE through LSP4IJ), the session of a child script could fail to start with \"uiThreadPauseTimeoutMs must be an integer\" (integer arguments sent back as decimals like 60000.0 are now accepted).\n- Fix: After a step or a continue, the script had stopped again but the editor (such as a JetBrains IDE) now and then still showed it as running.\n- Fix: When a debugger started debugging a Node.js script through the relay port on the same connection it had read the script list from (Java HttpClient, OkHttp and other libraries that reuse connections), the editor did not report the attach, and the session outlived the script until the debugger disconnected.\n- Fix: The splash screen of a cold start uses the plugin's appearance on Android 12 and later (from the second start after installation) instead of the system's night mode, and follows the system when AutoJs6's night mode follows the system.\n- Improvement: The release history page expands and collapses by version and is titled \"Release history\"; its links show as link text that opens in the browser.\n- Improvement: The editor can set how long a Node.js script waits for the debugger (launch argument `waitForFrontendTimeoutMs`, 10 minutes at most, 30 seconds by default); for example, a JetBrains IDE without a JavaScript debugger leaves two minutes to attach in Chrome (requires AutoJs6 6.8.1 or later with this argument).\n\nv1.0.0\n\n- Debug AutoJs6 scripts on the phone from VS Code, JetBrains IDEs (LSP4IJ), Neovim (nvim-dap) and other editors that speak the Debug Adapter Protocol (DAP): breakpoints (conditional, hit count, logpoints, exceptions), stepping, pausing, the call stack, variables (also changed in place), watches, hover evaluation and a debug console with completion.\n- Three ways to start: launch a script from the computer, attach to a running script, or attach to a script that waits through \"Debug run\" or `debugging.waitForAttach`; child scripts started by `engines.execScript` join the session or get their own child sessions.\n- TypeScript scripts break and step on the `.ts` source through source maps; Node.js scripts started in debug mode wait on their first line for the editor's own Node.js debugger, which the plugin connects through its relay port 8348.\n- Three ways to connect: adb forward to the phone's loopback port 8347, a direct LAN connection, or the development connection of AutoJs6 (the VS Code extension needs no port forwarding).\n- LAN pairing: the phone asks \"Allow and remember / Only this time / Deny\" in a notification (full screen while the screen is off; a locked phone is unlocked before allowing) or on the plugin's home page; a remembered computer connects with a pairing key from any address. Token mode for unattended test phones; repeated failures block an address for a while.\n- Home page with the service state, connection details (addresses, QR code, adb forward command), open sessions and paused threads, pending pairing requests and, when the system restricts the plugin in the background, how to keep it running on HyperOS, ColorOS and other systems; pages for paired computers and settings; a pause notification with a \"Continue\" button.\n- A single APK for every ABI: the only native library comes from Jetpack Compose and is aligned to 16 KB memory pages.\n- Screens, README, Plugin Center instructions and changelog in 10 languages.\n\nRequirements: Android 7.0 or later and AutoJs6 6.8.1 or later; turn the plugin on in Plugin Center, then \"Debug service\" in the drawer of AutoJs6. Node.js scripts need the Node.js Runtime plugin 2.2.0 or later; the `debugging` module in TypeScript scripts needs the TypeScript Engine plugin 0.7.1 or later; debugging in VS Code needs the AutoJs6 VSCode extension 1.3.0 or later, and the AutoJs6 JetBrains plugin 1.1.0 or later sets up debugging in JetBrains IDEs in one step. Guide: https://supermonster003.github.io/AutoJs6-Documentation/#/debugScripts\n\nSee the [changelog](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Probe-Debugger/blob/v1.1.0/app/src/main/assets/doc/CHANGELOG-en.md) and the [README](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Probe-Debugger/blob/v1.1.0/.readme/README-en.md).\n\nAPK checksum is in `SHA256SUMS`.",
+          "assets": [
+            {
+              "name": "autojs6-plugin-three-probe-debugger-v1.1.0-ee05269e.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Probe-Debugger/releases/download/v1.1.0/autojs6-plugin-three-probe-debugger-v1.1.0-ee05269e.apk",
+              "size": 2217603,
+              "digest": "sha256:409137c7645f724934d5d510791c417667247560a555dda14eb7269506549cd5",
+              "sha256": "409137c7645f724934d5d510791c417667247560a555dda14eb7269506549cd5",
+              "signerSha256": [
+                "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
+              ],
+              "versionName": "1.1.0",
+              "versionCode": 106,
+              "packageName": "io.github.supermonster003.autojs6.plugin.three.probe.debugger",
+              "supportedAbis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86_64",
+                "x86"
+              ],
+              "sourceCommit": "c2ff9abd681a3a794b88946b31825a331092bfce"
+            }
+          ],
+          "prerelease": false,
+          "nativePageAlignment": 16384,
+          "nativePageAlignmentSource": "measured"
+        }
+      ],
+      "supportedAbis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86_64",
+        "x86"
+      ],
+      "tags": [
+        "official"
+      ],
+      "source": "OFFICIAL",
+      "nativePageAlignment": 16384,
+      "nativePageAlignmentSource": "measured",
+      "forceIgnoreLocalIcon": true,
+      "iconBackgroundColor": "#fafafa",
+      "nightIconBackgroundColor": "#212121"
+    },
+    {
       "packageName": "io.github.supermonster003.autojs6.plugin.three.setup.installer",
       "repository": {
         "owner": "SuperMonster003",
