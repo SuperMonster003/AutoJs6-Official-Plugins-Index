@@ -48,7 +48,20 @@
         "values-zh-rHK": "\u5b89\u88dd\u63d2\u4ef6, \u7136\u5f8c\u5728 AutoJs6 \u4e2d\u9078\u64c7 Ace \u4f5c\u70ba\u8173\u672c\u7de8\u8f2f\u5668.",
         "values-zh-rTW": "\u5b89\u88dd\u5916\u639b\u7a0b\u5f0f, \u7136\u5f8c\u5728 AutoJs6 \u4e2d\u9078\u64c7 Ace \u4f5c\u70ba\u6307\u4ee4\u78bc\u7de8\u8f2f\u5668."
       },
-      "localizedInstructionMarkdownUrls": {},
+      "instructionMarkdownUrl": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Ace-Editor/refs/tags/v2.51.0/app/src/main/res/raw/plugin_instruction.md",
+      "localizedInstructionMarkdownUrls": {
+        "raw-ar": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Ace-Editor/refs/tags/v2.51.0/app/src/main/res/raw-ar/plugin_instruction.md",
+        "raw-en": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Ace-Editor/refs/tags/v2.51.0/app/src/main/res/raw-en/plugin_instruction.md",
+        "raw-es": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Ace-Editor/refs/tags/v2.51.0/app/src/main/res/raw-es/plugin_instruction.md",
+        "raw-fr": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Ace-Editor/refs/tags/v2.51.0/app/src/main/res/raw-fr/plugin_instruction.md",
+        "raw-ja": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Ace-Editor/refs/tags/v2.51.0/app/src/main/res/raw-ja/plugin_instruction.md",
+        "raw-ko": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Ace-Editor/refs/tags/v2.51.0/app/src/main/res/raw-ko/plugin_instruction.md",
+        "raw-ru": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Ace-Editor/refs/tags/v2.51.0/app/src/main/res/raw-ru/plugin_instruction.md",
+        "raw-zh-rHK": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Ace-Editor/refs/tags/v2.51.0/app/src/main/res/raw-zh-rHK/plugin_instruction.md",
+        "raw-zh-rTW": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Ace-Editor/refs/tags/v2.51.0/app/src/main/res/raw-zh-rTW/plugin_instruction.md",
+        "raw-zh": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Ace-Editor/refs/tags/v2.51.0/app/src/main/res/raw-zh/plugin_instruction.md",
+        "raw": "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Plugin-Ace-Editor/refs/tags/v2.51.0/app/src/main/res/raw/plugin_instruction.md"
+      },
       "author": "SuperMonster003",
       "collaborators": [],
       "engine": "editor",
@@ -58,23 +71,23 @@
       "featured": true,
       "releases": [
         {
-          "versionName": "2.50.0",
-          "versionCode": 423,
-          "versionDate": "2026-11-17",
-          "changelogUrl": "https://github.com/SuperMonster003/AutoJs6-Plugin-Ace-Editor/releases/tag/v2.50.0",
-          "changelogText": "Ace Editor 2.50.0 brings together the changes after 2.49.0.\n\n- Script completion declares the APIs of AutoJs6 6.8.1 and its plugins: plugin categories of settings.categories and settings.export, the reason of ai.agent.status, camera (3-Prism Camera), the 1.6.0 API of 3-Macaw Speech, alarms with timers, stopwatch, holidays and beforeRing (3-Chime Alarm), video and audio (3-Slate Studio), pdf (3-Paper PDF), xlsx (3-Tally Sheet, also for Node.js and Bun), debugging, shared screen capture options and the proxy option of http; bundled declarations @sm003/autojs6-dts 4.88.0. These APIs need AutoJs6 6.8.1, which is not released yet; the declarations only describe them.\n- Editor font downloads are retried automatically when interrupted, and retries as well as downloads started again after a cancel continue from where the download stopped; when one download URL fails, the next one continues the part already received. The downloads use the shared download kit of the official plugins.\n- Requires Android 7.0 / API 24 and AutoJs6 build 5352 or later, as 2.49.0 does.\n- Five signed packages are provided: arm64-v8a, armeabi-v7a, x86, x86_64 and universal.\n- Validation: the 193 JVM tests, lint and the instrumentation tests of the GitHub workflow on an API 35 emulator; signature, CRC, ABI and 16 KB alignment gates; the font download device check on an API 33 emulator (interrupted download resumed, next mirror continues, a file with another hash refused); and, with the final x86_64 package on an API 33 emulator with an AutoJs6 debug build 6640, the 8 host loading tests.\n\nSee [validation details](https://github.com/SuperMonster003/AutoJs6-Plugin-Ace-Editor/blob/master/docs/development/release-2.50.0.md) for the artifact hashes. SHA-256 sums are also attached.",
+          "versionName": "2.51.0",
+          "versionCode": 451,
+          "versionDate": "2026-12-05",
+          "changelogUrl": "https://github.com/SuperMonster003/AutoJs6-Plugin-Ace-Editor/releases/tag/v2.51.0",
+          "changelogText": "Ace Editor 2.51.0 brings together the changes after 2.50.0. It is the last version of this plugin: AutoJs6 and its official plugins are no longer maintained after AutoJs6 6.8.1.\n\n- A long press on a line number opens the breakpoint menu of AutoJs6 (add a breakpoint, a conditional breakpoint or a logpoint, or edit, enable, disable and remove the breakpoints of the line); with a mouse, a right-click on a line number does the same. This needs AutoJs6 6.8.1; on earlier versions a long press on a line number does nothing.\n- \"Beautify code\" no longer breaks code: operators such as `??=` and `|=` and the lines inside template literals stay whole, and a result that would change the code or not parse is refused, the code staying as it is (AutoJs6 6.8.1 shows the reason, \"Failed to format: ...\"). JavaScript (with JSX), TypeScript (with TSX), JSON, HTML, XML, SVG and CSS are formatted; other languages such as Python and Lua are left unchanged. HTML that leaves out optional end tags (`<li>`, `<p>`, table cells and the like) is indented as if they were written, without adding them.\n- HTML, XML, SVG and CSS files are highlighted as their languages (they showed as plain text), with folding, comment toggling, indentation, tag, attribute and property names, and the Ace snippets of HTML and CSS (for example `table` and `bg`); they get no JavaScript completion or error checking. Plain text files such as `.txt` no longer show as JavaScript, also when switching files quickly.\n- Debugging with AutoJs6 3-Probe Debugger: in dark themes the line the debugger stopped at is less bright, so its text stays readable, and a breakpoint request past the end of the document no longer adds or removes the breakpoint of the last line.\n- Script completion: the 3-Paper PDF 1.1.0 methods of `pdf`, the 3-Tally Sheet 1.1.0 features of `xlsx` (template filling, sheets as images, charts), the 3-Macaw Speech 1.7.0 additions to `speech` (timed words, `autoYield`, pausing and resuming wake words), and corrected `app.intentToShell` and `app.fileProviderAuthority` declarations. The bundled declarations are those of the published `@sm003/autojs6-dts` 4.88.0. These APIs need AutoJs6 6.8.1 and the plugins named.\n- Requires Android 7.0 / API 24 and AutoJs6 build 5352 or later, as 2.50.0 does; the editor contract stays 7.\n- Five signed packages are provided: arm64-v8a, armeabi-v7a, x86, x86_64 and universal.\n- Validation: the 204 JVM tests and the pre-push check; the page checks (72 bridge tests, 590 touch overlay checks, the TypeScript check of 8 scripts); signature, CRC, ABI and 16 KB alignment gates; the \"Beautify code\", display mode, line number long press and touch device tests on API 33 and API 29 emulators; with the published AutoJs6 6.8.1, \"Beautify code\" in the editor (two refused samples with their reasons, four formatted) on an API 33 emulator, and the final arm64-v8a package on a Sony G8441 (Android 9): formatting of seven languages, plain text display, the HTML and CSS snippets and the breakpoint menu of the line numbers.\n\nSee [validation details](https://github.com/SuperMonster003/AutoJs6-Plugin-Ace-Editor/blob/master/docs/development/release-2.51.0.md) for the artifact hashes. SHA-256 sums are also attached.",
           "assets": [
             {
-              "name": "autojs6-plugin-ace-editor-v2.50.0-arm64-v8a-5e9d2d96.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Ace-Editor/releases/download/v2.50.0/autojs6-plugin-ace-editor-v2.50.0-arm64-v8a-5e9d2d96.apk",
-              "size": 18605182,
-              "digest": "sha256:d6f5c137b83be317bc779e338b2570e03d98f2828cab54345c28379e23768e72",
-              "sha256": "d6f5c137b83be317bc779e338b2570e03d98f2828cab54345c28379e23768e72",
+              "name": "autojs6-plugin-ace-editor-v2.51.0-arm64-v8a-a994d481.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Ace-Editor/releases/download/v2.51.0/autojs6-plugin-ace-editor-v2.51.0-arm64-v8a-a994d481.apk",
+              "size": 18792038,
+              "digest": "sha256:6c3d7faa1c88b952a5b52519078d774973fde7d207fa05ad4350335ea84a0ce0",
+              "sha256": "6c3d7faa1c88b952a5b52519078d774973fde7d207fa05ad4350335ea84a0ce0",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "2.50.0",
-              "versionCode": 423,
+              "versionName": "2.51.0",
+              "versionCode": 451,
               "packageName": "io.github.supermonster003.autojs6.plugin.ace.editor",
               "supportedAbis": [
                 "arm64-v8a",
@@ -82,19 +95,19 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "a9daece20c2093284449838db80f1afc114234cd"
+              "sourceCommit": "19419c6d858dfe5f9084c326bdcb95beb9e5aaff"
             },
             {
-              "name": "autojs6-plugin-ace-editor-v2.50.0-armeabi-v7a-5b1414f1.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Ace-Editor/releases/download/v2.50.0/autojs6-plugin-ace-editor-v2.50.0-armeabi-v7a-5b1414f1.apk",
-              "size": 18550884,
-              "digest": "sha256:a5a546968071e55e355610430a2c396f6e0c5b107a5b0d907e3f23bf7c33e29e",
-              "sha256": "a5a546968071e55e355610430a2c396f6e0c5b107a5b0d907e3f23bf7c33e29e",
+              "name": "autojs6-plugin-ace-editor-v2.51.0-armeabi-v7a-ac6da763.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Ace-Editor/releases/download/v2.51.0/autojs6-plugin-ace-editor-v2.51.0-armeabi-v7a-ac6da763.apk",
+              "size": 18737740,
+              "digest": "sha256:9960be90468977957b34e3d2d3a9fc65c53ded00476eb9a30370d96ef13467db",
+              "sha256": "9960be90468977957b34e3d2d3a9fc65c53ded00476eb9a30370d96ef13467db",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "2.50.0",
-              "versionCode": 423,
+              "versionName": "2.51.0",
+              "versionCode": 451,
               "packageName": "io.github.supermonster003.autojs6.plugin.ace.editor",
               "supportedAbis": [
                 "arm64-v8a",
@@ -102,19 +115,19 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "a9daece20c2093284449838db80f1afc114234cd"
+              "sourceCommit": "19419c6d858dfe5f9084c326bdcb95beb9e5aaff"
             },
             {
-              "name": "autojs6-plugin-ace-editor-v2.50.0-universal-41774141.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Ace-Editor/releases/download/v2.50.0/autojs6-plugin-ace-editor-v2.50.0-universal-41774141.apk",
-              "size": 20166011,
-              "digest": "sha256:72c880f04331c478e68e3032694c95ad28676a984153b1bbe84119c98ab07909",
-              "sha256": "72c880f04331c478e68e3032694c95ad28676a984153b1bbe84119c98ab07909",
+              "name": "autojs6-plugin-ace-editor-v2.51.0-universal-4f03557f.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Ace-Editor/releases/download/v2.51.0/autojs6-plugin-ace-editor-v2.51.0-universal-4f03557f.apk",
+              "size": 20352867,
+              "digest": "sha256:2612733c480f7ba77c0a38a97d18b9371c3e03f19dda8c98fcce10d8cac59cac",
+              "sha256": "2612733c480f7ba77c0a38a97d18b9371c3e03f19dda8c98fcce10d8cac59cac",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "2.50.0",
-              "versionCode": 423,
+              "versionName": "2.51.0",
+              "versionCode": 451,
               "packageName": "io.github.supermonster003.autojs6.plugin.ace.editor",
               "supportedAbis": [
                 "arm64-v8a",
@@ -122,19 +135,19 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "a9daece20c2093284449838db80f1afc114234cd"
+              "sourceCommit": "19419c6d858dfe5f9084c326bdcb95beb9e5aaff"
             },
             {
-              "name": "autojs6-plugin-ace-editor-v2.50.0-x86-e15ceee0.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Ace-Editor/releases/download/v2.50.0/autojs6-plugin-ace-editor-v2.50.0-x86-e15ceee0.apk",
-              "size": 17815207,
-              "digest": "sha256:b686457b13b6bdc4294b8be2b91062537d4eef66bcd9458d1c34af21ed6e02fe",
-              "sha256": "b686457b13b6bdc4294b8be2b91062537d4eef66bcd9458d1c34af21ed6e02fe",
+              "name": "autojs6-plugin-ace-editor-v2.51.0-x86-424861c2.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Ace-Editor/releases/download/v2.51.0/autojs6-plugin-ace-editor-v2.51.0-x86-424861c2.apk",
+              "size": 18002063,
+              "digest": "sha256:341aaf25b12fc30eccdf878b46d090f1ca7b83218a0bc73edeee208d7f4a32f6",
+              "sha256": "341aaf25b12fc30eccdf878b46d090f1ca7b83218a0bc73edeee208d7f4a32f6",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "2.50.0",
-              "versionCode": 423,
+              "versionName": "2.51.0",
+              "versionCode": 451,
               "packageName": "io.github.supermonster003.autojs6.plugin.ace.editor",
               "supportedAbis": [
                 "arm64-v8a",
@@ -142,19 +155,19 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "a9daece20c2093284449838db80f1afc114234cd"
+              "sourceCommit": "19419c6d858dfe5f9084c326bdcb95beb9e5aaff"
             },
             {
-              "name": "autojs6-plugin-ace-editor-v2.50.0-x86_64-f785155a.apk",
-              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Ace-Editor/releases/download/v2.50.0/autojs6-plugin-ace-editor-v2.50.0-x86_64-f785155a.apk",
-              "size": 18638087,
-              "digest": "sha256:015556b0ad76195ac2ba6b665f2245be5368026a0386f57cc78934f880b5c3e9",
-              "sha256": "015556b0ad76195ac2ba6b665f2245be5368026a0386f57cc78934f880b5c3e9",
+              "name": "autojs6-plugin-ace-editor-v2.51.0-x86_64-1c18d1db.apk",
+              "browser_download_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Ace-Editor/releases/download/v2.51.0/autojs6-plugin-ace-editor-v2.51.0-x86_64-1c18d1db.apk",
+              "size": 18824943,
+              "digest": "sha256:9f6cd8bc0ad5374e66f49edc0b46e216ed39faae7f8158cd9a6026549dcedc82",
+              "sha256": "9f6cd8bc0ad5374e66f49edc0b46e216ed39faae7f8158cd9a6026549dcedc82",
               "signerSha256": [
                 "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
               ],
-              "versionName": "2.50.0",
-              "versionCode": 423,
+              "versionName": "2.51.0",
+              "versionCode": 451,
               "packageName": "io.github.supermonster003.autojs6.plugin.ace.editor",
               "supportedAbis": [
                 "arm64-v8a",
@@ -162,7 +175,7 @@
                 "x86_64",
                 "x86"
               ],
-              "sourceCommit": "a9daece20c2093284449838db80f1afc114234cd"
+              "sourceCommit": "19419c6d858dfe5f9084c326bdcb95beb9e5aaff"
             }
           ],
           "prerelease": false,
